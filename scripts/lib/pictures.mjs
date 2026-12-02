@@ -34,8 +34,10 @@ export function serializePictures(pictures, ranks) {
 }
 
 /**
- * Entries from "<id> <what>" lines, what = one to three emoji, "svg" or
- * "none"; blank lines and "#" comments are skipped. All get the given review.
+ * Entries from "<id> <what>" lines, what = one to three emoji, "svg",
+ * "none" or "=<other id>" (that verb's picture: a passive takes its
+ * active's, resolveRefs); blank lines and "#" comments are skipped. All get
+ * the given review.
  */
 export function parseBatch(text, review) {
   const entries = {};
@@ -44,9 +46,34 @@ export function parseBatch(text, review) {
     if (!id || id.startsWith('#')) continue;
     if (!what) throw new Error(`no picture for ${id}`);
     if (entries[id]) throw new Error(`${id} is given twice`);
-    entries[id] = what === 'svg' || what === 'none' ? { kind: what, review } : { kind: 'emoji', emoji: what, review };
+    if (what.startsWith('=')) entries[id] = { kind: 'ref', of: what.slice(1), review };
+    else entries[id] = what === 'svg' || what === 'none' ? { kind: what, review } : { kind: 'emoji', emoji: what, review };
   }
   return entries;
+}
+
+/**
+ * A batch with its "=<other id>" entries replaced by the other verb's
+ * picture, from the batch or from `pictures`; `copies` are the drawings to
+ * copy, [from id, to id].
+ */
+export function resolveRefs(batch, pictures) {
+  const entries = {};
+  const copies = [];
+  const source = (id, seen) => {
+    if (seen.has(id)) throw new Error(`a loop of references at ${id}`);
+    seen.add(id);
+    const entry = batch[id] ?? pictures[id];
+    if (!entry) throw new Error(`no picture of ${id}`);
+    return entry.kind === 'ref' ? source(entry.of, seen) : { id, entry };
+  };
+  for (const [id, entry] of Object.entries(batch)) {
+    const { id: from, entry: picture } = source(id, new Set());
+    const { kind, emoji } = picture;
+    entries[id] = kind === 'emoji' ? { kind, emoji, review: entry.review } : { kind, review: entry.review };
+    if (kind === 'svg' && from !== id) copies.push([from, id]);
+  }
+  return { entries, copies };
 }
 
 /**
