@@ -142,10 +142,13 @@ try {
   await step('the dictionary finds a verb by a form on a phone and opens its card', async () => {
     const { page, context } = await app.open({ viewport: VIEWPORTS.phone });
     await page.goto(app.base);
+    // The full list first: 2000 verbs drawn at once.
+    const opened = Date.now();
     await page.locator('.dict-link').click();
-    // The full list first: 1000 verbs drawn at once.
     await page.locator('.dict-results li').first().waitFor();
-    check((await page.locator('.dict-results li').count()) >= 1000, 'the empty search does not list every verb');
+    const drawn = Date.now() - opened;
+    check((await page.locator('.dict-results li').count()) >= 2000, 'the empty search does not list every verb');
+    console.log(`    the full list drawn in ${drawn} ms`);
     const started = Date.now();
     await page.locator('.dict-search input').fill('אכלתי');
     await page.locator('.dict-results li .hit').first().waitFor();
@@ -221,7 +224,7 @@ try {
     await game.locator('.tiles').waitFor();
     check((await page.locator('.game-stats').count()) === 9, 'the page has not nine games');
     check(
-      (await game.locator('.tiles dd').allTextContents()).join(' | ') === '0 из 20 | 20 из 1000 | 33\u00a0% | 3',
+      (await game.locator('.tiles dd').allTextContents()).join(' | ') === '0 из 20 | 20 из 2000 | 33\u00a0% | 3',
       'the tiles are wrong',
     );
     await game.locator('.hardest a').click();

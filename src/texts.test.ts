@@ -21,6 +21,11 @@ describe('texts', () => {
     expect(doc.querySelector('#app .status')?.textContent).toBe(texts.loading);
   });
 
+  it('speak of the two thousand verbs the data has', () => {
+    for (const text of [texts.description, texts.about.intro]) expect(text).toContain('двух тысяч самых частотных глаголов');
+    expect(texts.about.sources.frequencyWords).toContain('выбраны две тысячи глаголов');
+  });
+
   it('are all non-empty Russian strings', () => {
     const strings = (value: unknown, key: string): [string, unknown][] =>
       typeof value === 'object' && value !== null ? Object.entries(value).flatMap(([k, v]) => strings(v, `${key}.${k}`)) : [[key, value]];
