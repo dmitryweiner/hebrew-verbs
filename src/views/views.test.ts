@@ -59,6 +59,13 @@ describe('a picture', () => {
     expect(decodeURIComponent(imgs[0]?.src ?? '')).toContain('<svg id="brain"/>');
   });
 
+  it('of three emoji is marked to be drawn smaller, one or two are not (decision 86)', () => {
+    const trio = pictureElement({ kind: 'emoji', emoji: '🧔🪒✨', twemoji: ['1f9d4.svg', '1fa92.svg', '2728.svg'] }, support(true));
+    expect(trio.classList.contains('trio')).toBe(true);
+    const pair = pictureElement({ kind: 'emoji', emoji: '🧠💭', twemoji: ['1f9e0.svg', '1f4ad.svg'] }, support(true));
+    expect(pair.classList.contains('trio')).toBe(false);
+  });
+
   it('is a drawing painted in the text colour (a mask), by an absolute address', () => {
     const el = pictureElement({ kind: 'svg', src: 'pictures/אחז.svg' }, support(true));
     expect(el.classList.contains('drawing')).toBe(true);

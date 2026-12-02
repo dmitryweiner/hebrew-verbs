@@ -1,4 +1,4 @@
-// Keeps public/twemoji.json — the Twemoji SVG of every emoji (each of a pair)
+// Keeps public/twemoji.json — the Twemoji SVG of every emoji (each of a combination)
 // in src/data/pictures.json, one file (Twemoji file name → SVG), precached
 // by the service worker: the app shows a copy instead of an emoji the
 // device's font lacks (old phones). Twemoji graphics are CC BY 4.0

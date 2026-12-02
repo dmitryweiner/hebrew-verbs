@@ -34,8 +34,10 @@ export function serializePictures(pictures, ranks) {
 }
 
 /**
- * Entries from "<id> <what>" lines, what = an emoji (or a pair), "svg" or
- * "none"; blank lines and "#" comments are skipped. All get the given review.
+ * Entries from "<id> <what>" lines, what = one to three emoji, "svg",
+ * "none" or "=<other id>" (that verb's picture: a passive takes its
+ * active's, resolveRefs); blank lines and "#" comments are skipped. All get
+ * the given review.
  */
 export function parseBatch(text, review) {
   const entries = {};
@@ -44,9 +46,34 @@ export function parseBatch(text, review) {
     if (!id || id.startsWith('#')) continue;
     if (!what) throw new Error(`no picture for ${id}`);
     if (entries[id]) throw new Error(`${id} is given twice`);
-    entries[id] = what === 'svg' || what === 'none' ? { kind: what, review } : { kind: 'emoji', emoji: what, review };
+    if (what.startsWith('=')) entries[id] = { kind: 'ref', of: what.slice(1), review };
+    else entries[id] = what === 'svg' || what === 'none' ? { kind: what, review } : { kind: 'emoji', emoji: what, review };
   }
   return entries;
+}
+
+/**
+ * A batch with its "=<other id>" entries replaced by the other verb's
+ * picture, from the batch or from `pictures`; `copies` are the drawings to
+ * copy, [from id, to id].
+ */
+export function resolveRefs(batch, pictures) {
+  const entries = {};
+  const copies = [];
+  const source = (id, seen) => {
+    if (seen.has(id)) throw new Error(`a loop of references at ${id}`);
+    seen.add(id);
+    const entry = batch[id] ?? pictures[id];
+    if (!entry) throw new Error(`no picture of ${id}`);
+    return entry.kind === 'ref' ? source(entry.of, seen) : { id, entry };
+  };
+  for (const [id, entry] of Object.entries(batch)) {
+    const { id: from, entry: picture } = source(id, new Set());
+    const { kind, emoji } = picture;
+    entries[id] = kind === 'emoji' ? { kind, emoji, review: entry.review } : { kind, review: entry.review };
+    if (kind === 'svg' && from !== id) copies.push([from, id]);
+  }
+  return { entries, copies };
 }
 
 /**
@@ -92,7 +119,9 @@ export function reviewPage({ verbs, pictures, drawings, twemoji, query }) {
     e.kind === 'svg'
       ? (drawings.get(v.id) ?? '<p>нет файла</p>')
       : e.kind === 'emoji'
-        ? `<span class="emoji">${e.emoji}</span><span class="twemoji">${emojiParts(e.emoji)
+        ? `<span class="${emojiParts(e.emoji).length > 2 ? 'emoji trio' : 'emoji'}">${e.emoji}</span><span class="twemoji">${emojiParts(
+            e.emoji,
+          )
             .map((part) => `<img src="data:image/svg+xml,${encodeURIComponent(twemoji[emojiFile(part)] ?? '')}" alt="">`)
             .join('')}</span>`
         : '<p>без картинки</p>';
@@ -126,7 +155,7 @@ nav { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-block-end: 12px; }
 .art { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
 .art > div { display: grid; place-items: center; block-size: 128px; border-radius: 6px; position: relative; }
 .light { background: #fff; color: #142821; outline: 1px solid #dde; } .dark { background: #182823; color: #e4f0eb; }
-.art svg { inline-size: 112px; block-size: 112px; } .emoji { font-size: 60px; line-height: 1; white-space: nowrap; }
+.art svg { inline-size: 112px; block-size: 112px; } .emoji { font-size: 60px; line-height: 1; white-space: nowrap; } .emoji.trio { font-size: 40px; }
 .twemoji { position: absolute; inset-block-end: 4px; inset-inline-end: 4px; } .twemoji img { inline-size: 24px; }
 textarea { box-sizing: border-box; inline-size: 100%; margin-block: 8px 4px; font: inherit; }
 .buttons { display: flex; gap: 6px; flex-wrap: wrap; } button { font: inherit; padding: 4px 10px; }

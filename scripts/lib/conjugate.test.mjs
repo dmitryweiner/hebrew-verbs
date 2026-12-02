@@ -67,3 +67,96 @@ describe('conjugator on roots that only look weak', () => {
     ]);
   });
 });
+
+// Rules of the second thousand for verbs without a Wiktionary table (or whose
+// table's parameters do not tell the case): the spelling is Hspell's, the
+// nikud by the rule.
+describe('conjugator on the second thousand', () => {
+  const keys = ['past.3ms', 'past.1s', 'present.ms', 'future.3ms', 'infinitive.inf'];
+
+  it('keeps the נ of a פ"נ with noAssim in nifal, hifil and hufal: נִנְעַל, הִנְצִיחַ, הֻנְפַּק', () => {
+    expect(forms({ binyan: 'nifal', root: 'נעל', flags: { noAssim: true } }, keys)).toEqual([
+      'נִנְעַל ננעל',
+      'נִנְעַלְתִּי ננעלתי',
+      'נִנְעָל ננעל',
+      'יִנָּעֵל יינעל',
+      'לְהִנָּעֵל להינעל',
+    ]);
+    expect(forms({ binyan: 'hifil', root: 'נצח', flags: { noAssim: true } }, keys)).toEqual([
+      'הִנְצִיחַ הנציח',
+      'הִנְצַחְתִּי הנצחתי',
+      'מַנְצִיחַ מנציח',
+      'יַנְצִיחַ ינציח',
+      'לְהַנְצִיחַ להנציח',
+    ]);
+    expect(forms({ binyan: 'hufal', root: 'נפק', flags: { noAssim: true } }, keys.slice(0, 4))).toEqual([
+      'הֻנְפַּק הונפק',
+      'הֻנְפַּקְתִּי הונפקתי',
+      'מֻנְפָּק מונפק',
+      'יֻנְפַּק יונפק',
+    ]);
+  });
+
+  it('builds the nifal נִדּוֹן type with nifalDagesh, the 1st person with hiriq as Hspell', () => {
+    expect(forms({ binyan: 'nifal', root: 'דון', flags: { nifalDagesh: true } }, [...keys, 'future.1s'])).toEqual([
+      'נִדּוֹן נידון',
+      'נִדּוֹנְתִּי נידונתי',
+      'נִדּוֹן נידון',
+      'יִדּוֹן יידון',
+      'לְהִדּוֹן להידון',
+      'אִדּוֹן אידון',
+    ]);
+    // A guttural takes no dagesh: tsere, written with י.
+    expect(forms({ binyan: 'nifal', root: 'עור', flags: { nifalDagesh: true } }, keys)).toEqual([
+      'נֵעוֹר ניעור',
+      'נֵעוֹרְתִּי ניעורתי',
+      'נֵעוֹר ניעור',
+      'יֵעוֹר ייעור',
+      'לְהֵעוֹר להיעור',
+    ]);
+  });
+
+  it('conjugates a geminate hufal as a hollow one: הוּקַל', () => {
+    expect(forms({ binyan: 'hufal', root: 'קלל' }, keys.slice(0, 4))).toEqual([
+      'הוּקַל הוקל',
+      'הוּקַלְתִּי הוקלתי',
+      'מוּקָל מוקל',
+      'יוּקַל יוקל',
+    ]);
+  });
+
+  it('conjugates a pual ל"ה: נֻקָּה, מְנֻקֶּה / מְנֻקָּה', () => {
+    expect(forms({ binyan: 'pual', root: 'נקה' }, [...keys.slice(0, 4), 'present.fs', 'future.2fs'])).toEqual([
+      'נֻקָּה נוקה',
+      'נֻקֵּיתִי נוקיתי',
+      'מְנֻקֶּה מנוקה',
+      'יְנֻקֶּה ינוקה',
+      'מְנֻקָּה מנוקה',
+      'תְּנֻקִּי תנוקי',
+    ]);
+  });
+
+  it('writes a consonantal ו or י next to the ו of a vowel once: דווח, מיורט, לצווח', () => {
+    expect(forms({ binyan: 'pual', root: 'דוח' }, ['past.3ms', 'present.ms'])).toEqual(['דֻּוַּח דווח', 'מְדֻוָּח מדווח']);
+    // A pual before ר takes holam: יֹרַט.
+    expect(forms({ binyan: 'pual', root: 'ירט' }, ['past.3ms', 'present.ms'])).toEqual(['יֹרַט יורט', 'מְיֹרָט מיורט']);
+    expect(forms({ binyan: 'paal', root: 'צוח', flags: { strong: true } }, ['infinitive.inf'])).toEqual(['לִצְוֹחַ לצווח']);
+  });
+
+  it('keeps the yod of a hifil with yodHifil: הֵיטִיב', () => {
+    expect(forms({ binyan: 'hifil', root: 'יטב', flags: { yodHifil: true } }, keys)).toEqual([
+      'הֵיטִיב היטיב',
+      'הֵיטַבְתִּי היטבתי',
+      'מֵיטִיב מיטיב',
+      'יֵיטִיב ייטיב',
+      'לְהֵיטִיב להיטיב',
+    ]);
+  });
+
+  it('gives a ה-initial paal ל"ה the future with segol with segolPrefix, the infinitive with patah: יֶהֱגֶה, לַהֲגוֹת', () => {
+    expect(forms({ binyan: 'paal', root: 'הגה', flags: { segolPrefix: true } }, ['future.3ms', 'infinitive.inf'])).toEqual([
+      'יֶהֱגֶה יהגה',
+      'לַהֲגוֹת להגות',
+    ]);
+  });
+});

@@ -70,6 +70,30 @@ describe('he-ru and ru-he', () => {
     }
   });
 
+  it('look past the band when its verbs share a translation with each other', () => {
+    // The 25 nearest are one word in effect; three more apart lie beyond the band.
+    const base = verb('אכל');
+    const clone = (rank: number, ru: string): Verb => ({
+      ...base,
+      id: `v${rank}`,
+      rank,
+      ru: [ru],
+      lemma: { ...base.lemma, nikud: `v${rank}`, plain: `v${rank}` },
+    });
+    const asked = clone(100, 'спросить');
+    const list = [
+      asked,
+      ...Array.from({ length: 25 }, (_, i) => clone(101 + i, 'то же')),
+      clone(126, 'а'),
+      clone(127, 'б'),
+      clone(128, 'в'),
+    ];
+    const q = makeQuestion('he-ru', asked, list, 'plain', seededRandom(1));
+    if (q.kind !== 'he-ru') throw new Error(q.kind);
+    expect(q.options).toHaveLength(OPTION_COUNT);
+    expect(q.options.filter((o) => o.ru[0] === 'то же')).toHaveLength(1);
+  });
+
   it('never offer a verb that shares a translation: no говорить among the options for сказать', () => {
     for (let seed = 1; seed <= 30; seed++) {
       const q = makeQuestion('ru-he', verb('אמר'), verbs, 'plain', seededRandom(seed));

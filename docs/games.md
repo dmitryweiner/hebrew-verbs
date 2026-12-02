@@ -186,7 +186,7 @@ link in the settings' statistics (the header has no room on a phone).
 - Every game by part, its name a link to the game. A game never answered
   says "Ещё не играли." and nothing else.
 - A played game: four tiles — learned of the open verbs ("0 из 20", as on
-  the home page), open of the game's pool ("20 из 1000"), the share of right
+  the home page), open of the game's pool ("20 из 2000"), the share of right
   answers of all its answers, and the number of answers.
 - Its hardest verbs, at most five: the verbs of its pool answered wrong at
   least once, the highest error rate (`errorRate`, smoothed as for the

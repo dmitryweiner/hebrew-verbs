@@ -31,8 +31,10 @@ export function fromWiktionary(params) {
   if (!binyan) throw new Error(`unknown binyan ${params[1]}`);
   // The root is one parameter (חשׁב) or one per letter (ק, ו, ה); shin is the default.
   const letters = [params[2], params[3], params[4], params[5]].filter(Boolean).join('');
-  const root = letters.replace(STRAY_POINTS, '');
-  if (root.replace(/[\u05BF\u05C2]/gu, '').length > 4) throw new Error(`five-letter root ${root}`);
+  // A final ה with mappiq is a consonant (גבהּ): the point is kept.
+  const mappiq = /ה\u05BC[\u0591-\u05C7]*$/u.test(letters);
+  const root = letters.replace(STRAY_POINTS, '') + (mappiq ? '\u05BC' : '');
+  if (root.replace(/[\u05BF\u05C2\u05BC]/gu, '').length > 4) throw new Error(`five-letter root ${root}`);
   const c1 = root[0];
   const flags = {};
   const notes = [];

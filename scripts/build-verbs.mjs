@@ -45,8 +45,8 @@ const verbs = readList().map((v) => {
     id: v.lemma,
     rank: v.rank,
     binyan: v.binyan,
-    // Without the sin dot and the "no dagesh" mark of the conjugator's input.
-    root: v.root.replace(/[ֿׁׂ]/gu, '').split(''),
+    // Without the sin dot, the "no dagesh" mark and the mappiq of the conjugator's input.
+    root: v.root.replace(/[\u05BC\u05BF\u05C1\u05C2]/gu, '').split(''),
     ru: ru.get(v.lemma),
     lemma: infinitive ?? form(forms['past.3ms'], variants['past.3ms']),
     infinitive,

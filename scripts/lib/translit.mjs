@@ -66,6 +66,8 @@ export function translit(segs, { key, binyan }) {
     const n = segs[k + 1];
     if (isVowelLetter(s, k, segs)) {
       if (s.v === 'o' || s.v === 'U') toks.push({ t: 'v', ch: VOWEL[s.v] });
+      // A final ה with mappiq is silent, its furtive patah sounds: הִגְבִּיהַּ -> hигбиа.
+      if (s.furtive) toks.push({ t: 'v', ch: 'a' });
       return;
     }
     if (s.furtive) toks.push({ t: 'v', ch: 'a' });

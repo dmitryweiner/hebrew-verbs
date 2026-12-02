@@ -59,23 +59,67 @@ function arrange<T>(right: T, others: readonly T[], rng: Random): { options: T[]
   return { options, answer: options.indexOf(right) };
 }
 
+/** The verbs in order of frequency, sorted once per list. */
+const byRank = new WeakMap<readonly Verb[], readonly Verb[]>();
+
+function sortedByRank(verbs: readonly Verb[]): readonly Verb[] {
+  let sorted = byRank.get(verbs);
+  if (!sorted) {
+    sorted = verbs.toSorted((a, b) => a.rank - b.rank);
+    byRank.set(verbs, sorted);
+  }
+  return sorted;
+}
+
+/** The verbs of a kind nearest to `verb` in frequency first, a tie to the more frequent. */
+function* nearest(verb: Verb, sorted: readonly Verb[], ofKind: (v: Verb) => boolean): Generator<Verb> {
+  let hi = sorted.findIndex((v) => v.rank >= verb.rank);
+  if (hi < 0) hi = sorted.length;
+  let lo = hi - 1;
+  while (lo >= 0 || hi < sorted.length) {
+    const below = sorted[lo];
+    const above = sorted[hi];
+    let next: Verb | undefined;
+    if (below && (!above || verb.rank - below.rank <= above.rank - verb.rank)) {
+      next = below;
+      lo--;
+    } else {
+      next = above;
+      hi++;
+    }
+    if (next && ofKind(next)) yield next;
+  }
+}
+
 /**
  * Up to OPTION_COUNT - 1 verbs to offer next to `verb`: none shares a
  * translation or a shown headword with it or with each other. Taken at random
  * from the BAND nearest in frequency, of the same kind (with or without an
- * infinitive) where possible.
+ * infinitive) where possible. The candidates are walked outwards from the
+ * verb, not sorted: a task costs the same with 1000 verbs or 2000.
  */
 function distractors(verb: Verb, verbs: readonly Verb[], spelling: Spelling, rng: Random): Verb[] {
   const apart = (a: Verb, b: Verb) => a.id !== b.id && !sharesTranslation(a, b) && spell(a.lemma, spelling) !== spell(b.lemma, spelling);
-  const otherKind = (v: Verb) => Number((v.infinitive === undefined) !== (verb.infinitive === undefined));
-  const near = verbs
-    .filter((v) => apart(v, verb))
-    .toSorted((a, b) => otherKind(a) - otherKind(b) || Math.abs(a.rank - verb.rank) - Math.abs(b.rank - verb.rank) || a.rank - b.rank);
-  const chosen: Verb[] = [];
-  for (const v of [...shuffle(near.slice(0, BAND), rng), ...near.slice(BAND)]) {
-    if (chosen.length === OPTION_COUNT - 1) break;
-    if (chosen.every((c) => apart(c, v))) chosen.push(v);
+  const sameKind = (v: Verb) => (v.infinitive === undefined) === (verb.infinitive === undefined);
+  const sorted = sortedByRank(verbs);
+  function* candidates(): Generator<Verb> {
+    for (const v of nearest(verb, sorted, sameKind)) if (apart(v, verb)) yield v;
+    for (const v of nearest(verb, sorted, (x) => !sameKind(x))) if (apart(v, verb)) yield v;
   }
+  // Read by hand: a for…of that breaks would close the generator for the rest.
+  const rest = candidates();
+  const band: Verb[] = [];
+  for (let n = rest.next(); !n.done; n = rest.next()) {
+    band.push(n.value);
+    if (band.length === BAND) break;
+  }
+  const chosen: Verb[] = [];
+  const take = (v: Verb) => {
+    if (chosen.every((c) => apart(c, v))) chosen.push(v);
+    return chosen.length === OPTION_COUNT - 1;
+  };
+  for (const v of shuffle(band, rng)) if (take(v)) return chosen;
+  for (let n = rest.next(); !n.done; n = rest.next()) if (take(n.value)) return chosen;
   return chosen;
 }
 

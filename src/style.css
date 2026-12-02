@@ -472,6 +472,12 @@ a.meet-link:hover {
   inline-size: 1em;
   block-size: 1em;
 }
+/* Three emoji: smaller, and the box widens to hold them (decision 86). */
+.picture.emoji.trio {
+  inline-size: auto;
+  min-inline-size: 72px;
+  font-size: 2rem;
+}
 /* An own drawing: its currentColor lines as a mask filled with the text colour. */
 .picture.drawing {
   background: currentColor;

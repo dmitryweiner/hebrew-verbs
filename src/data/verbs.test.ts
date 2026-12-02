@@ -18,8 +18,8 @@ const formsOf = (v: Verb): [string, Form][] => [
 ];
 
 describe('the verb data', () => {
-  it('has the 1000 verbs in order of frequency, ids unique', () => {
-    expect(verbs).toHaveLength(1000);
+  it('has the 2000 verbs in order of frequency, ids unique', () => {
+    expect(verbs).toHaveLength(2000);
     expect(verbs.map((v) => v.rank)).toEqual(verbs.map((_, i) => i + 1));
     expect(new Set(verbs.map((v) => v.id)).size).toBe(verbs.length);
   });
@@ -75,6 +75,13 @@ describe('the verb data', () => {
     );
     // Decided otherwise, by hand (data/verbs.tsv, the notes "checked: …").
     const decided = new Set(['יצר future.1s', 'נע literary.2fp', 'נע literary.3fp']);
+    // שָׁבַתִּי, Hspell שבתתי.
+    for (const id of ['שבת', 'הושבת']) for (const p of ['1s', '2ms', '2fs', '2mp', '2fp']) decided.add(`${id} past.${p}`);
+    // The future of נשב as Wiktionary יִנְשֹׁב, Hspell יישוב; of נקע as Wiktionary יִקַּע, Hspell יינקע.
+    for (const id of ['נשב', 'נקע']) {
+      for (const p of ['1s', '2ms', '2fs', '3ms', '3fs', '1p', '2mp', '2fp', '3mp', '3fp']) decided.add(`${id} future.${p}`);
+      for (const p of ['2fp', '3fp']) decided.add(`${id} literary.${p}`);
+    }
     const bad: string[] = [];
     for (const v of verbs) {
       const tenses: [string, Partial<Record<string, Form>> | undefined][] = [

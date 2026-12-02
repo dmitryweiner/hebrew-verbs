@@ -2,7 +2,8 @@
 // a round of a part-1 game and of a tense game run to their results, each
 // after meeting its verbs (the answer's card as wide as the options), a meeting of part 3 leads to its game, a typed
 // answer is taken, the dictionary finds a verb by a form and opens its card,
-// the menorah opens a binyan and leads to an example's card, the progress
+// a picture of three emoji fits its card on a phone, the menorah opens a
+// binyan and leads to an example's card, the progress
 // page shows a played game and resets it, the about page gives the sources
 // and the version, no horizontal scroll on a phone (home, game, dictionary,
 // card, menorah, progress and about screens), the menorah's arms meet its
@@ -141,10 +142,13 @@ try {
   await step('the dictionary finds a verb by a form on a phone and opens its card', async () => {
     const { page, context } = await app.open({ viewport: VIEWPORTS.phone });
     await page.goto(app.base);
+    // The full list first: 2000 verbs drawn at once.
+    const opened = Date.now();
     await page.locator('.dict-link').click();
-    // The full list first: 1000 verbs drawn at once.
     await page.locator('.dict-results li').first().waitFor();
-    check((await page.locator('.dict-results li').count()) >= 1000, 'the empty search does not list every verb');
+    const drawn = Date.now() - opened;
+    check((await page.locator('.dict-results li').count()) >= 2000, 'the empty search does not list every verb');
+    console.log(`    the full list drawn in ${drawn} ms`);
     const started = Date.now();
     await page.locator('.dict-search input').fill('אכלתי');
     await page.locator('.dict-results li .hit').first().waitFor();
@@ -157,6 +161,20 @@ try {
     check((await page.locator('.verb-page .listen').count()) === 24, 'the card has not a 🔊 per form');
     await page.locator('.verb-page .back').click();
     check((await page.locator('.dict-search input').inputValue()) === 'אכלתי', 'the card does not lead back to the search');
+    await context.close();
+  });
+
+  await step('a picture of three emoji on a phone holds them all and stays clear of the headword (decision 86)', async () => {
+    const { page, context } = await app.open({ viewport: VIEWPORTS.phone });
+    // ניסח: 💭➡️📝.
+    await page.goto(`${app.base}#/dict/${encodeURIComponent('ניסח')}`);
+    const picture = page.locator('.verb-head .picture.trio');
+    await picture.waitFor();
+    const fits = await picture.evaluate((el) => el.scrollWidth <= el.clientWidth);
+    check(fits, 'the three emoji spill out of their box');
+    const box = await picture.boundingBox();
+    const text = await page.locator('.verb-head .verb-text').boundingBox();
+    check(box && text && (box.x + box.width <= text.x || text.x + text.width <= box.x), 'the picture overlaps the headword');
     await context.close();
   });
 
@@ -206,7 +224,7 @@ try {
     await game.locator('.tiles').waitFor();
     check((await page.locator('.game-stats').count()) === 9, 'the page has not nine games');
     check(
-      (await game.locator('.tiles dd').allTextContents()).join(' | ') === '0 из 20 | 20 из 1000 | 33\u00a0% | 3',
+      (await game.locator('.tiles dd').allTextContents()).join(' | ') === '0 из 20 | 20 из 2000 | 33\u00a0% | 3',
       'the tiles are wrong',
     );
     await game.locator('.hardest a').click();
@@ -265,6 +283,8 @@ try {
           ['dictionary-form', `#/dict?q=${encodeURIComponent('אוכל')}`, '.hit'],
           // The longest translations and a picture: התחתן, "жениться, выходить замуж".
           ['card', `#/dict/${encodeURIComponent('התחתן')}`, '.forms'],
+          // A picture of three emoji: ניסח, 💭➡️📝.
+          ['card-trio', `#/dict/${encodeURIComponent('ניסח')}`, '.forms'],
           ['menorah', '#/menorah', '.menorah .branch'],
           // The longest model forms: hitpael's.
           ['menorah-hitpael', '#/menorah/hitpael', '.binyan-card .model'],

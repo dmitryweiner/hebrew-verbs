@@ -15,7 +15,7 @@ export type PictureEntry = ({ kind: 'emoji'; emoji: string } | { kind: 'svg' } |
 export type Pictures = Record<string, PictureEntry>;
 
 /**
- * What the app shows: emoji (one or a pair, 🧠💭) or a drawing. twemoji names
+ * What the app shows: emoji (one to three, 🧠💭) or a drawing. twemoji names
  * each emoji's copy in public/twemoji.json (one file, file name → SVG) for a
  * device whose font lacks it.
  */

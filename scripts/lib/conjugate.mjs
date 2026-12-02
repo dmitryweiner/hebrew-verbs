@@ -32,21 +32,28 @@
 //   noChataf       guttural C1 keeps a silent sheva: יַחְשֹׁב (nochataf)
 //   keepPrefix     no guttural change of the prefix: יִהְיֶה
 //   hatafSegol     a word-initial guttural takes hataf segol: הֱיִיתֶם
-//   segolPrefix    hifil past with segol: הֶרְאָה
+//   segolPrefix    hifil past with segol: הֶרְאָה; paal future of a ה-initial
+//                  ל"ה with segol: יֶהֱגֶה
 //   noPresent      no present tense (היה)
 //   omit           tenses without forms: ['future', 'literary', 'infinitive'] (נהיה)
 //   patahPrefix    paal ח ל"ה/ל"א with patah: יַחֲנֶה (fut_pre_stem)
 //   segolateInfinitive  לָקַחַת-type infinitive
 //   hollow         treat as ע"ו/ע"י even if C2 is not ו/י
-//   noAssim        paal פ"נ keeping its נ: יִנְשֹׁם (assim=-)
+//   noAssim        פ"נ keeping its נ: paal יִנְשֹׁם (assim=-), nifal נִנְעַל,
+//                  hifil הִנְצִיחַ, hufal הֻנְפַּק
 //   strong         a root that looks hollow or geminate is strong: הִרְוִיחַ, הִפְלִיל
 //   polel          piel and hitpael on the polel stem: פּוֹצֵץ, שׂוֹחֵחַ,
 //                  הִתְמוֹדֵד, הִתְעוֹרֵר (Wiktionary po, hitpo)
+//   nifalDagesh    nifal hollow with hiriq and dagesh: נִדּוֹן, נִזּוֹק (not נָדוֹן)
+//   yodHifil       hifil פ"י keeping its yod after tsere: הֵיטִיב, מֵיטִיב
 //   override       { 'infinitive.inf': pattern, ... } for single forms (inf)
 // Pual and hufal have no infinitive. A four-letter root (שחרר) takes the
-// piel, pual and hitpael patterns with the doubled C2 split in two.
-// Not covered yet: pual ל"ה, geminates outside hifil (paal סַבּוֹתִי,
-// nifal נָסַב), five-letter roots.
+// piel, pual and hitpael patterns with the doubled C2 split in two, and the
+// hifil with C2 C3 in a row (הִשְׁפְּרִיץ). A final ה with mappiq (גבהּ) is a
+// consonant: גָּבַהּ, הִגְבִּיהַּ. A root letter with rafe (רכֿל) takes no
+// dagesh: רִכֵל, as spoken.
+// Not covered yet: geminates in paal and nifal (סַבּוֹתִי, נָסַב), five-letter
+// roots.
 
 import { translit } from './translit.mjs';
 
@@ -105,10 +112,15 @@ function parse(pattern, root) {
   return segs;
 }
 
+/** A final root ה with mappiq: a consonant, גָּבַהּ. */
+const isMappiq = (s) => s.l === 'ה' && s.dot === DAGESH && s.root !== 0;
+
 const isVowelLetter = (s) => s.root === 0 && ((s.l === 'ו' && (s.v === 'o' || s.v === 'U')) || (s.v === '' && 'ויאה'.includes(s.l)));
 
 /** Phonology, in order. `opts`: verb flags plus { binyan }. */
 function rules(segs, opts) {
+  // A letter with rafe takes no dagesh forte either: רִכֵל, מִשְׁתַּפֵן.
+  for (const s of segs) if (s.dot === RAFE) s.forte = false;
   // Assimilation into the suffix: נָתַן+תִּי -> נָתַתִּי, הֵבִין+נוּ -> הֵבַנּוּ.
   for (let k = 0; k < segs.length - 1; k++) {
     const a = segs[k];
@@ -128,7 +140,7 @@ function rules(segs, opts) {
     if (!s.forte || s.root === 0 || !NO_DOUBLING.has(s.l)) continue;
     s.forte = false;
     const prev = segs[k - 1];
-    if (prev?.v === 'i' && ('אר'.includes(s.l) || opts.binyan === 'nifal')) {
+    if (prev?.v === 'i' && ('אר'.includes(s.l) || opts.binyan === 'nifal' || (opts.geminate && s.root === 3))) {
       prev.v = 'E';
       // Not in a geminate: מְפֵרָה -> מפרה (as Hspell).
       prev.compensatory = !(opts.geminate && s.root === 3);
@@ -136,6 +148,8 @@ function rules(segs, opts) {
     if (prev?.v === 'e' && prev.root === 0 && opts.binyan === 'nifal') prev.compensatory = true;
     // Patah -> kamatz before א/ר: מְבָרֵךְ, הִתְרָאָה.
     if (prev?.v === 'a' && 'אר'.includes(s.l)) prev.v = 'A';
+    // Pual kubutz -> holam before א/ר: גֹּרַשׁ (but פֻּעַל: ע doubles virtually).
+    if (prev?.v === 'u' && 'אר'.includes(s.l) && opts.binyan === 'pual') prev.v = 'o';
   }
   // Prefix + guttural first root letter with silent sheva: יִעְבֹד -> יַעֲבֹד.
   for (let k = 1; k < segs.length; k++) {
@@ -156,7 +170,13 @@ function rules(segs, opts) {
     } else if (p.v === 'a') {
       // Hifil present, future, infinitive: מַאֲמִין, יַעֲבִיר.
       s.v = '~a';
-    } else if (p.v === 'e' || s.l === 'א' || opts.binyan === 'nifal' || opts.binyan === 'hifil') {
+    } else if (
+      p.v === 'e' ||
+      s.l === 'א' ||
+      opts.binyan === 'nifal' ||
+      opts.binyan === 'hifil' ||
+      (opts.segolPrefix && opts.binyan === 'paal' && p.v === 'i' && p.l !== 'ל')
+    ) {
       p.v = 'e';
       s.v = '~e';
     } else if (p.v === 'i') {
@@ -217,7 +237,7 @@ function rules(segs, opts) {
   // Tsere/hiriq/holam before a closing ח/ע: תַּגֵּעְנָה -> תַּגַּעְנָה.
   for (let k = 1; k < segs.length; k++) {
     const s = segs[k];
-    if (s.root !== opts.last || (s.l !== 'ח' && s.l !== 'ע') || s.v !== ':') continue;
+    if (s.root !== opts.last || (s.l !== 'ח' && s.l !== 'ע' && !isMappiq(s)) || s.v !== ':') continue;
     const p = segs[k - 1];
     if (p.v === 'E' || p.v === 'o') p.v = 'a';
   }
@@ -229,7 +249,7 @@ function rules(segs, opts) {
   });
   // Furtive patah: שׁוֹמֵעַ, הִגִּיעַ.
   const last = segs[segs.length - 1];
-  if ((last.l === 'ח' || last.l === 'ע') && last.v === '') {
+  if ((last.l === 'ח' || last.l === 'ע' || isMappiq(last)) && last.v === '') {
     const p = segs[segs.length - 2];
     const before = isVowelLetter(p) ? segs[segs.length - 3]?.v : p.v;
     if (before !== 'a' && before !== 'A') last.furtive = true;
@@ -242,7 +262,7 @@ function render(segs) {
   segs.forEach((s, k) => {
     const isLast = k === segs.length - 1;
     let l = isLast && FINAL[s.l] ? FINAL[s.l] : s.l;
-    if (s.dot && s.dot !== RAFE) l += s.dot;
+    if (s.dot && s.dot !== RAFE && !(isMappiq(s) && !isLast)) l += s.dot;
     if (s.forte || s.lene || s.v === 'U') l += DAGESH;
     let v = s.v === 'U' ? '' : (MARK[s.v] ?? '');
     if (isLast && s.v === '' && l.startsWith('ך')) v = MARK[':'];
@@ -269,16 +289,19 @@ function plene(segs, opts) {
     const isLast = k === segs.length - 1;
     let l = isLast && FINAL[s.l] ? FINAL[s.l] : s.l;
     const consonantal = !isVowelLetter(s) || (s.l === 'ו' && s.root !== 0);
+    // The vowel before wrote its ו already: דּוּוַח -> דווח, מְגֻיָּס -> מגויס.
+    const afterMater = p && (p.v === 'u' || p.v === 'o' || p.v === 'Q');
     if (s.l === 'ו' && s.root !== 0 && k > 0 && !isLast) {
-      if (!isVowelLetter(p ?? {}) && !(n && n.l === 'ו' && isVowelLetter(n))) l = 'וו';
+      if (!isVowelLetter(p ?? {}) && !afterMater && !(n && n.l === 'ו' && isVowelLetter(n))) l = 'וו';
     }
     if (s.l === 'י' && s.root !== 0 && k > 0 && !isLast && consonantal && !s.quiet) {
       // Not next to a vowel letter (הָיָה -> היה, הָיוּ -> היו), not after a silent sheva.
-      const nearMater = (n && isVowelLetter(n)) || (p && isVowelLetter(p));
+      const nearMater = (n && isVowelLetter(n)) || (p && isVowelLetter(p)) || afterMater || s.v === 'u' || s.v === 'o';
       if (!nearMater && p.l !== 'י' && s.v !== 'i') l = 'יי';
     }
     out += l;
-    if (s.v === 'o' && !(s.l === 'ו' && s.root === 0)) {
+    // A doubled consonantal ו takes no third for its holam: לִצְוֹחַ -> לצווח.
+    if (s.v === 'o' && !(s.l === 'ו' && s.root === 0) && l !== 'וו') {
       const quietAlef = n && n.l === 'א' && n.v === '' && n.root === 1;
       if (!quietAlef) out += 'ו';
     }
@@ -501,6 +524,16 @@ function polelStem(root) {
 }
 
 function pual(root) {
+  if (root[2][0] === 'ה')
+    // נֻקָּה, נֻקֵּיתִי, מְנֻקֶּה / מְנֻקָּה, יְנֻקֶּה.
+    return {
+      ...ls.past({ c: '1u2*', v12: 'E' }),
+      'present.ms': 'מ%1u2*eה',
+      'present.fs': 'מ%1u2*Aה',
+      'present.mp': 'מ%1u2*iים',
+      'present.fp': 'מ%1u2*וoת',
+      ...future({ base: (p) => `${p}%1u2*eה`, vowelEnd: (p) => `${p}%1u2*`, literary: (p) => `${p}%1u2*eינAה` }),
+    };
   return {
     ...past({ c: '1u2*a3', third: '1u2*a3', thirdV: '1u2*%3' }),
     'present.ms': 'מ%1u2*A3',
@@ -512,13 +545,13 @@ function pual(root) {
 }
 
 function hufal(root, f) {
-  const [c1, c2] = root.map((r) => r[0]);
-  // The stem up to the consonant before C3: strong הֻשְׁ־ל, hollow הוּ־כ,
-  // פ"י/ו הוּ־ר, פ"נ (and assim) הֻ־גּ.
+  const [c1, c2, c3] = root.map((r) => r[0]);
+  // The stem up to the consonant before C3: strong הֻשְׁ־ל, hollow and
+  // geminate הוּ־כ (הוּקַל), פ"י/ו הוּ־ר, פ"נ (and assim) הֻ־גּ.
   const stem = (pre) =>
-    (c2 === 'ו' || c2 === 'י') && !f.strong
+    (c2 === 'ו' || c2 === 'י' || c2 === c3) && !f.strong
       ? `${pre}וU1`
-      : c1 === 'נ' || f.assim
+      : (c1 === 'נ' && !f.noAssim) || f.assim
         ? `${pre}u2*`
         : c1 === 'י' || c1 === 'ו'
           ? `${pre}וU2`
@@ -571,7 +604,8 @@ function hifil(root, f) {
     };
   // The stem up to C2: strong הִפְ־ס, פ"נ (and פ"י with assim) הִ־גּ, פ"י/ו הוֹ־ד.
   const assimilated = (c1 === 'נ' && !f.noAssim) || f.assim;
-  const stem = (pre, v) => (assimilated ? `${pre}${v}2*` : c1 === 'י' || c1 === 'ו' ? `${pre}וo2` : `${pre}${v}1:2`);
+  const stem = (pre, v) =>
+    assimilated ? `${pre}${v}2*` : f.yodHifil ? `${pre}Eי2` : c1 === 'י' || c1 === 'ו' ? `${pre}וo2` : `${pre}${v}1:2`;
   if (c3 === 'ה')
     return {
       'past.1s': `${stem('ה', pastV)}Eיתiי`,
@@ -607,29 +641,34 @@ function hifil(root, f) {
 
 function nifal(root, f) {
   const [c1, c2, c3] = root.map((r) => r[0]);
-  if ((c2 === 'ו' || c2 === 'י') && c3 !== 'ה' && !f.strong)
-    // Hollow: נָסוֹג, יִסּוֹג; the past as spoken and Hspell: נָסוֹגְתִּי, not נְסוּגוֹתִי.
+  if ((c2 === 'ו' || c2 === 'י') && c3 !== 'ה' && !f.strong) {
+    // Hollow: נָסוֹג, יִסּוֹג; the past as spoken and Hspell: נָסוֹגְתִּי, not
+    // נְסוּגוֹתִי. With nifalDagesh the future's hiriq and dagesh: נִדּוֹן.
+    const P = f.nifalDagesh ? 'נi1*' : 'נA1';
+    const Pv = f.nifalDagesh ? 'נi1*' : 'נ%1';
     return {
-      'past.1s': 'נA1וo3:תiי',
-      'past.2ms': 'נA1וo3:תA',
-      'past.2fs': 'נA1וo3:ת:',
-      'past.3ms': 'נA1וo3',
-      'past.3fs': 'נA1וo3Aה',
-      'past.1p': 'נA1וo3:נוU',
-      'past.2mp': 'נA1וo3:תeם',
-      'past.2fp': 'נA1וo3:תeן',
-      'past.3p': 'נA1וo3וU',
-      'present.ms': 'נA1וo3',
-      'present.fs': 'נ%1וo3Aה',
-      'present.mp': 'נ%1וo3iים',
-      'present.fp': 'נ%1וo3וoת',
+      'past.1s': `${P}וo3:תiי`,
+      'past.2ms': `${P}וo3:תA`,
+      'past.2fs': `${P}וo3:ת:`,
+      'past.3ms': `${P}וo3`,
+      'past.3fs': `${P}וo3Aה`,
+      'past.1p': `${P}וo3:נוU`,
+      'past.2mp': `${P}וo3:תeם`,
+      'past.2fp': `${P}וo3:תeן`,
+      'past.3p': `${P}וo3וU`,
+      'present.ms': `${P}וo3`,
+      'present.fs': `${Pv}וo3Aה`,
+      'present.mp': `${Pv}וo3iים`,
+      'present.fp': `${Pv}וo3וoת`,
       ...future({
-        base: (p) => `${p}${p === 'א' ? 'e' : 'i'}1*וo3`,
+        // The 1st person of the נִדּוֹן type with hiriq, as Hspell: אִדּוֹן (אידון).
+        base: (p) => `${p}${p === 'א' && !f.nifalDagesh ? 'e' : 'i'}1*וo3`,
         vowelEnd: (p) => `${p}i1*וo3`,
         literary: (p) => `${p}i1*o3:נAה`,
       }),
       'infinitive.inf': 'ל%הi1*וo3',
     };
+  }
   // ל"ה with ע takes patah: נַעֲשָׂה (but נֶהֱנָה).
   const L = c1 === 'ע' ? 'נa' : 'נi';
   if (root[2][0] === 'ה')
@@ -650,7 +689,7 @@ function nifal(root, f) {
   const v2 = root[2][0] === 'ח' || root[2][0] === 'ע' ? 'a' : 'E';
   // Past and present נִכְנַס, פ"ו/פ"י נוֹסַף; the future has ו for both: יִוָּסֵף, יִוָּלֵד.
   // Up to C2: נִכְ־נ, פ"נ נִ־תּ (נִתַּן), פ"ו/פ"י נוֹ־ס.
-  const N = c1 === 'נ' ? 'נi2*' : c1 === 'ו' || c1 === 'י' ? 'נוo2' : 'נi1:2';
+  const N = c1 === 'נ' && !f.noAssim ? 'נi2*' : c1 === 'ו' || c1 === 'י' ? 'נוo2' : 'נi1:2';
   return {
     ...past({ c: `${N}a3`, third: `${N}a3`, thirdV: `${N}%3` }),
     'present.ms': `${N}A3`,
@@ -713,9 +752,12 @@ function metathesis(segs) {
 
 const BUILD = { paal, nifal, piel, pual, hifil, hufal, hitpael };
 
-/** Root letters with an optional shin/sin dot or rafe: 'עשׂה' -> ['ע', 'שׂ', 'ה']; פֿ never takes a dagesh. */
+/**
+ * Root letters with an optional shin/sin dot, rafe or mappiq: 'עשׂה' -> ['ע',
+ * 'שׂ', 'ה']; פֿ never takes a dagesh, הּ is a consonant.
+ */
 export function splitRoot(root) {
-  const letters = typeof root === 'string' ? root.match(/.[\u05C1\u05C2\u05BF]?/gu) : root;
+  const letters = typeof root === 'string' ? root.match(/.[\u05C1\u05C2\u05BF\u05BC]?/gu) : root;
   const plain = { ך: 'כ', ם: 'מ', ן: 'נ', ף: 'פ', ץ: 'צ' };
   return letters.map((r) => (r === 'ש' ? `ש${SHIN_DOT}` : (plain[r] ?? r)));
 }
@@ -729,10 +771,17 @@ export function conjugate({ binyan, root, flags = {} }) {
   // Nifal פ"י is conjugated as פ"ו: נוֹלַד, יִוָּלֵד.
   if (binyan === 'nifal' && r[0][0] === 'י') r[0] = ['ו', undefined];
   const quad = r.length === 4;
+  // A final ה with mappiq takes the patterns of a final guttural: גָּבַהּ as שָׁלַח.
+  const shape = r.at(-1)[0] === 'ה' && r.at(-1)[1] === DAGESH ? [...r.slice(0, -1), ['ח', undefined]] : r;
   // A quadriliteral takes the triliteral patterns of C1 C2 C4 with the
-  // doubled C2 split in two: דִּבֵּר -> שִׁחְרֵר (2* -> 2:3, 3 -> 4).
-  const patterns = BUILD[binyan](quad ? [r[0], r[1], r[3]] : r, flags);
-  if (quad) for (const k of Object.keys(patterns)) patterns[k] = patterns[k].replaceAll('3', '4').replaceAll('2*', '2:3');
+  // doubled C2 split in two: דִּבֵּר -> שִׁחְרֵר (2* -> 2:3, 3 -> 4). The
+  // hifil puts C2 C3 in a row: הִשְׁפְּרִיץ.
+  const patterns = BUILD[binyan](quad ? [shape[0], shape[1], shape[3]] : shape, flags);
+  if (quad)
+    for (const k of Object.keys(patterns)) {
+      patterns[k] = patterns[k].replaceAll('3', '4').replaceAll('2*', '2:3');
+      if (binyan === 'hifil') patterns[k] = patterns[k].replaceAll('1:2', '1:2%3');
+    }
   const opts = { ...flags, binyan, last: r.length, geminate: !quad && !flags.strong && r[1][0] === r[2][0] };
   for (const [k, v] of Object.entries(flags.override ?? {})) patterns[k] = v;
   const out = {};

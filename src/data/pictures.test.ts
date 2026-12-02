@@ -15,6 +15,7 @@ const drawings = resolve(import.meta.dirname, '../../public/pictures');
 const twemoji: Record<string, unknown> = JSON.parse(read('../../public/twemoji.json'));
 
 const MAX_BYTES = 4096;
+const count = (emoji: string) => emojiParts(emoji).length;
 const BANNED = new Set(['text', 'tspan', 'title', 'desc', 'script', 'style', 'foreignObject', 'image', 'a', 'use']);
 const PAINTS = new Set(['none', 'currentColor']);
 
@@ -48,6 +49,10 @@ describe('the pictures', () => {
 
   it('carry a comment where a drawing is to be redone', () => {
     expect(entries.filter(([, e]) => e.review === 'redo' && !e.comment).map(([id]) => id)).toEqual([]);
+  });
+
+  it('are one to three emoji (decision 86)', () => {
+    expect(entries.filter(([, e]) => e.kind === 'emoji' && (count(e.emoji) < 1 || count(e.emoji) > 3)).map(([id]) => id)).toEqual([]);
   });
 
   it('have a Twemoji copy of every emoji in one file, and no copy no entry uses', () => {

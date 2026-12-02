@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { applyReview, parseBatch, PICTURES_FILE, readPictures, reviewPage, serializePictures } from './pictures.mjs';
+import { applyReview, parseBatch, PICTURES_FILE, readPictures, resolveRefs, reviewPage, serializePictures } from './pictures.mjs';
 
 const ranks = new Map([
   ['היה', 1],
@@ -105,6 +105,18 @@ describe('reviewPage', () => {
     expect(html).toContain('&lt;садиться&gt;');
     expect(html).toContain('стул &quot;ниже&quot;');
   });
+
+  it('draws three emoji smaller, as the app does (decision 86)', () => {
+    const three = reviewPage({
+      verbs,
+      pictures: { ...pictures, הלך: { kind: 'emoji', emoji: '🧨➡️💥', review: 'ok' } },
+      drawings,
+      twemoji,
+      query: new URLSearchParams(''),
+    });
+    expect(three).toContain('<span class="emoji trio">🧨➡️💥</span>');
+    expect(page('')).toContain('<span class="emoji">🚶</span>');
+  });
 });
 
 describe('parseBatch', () => {
@@ -121,5 +133,35 @@ describe('parseBatch', () => {
   it('fails on a line without a picture and on a verb given twice', () => {
     expect(() => parseBatch('הלך', 'ok')).toThrow('הלך');
     expect(() => parseBatch('הלך 🚶\nהלך svg', 'ok')).toThrow('twice');
+  });
+
+  it('reads "<id> =<other id>": the picture of another verb', () => {
+    expect(parseBatch('נכתב =כתב', 'ok')).toEqual({ נכתב: { kind: 'ref', of: 'כתב', review: 'ok' } });
+  });
+});
+
+describe('resolveRefs', () => {
+  const pictures = { כתב: { kind: 'emoji', emoji: '✍️', review: 'ok' }, ישב: { kind: 'svg', review: 'ok' } };
+
+  it('gives a verb the picture of another, from the batch or the file, and lists the drawings to copy', () => {
+    const batch = parseBatch('נכתב =כתב\nהושב =ישב\nהתיישב =הושב\nשכתב 📝🔁\nנשכתב =שכתב', 'ok');
+    expect(resolveRefs(batch, pictures)).toEqual({
+      entries: {
+        נכתב: { kind: 'emoji', emoji: '✍️', review: 'ok' },
+        הושב: { kind: 'svg', review: 'ok' },
+        התיישב: { kind: 'svg', review: 'ok' },
+        שכתב: { kind: 'emoji', emoji: '📝🔁', review: 'ok' },
+        נשכתב: { kind: 'emoji', emoji: '📝🔁', review: 'ok' },
+      },
+      copies: [
+        ['ישב', 'הושב'],
+        ['ישב', 'התיישב'],
+      ],
+    });
+  });
+
+  it('fails on a verb without a picture and on a loop', () => {
+    expect(() => resolveRefs(parseBatch('נכתב =קרא', 'ok'), pictures)).toThrow('קרא');
+    expect(() => resolveRefs(parseBatch('א =ב\nב =א', 'ok'), pictures)).toThrow('loop');
   });
 });

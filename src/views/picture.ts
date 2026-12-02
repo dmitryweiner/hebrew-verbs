@@ -13,8 +13,9 @@ export function pictureElement(picture: Picture, emoji: EmojiSupport): HTMLEleme
     el.style.setProperty('--picture', `url("${new URL(picture.src, document.baseURI).href}")`);
     return el;
   }
-  const el = h('span', { class: 'picture emoji', 'aria-hidden': 'true' });
   const parts = emojiParts(picture.emoji).map((part, i) => ({ part, file: picture.twemoji[i] }));
+  // Three emoji are drawn smaller to stay within the card on a phone (decision 86).
+  const el = h('span', { class: parts.length > 2 ? 'picture emoji trio' : 'picture emoji', 'aria-hidden': 'true' });
   for (const { part, file } of parts) {
     const slot = h('span', {}, part);
     el.append(slot);

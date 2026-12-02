@@ -2,7 +2,7 @@
 
 [Русская версия](README.ru.md)
 
-A trainer of the 1000 most frequent Hebrew verbs for Russian speakers: the
+A trainer of the 2000 most frequent Hebrew verbs for Russian speakers: the
 meaning first, then the present, past and future tenses. The interface is in
 Russian only. A static app that works offline (PWA):
 <https://dmitryweiner.github.io/hebrew-verbs/>.
