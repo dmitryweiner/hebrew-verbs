@@ -119,7 +119,9 @@ export function reviewPage({ verbs, pictures, drawings, twemoji, query }) {
     e.kind === 'svg'
       ? (drawings.get(v.id) ?? '<p>нет файла</p>')
       : e.kind === 'emoji'
-        ? `<span class="emoji">${e.emoji}</span><span class="twemoji">${emojiParts(e.emoji)
+        ? `<span class="${emojiParts(e.emoji).length > 2 ? 'emoji trio' : 'emoji'}">${e.emoji}</span><span class="twemoji">${emojiParts(
+            e.emoji,
+          )
             .map((part) => `<img src="data:image/svg+xml,${encodeURIComponent(twemoji[emojiFile(part)] ?? '')}" alt="">`)
             .join('')}</span>`
         : '<p>без картинки</p>';
@@ -153,7 +155,7 @@ nav { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-block-end: 12px; }
 .art { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
 .art > div { display: grid; place-items: center; block-size: 128px; border-radius: 6px; position: relative; }
 .light { background: #fff; color: #142821; outline: 1px solid #dde; } .dark { background: #182823; color: #e4f0eb; }
-.art svg { inline-size: 112px; block-size: 112px; } .emoji { font-size: 60px; line-height: 1; white-space: nowrap; }
+.art svg { inline-size: 112px; block-size: 112px; } .emoji { font-size: 60px; line-height: 1; white-space: nowrap; } .emoji.trio { font-size: 40px; }
 .twemoji { position: absolute; inset-block-end: 4px; inset-inline-end: 4px; } .twemoji img { inline-size: 24px; }
 textarea { box-sizing: border-box; inline-size: 100%; margin-block: 8px 4px; font: inherit; }
 .buttons { display: flex; gap: 6px; flex-wrap: wrap; } button { font: inherit; padding: 4px 10px; }

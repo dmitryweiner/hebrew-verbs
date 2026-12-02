@@ -105,6 +105,18 @@ describe('reviewPage', () => {
     expect(html).toContain('&lt;садиться&gt;');
     expect(html).toContain('стул &quot;ниже&quot;');
   });
+
+  it('draws three emoji smaller, as the app does (decision 86)', () => {
+    const three = reviewPage({
+      verbs,
+      pictures: { ...pictures, הלך: { kind: 'emoji', emoji: '🧨➡️💥', review: 'ok' } },
+      drawings,
+      twemoji,
+      query: new URLSearchParams(''),
+    });
+    expect(three).toContain('<span class="emoji trio">🧨➡️💥</span>');
+    expect(page('')).toContain('<span class="emoji">🚶</span>');
+  });
 });
 
 describe('parseBatch', () => {
