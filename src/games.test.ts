@@ -25,10 +25,10 @@ describe('games', () => {
   });
 
   it('take the verbs that have the tense, in order of frequency', () => {
-    expect(gamePool(verbs, 'he-ru')).toHaveLength(1000);
+    expect(gamePool(verbs, 'he-ru')).toHaveLength(2000);
     const present = gamePool(verbs, 'present-form');
     expect(present.map((v) => v.id)).not.toContain('היה');
-    expect(present).toHaveLength(999);
+    expect(present).toHaveLength(1999);
     expect(gamePool(verbs, 'future-person').every((v) => v.future)).toBe(true);
     expect(present.map((v) => v.rank)).toEqual(present.map((v) => v.rank).toSorted((a, b) => a - b));
   });

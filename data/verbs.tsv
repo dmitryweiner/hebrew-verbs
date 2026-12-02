@@ -7,1003 +7,2003 @@
 # {"infinitive.inf": ["לנגוע"]} (decision 17); note: "by hand: …" or "checked: …" marks a
 # line a person decided (kept as is), anything else is redrafted.
 # lemma	freq	binyan	root	flags	note
-היה	2874649	paal	היה	{"keepPrefix":true,"hatafSegol":true,"noPresent":true}	by hand: Wiktionary's table is hand-written; flags as in the stage 0 sample
-ידע	1257007	paal	ידע
-עשה	1201100	paal	עשׂה
+היה	2875671	paal	היה	{"keepPrefix":true,"hatafSegol":true,"noPresent":true}	by hand: Wiktionary's table is hand-written; flags as in the stage 0 sample
+ידע	1258205	paal	ידע
+עשה	1202077	paal	עשׂה
 יכול	1100000	paal	יכל	{"manual":true}	by hand: Hspell lacks it; frequency estimated from יכול, יכולה, יכולים, תוכל, נוכל
-רצה	962188	paal	רצה
-ראה	959364	paal	ראה
-חשב	774793	paal	חשב	{"noChataf":true}
-הלך	700730	paal	הלך	{"peYod":true}
-אמר	619476	paal	אמר	{"peAlef":true,"override":{"infinitive.inf":"לוoמaר"},"variants":{"infinitive.inf":["לאמור"]}}	checked: spoken infinitive לוֹמַר (decision 17); second infinitive לאמור (literary)
-בא	571735	paal	בוא	{"futureVowel":"o"}
-דיבר	348587	piel	דבר
-מצא	316588	paal	מצא
-לקח	314882	paal	לקח	{"assim":true,"segolateInfinitive":true}
-הגיע	304390	hifil	נגע
-קיבל	251332	piel	קבל
-חזר	241125	paal	חזר
-ניסה	240211	piel	נסה
-הגיד	238623	hifil	נגד
-הצטער	235233	hitpael	צער
-שמע	226431	paal	שמע
-אהב	219231	paal	אהב	{"peAlef":true}
-יצא	217146	paal	יצא
-סיפר	205278	piel	ספר
-עזר	188531	paal	עזר
-נתן	181512	paal	נתן	{"assimT":true,"futureVowel":"E","override":{"infinitive.inf":"לAתEת"}}	checked: infinitive לָתֵת
-התכוון	171486	hitpael	כון
-התחיל	162947	hifil	תחל
-קרא	153231	paal	קרא
-עזב	152755	paal	עזב
-הרג	151715	paal	הרג
-עבד	150347	paal	עבד
-נשאר	143272	nifal	שאר
-הכיר	133332	hifil	נכר
-נכנס	132165	nifal	כנס
-מת	129899	paal	מות	{"pastVowel":"E"}
-הבין	122034	hifil	בין
-זכר	121493	paal	זכר
-אכל	120565	paal	אכל	{"peAlef":true}
-קרה	119810	paal	קרה
-הרגיש	115915	hifil	רגש
-עמד	114814	paal	עמד
-התקשר	113401	hitpael	קשר
-הספיק	111606	hifil	ספק
-הניח	111406	hifil	נוח
-הפסיק	111017	hifil	פסק
-הקשיב	109847	hifil	קשב
-הסתכל	106721	hitpael	סכל
-עבר	106180	paal	עבר
-עצר	105881	paal	עצר
-דאג	103073	paal	דאג
-חיפש	102861	piel	חפשׂ
-נראה	102651	nifal	ראה
-האמין	101296	hifil	אמן
+רצה	963061	paal	רצה
+ראה	960305	paal	ראה
+חשב	775531	paal	חשב	{"noChataf":true}
+הלך	701718	paal	הלך	{"peYod":true}
+אמר	620540	paal	אמר	{"peAlef":true,"override":{"infinitive.inf":"לוoמaר"},"variants":{"infinitive.inf":["לאמור"]}}	checked: spoken infinitive לוֹמַר (decision 17); second infinitive לאמור (literary)
+בא	573999	paal	בוא	{"futureVowel":"o"}
+דיבר	349825	piel	דבר
+מצא	318006	paal	מצא
+לקח	315657	paal	לקח	{"assim":true,"segolateInfinitive":true}
+הגיע	306398	hifil	נגע
+קיבל	253111	piel	קבל
+חזר	242566	paal	חזר
+ניסה	241597	piel	נסה
+הגיד	239030	hifil	נגד
+הצטער	236392	hitpael	צער
+שמע	228202	paal	שמע
+אהב	220206	paal	אהב	{"peAlef":true}
+יצא	217916	paal	יצא
+סיפר	206552	piel	ספר
+עזר	190016	paal	עזר
+נתן	182191	paal	נתן	{"assimT":true,"futureVowel":"E","override":{"infinitive.inf":"לAתEת"}}	checked: infinitive לָתֵת
+התכוון	172138	hitpael	כון
+התחיל	164152	hifil	תחל
+קרא	154875	paal	קרא
+עזב	154371	paal	עזב
+הרג	152955	paal	הרג
+עבד	152134	paal	עבד
+נשאר	144716	nifal	שאר
+הכיר	135020	hifil	נכר
+נכנס	133891	nifal	כנס
+מת	130001	paal	מות	{"pastVowel":"E"}
+הבין	123177	hifil	בין
+זכר	123031	paal	זכר
+אכל	122404	paal	אכל	{"peAlef":true}
+קרה	120542	paal	קרה
+הרגיש	117566	hifil	רגש
+עמד	116757	paal	עמד
+התקשר	113642	hitpael	קשר
+הספיק	112612	hifil	ספק
+הניח	112598	hifil	נוח
+הפסיק	112111	hifil	פסק
+הקשיב	111586	hifil	קשב
+הסתכל	108584	hitpael	סכל
+עצר	107843	paal	עצר
+עבר	107657	paal	עבר
+חיפש	105157	piel	חפשׂ
+דאג	104451	paal	דאג
+נראה	104053	nifal	ראה
+האמין	102115	hifil	אמן
+המשיך	100352	hifil	משך
 חי	100000	paal	חיה	{"manual":true}	by hand: Hspell lacks it; frequency estimated from חי, חיה, לחיות
-המשיך	99114	hifil	משך
-חיכה	97882	piel	חכה
-שאל	96352	paal	שאל
-גרם	93718	paal	גרם
-שיחק	92718	piel	שׂחק
-ביקש	91154	piel	בקש
-הצליח	89592	hifil	צלח
-שמר	84169	paal	שמר
-השתמש	82961	hitpael	שמש
-בדק	81667	paal	בדק
-תפס	81200	paal	תפס
-השיג	80416	hifil	נשׂג
-הצטרך	78953	hitpael	צרך
-הודה	75269	hifil	ודה
-פגש	74792	paal	פגש
-הפך	74590	paal	הפך
-שמח	73889	paal	שׂמח	{"presentShort":true}
-שם	73321	paal	שׂים
-איבד	72263	piel	אבד
-סיים	71526	piel	סים
-זז	70836	paal	זוז
-גילה	70702	piel	גלה
-שכח	69600	paal	שכח
-הוציא	69584	hifil	וצא
-הראה	68672	hifil	ראה	{"segolPrefix":true}
-ישב	66761	paal	ישב
-הביא	66496	hifil	בוא
-הוכן	65601	hufal	כון	{"override":{"present.fs":"מוU1A3Aה"}}	checked: מוּכָנָה as spoken (decision 21)
-ירד	65188	paal	ירד
-הציל	64716	hifil	נצל
-שינה	63640	piel	שנה
-קנה	63352	paal	קנה
-השאיר	63081	hifil	שאר
-למד	62598	paal	למד	{"futureVowel":"a"}
-נמצא	62537	nifal	מצא
-התראה	60365	hitpael	ראה
-סלח	59664	paal	סלח
-שלח	59159	paal	שלח
-ישן	58857	paal	ישן	{"presentShort":true,"keepYod":true}
-צדק	58757	paal	צדק	{"futureVowel":"a"}
-שילם	57129	piel	שלם
-הבטיח	56978	hifil	בטח
-נסע	56645	paal	נסע		inf: לנסוע / לִנְסֹעַ
-רב	56107	paal	ריב
-החזיק	55603	hifil	חזק	{"noChataf":true}
-טיפל	55114	piel	טפל
-פגע	54889	paal	פגע
-ניצח	54603	piel	נצח
-נוסף	54130	nifal	וסף
-שתה	53604	paal	שתה
-צחק	51908	paal	צחק
-ברח	50766	paal	ברח
-בחר	50341	paal	בחר
-עלה	48215	paal	עלה
-הדהים	47541	hifil	דהם
-קיווה	46837	piel	קוה
-ירה	44673	paal	ירה
-הוריד	44184	hifil	ורד
-החזיר	42999	hifil	חזר	{"noChataf":true}
-זרק	42714	paal	זרק
-הזמין	42685	hifil	זמן
-הציע	41966	hifil	יצע	{"assim":true}
-חלה	41279	paal	חלה
-הושלם	40924	hufal	שלם
-נגמר	40874	nifal	גמר
-הכניס	40466	hifil	כנס
-החליט	40122	hifil	חלט	{"noChataf":true}
-נרגע	39993	nifal	רגע
-ציפה	39755	piel	צפה
-נפגש	39637	nifal	פגש
-פתח	38473	paal	פתח
-הצחיק	38398	hifil	צחק
-הכין	38341	hifil	כון
-סמך	38102	paal	סמך
-גמר	38070	paal	גמר
-הגן	37680	hifil	גנן
-הרס	37118	paal	הרס
-הסכים	36474	hifil	סכם
-פיטר	36241	piel	פטר
-לבש	35917	paal	לבש	{"futureVowel":"a"}
-כתב	35068	paal	כתב
-רצח	34912	paal	רצח
-יצר	34669	paal	יצר	{"keepYod":true,"futureVowel":"o"}	checked: future יִיצֹר as Hspell (ייצור); Hspell 1s אצור
-רץ	33943	paal	רוץ
-התמודד	33874	hitpael	מדד	{"polel":true}
-ביצע	33704	piel	בצע
-מכר	33639	paal	מכר
-גר	32791	paal	גור
-נלחם	32738	nifal	לחם
-שחרר	32573	piel	שחרר
-ניהל	32379	piel	נהל
-פיתח	31982	piel	פתח
-דן	31820	paal	דון
-שיקר	31768	piel	שקר
-ענה	31585	paal	ענה
-נגע	31368	paal	נגע	{"segolateInfinitive":true,"variants":{"infinitive.inf":["לנגוע"]}}	checked: infinitive לָגַעַת; second infinitive לנגוע (spoken)
-הופיע	31177	hifil	ופע
-זכה	30968	paal	זכה
-הסביר	30807	hifil	סבר
-העביר	30419	hifil	עבר
-עקב	30330	paal	עקב
-הביך	30216	hifil	בוך
-הסתובב	29498	hitpael	סבב	{"polel":true}
-הוביל	29497	hifil	ובל
-דפק	29387	paal	דפק
-כעס	29237	paal	כעס
-התחתן	29233	hitpael	חתן
-הפחיד	29062	hifil	פחד
-התאים	29013	hifil	תאם
-טעה	28992	paal	טעה
-בילה	28796	piel	בלה
-הסתדר	28673	hitpael	סדר
-הצטרף	28619	hitpael	צרף
-נפל	28371	paal	נפל	{"override":{"infinitive.inf":"לi2*o3"},"variants":{"infinitive.inf":["לנפול"]}}	checked: second infinitive לנפול
-וידא	27989	piel	ודא
-נהג	27805	paal	נהג
-התגעגע	27643	hitpael	געגע
-חיבר	27563	piel	חבר
-שנא	27307	paal	שׂנא	{"pastVowel":"E"}
-התנהג	27000	hitpael	נהג
-קפץ	26805	paal	קפץ
-לימד	26791	piel	למד
-התעורר	26678	hitpael	עור	{"polel":true}
-נהנה	26630	nifal	הנה		checked: infinitive לְהֵהָנוֹת as Hspell (להיהנות), Wiktionary לֵהָנוֹת
-התרחק	26470	hitpael	רחק		by hand: no Wiktionary table
-גנב	25745	paal	גנב
-שכב	25695	paal	שכב	{"futureVowel":"a","override":{"infinitive.inf":"לi1:2a3"}}	checked: infinitive לִשְׁכַּב
-קם	25498	paal	קום
-השתנה	25104	hitpael	שנה
-נעלם	25103	nifal	עלם
-תיקן	24977	piel	תקן
-ילד	24942	paal	ילד
-פנה	24779	paal	פנה
-חייך	24721	piel	חיך
-ניקה	24662	piel	נקה
-התקרב	24487	hitpael	קרב
-הפסיד	24443	hifil	פסד
-הרים	24442	hifil	רום
-העריך	24389	hifil	ערך
-תהה	24317	paal	תהה	{"futureVowel":"o"}
-אסף	24175	paal	אסף
-הכה	24028	hifil	נכה
-סגר	24006	paal	סגר
-הרשה	23870	hifil	רשה
-שבר	23555	paal	שבר
-סבל	23441	paal	סבל
-הפריע	22979	hifil	פרע
-כאב	22854	paal	כאב
-חלק	22824	paal	חלק
-החליף	22565	hifil	חלף	{"noChataf":true}
-פעל	22492	paal	פעל
-חידש	22156	piel	חדש
-פחד	22072	paal	פחד
-ערך	22025	paal	ערך
-נזהר	21857	nifal	זהר
-שלט	21742	paal	שלט
-חשש	21653	paal	חשש
-צפה	21605	paal	צפה
-עף	21429	paal	עוף
-נשא	21106	paal	נשׂא	{"override":{"infinitive.inf":"לA2E3ת"}}	checked: infinitive לָשֵׂאת
-משך	20893	paal	משך
-הזכיר	20866	hifil	זכר
-הודיע	20511	hifil	ודע
-אשם	20370	paal	אשׂם	{"futureVowel":"a","presentShort":true}	checked: present אָשֵׁם as Hspell
-צילם	20203	piel	צלם
-נשם	20133	paal	נשם	{"noAssim":true}
-חיבב	20068	piel	חבב		by hand: no Wiktionary table
-ביקר	19995	piel	בקר
-נשבע	19984	nifal	שבע
-הביט	19947	hifil	נבט
-רקד	19787	paal	רקד
-שיער	19693	piel	שער
-סידר	19572	piel	סדר
-האשים	19514	hifil	אשם
-מסר	19407	paal	מסר
-רדף	19122	paal	רדף
-שר	18910	paal	שיר
-זיהה	18888	piel	זהה
-נולד	18788	nifal	ולד
-התנצל	18710	hitpael	נצל
-בכה	18614	paal	בכה
-כלל	18434	paal	כלל	{"futureVowel":"o"}	checked: future יִכְלֹל as Hspell
-איים	18417	piel	אים
-נהרג	18361	nifal	הרג
-נע	18344	paal	נוע		checked: literary future only: Hspell תנוענה
-פיקד	18226	piel	פקד
-המתין	18210	hifil	מתן
-תכנן	18014	piel	תכנן
-בטח	17630	paal	בטח
-בזבז	17536	piel	בזבז
-גדל	17502	paal	גדל	{"presentShort":true,"futureVowel":"a"}
-הסתיים	17363	hitpael	סים
-עסק	17356	paal	עסק		by hand: no Wiktionary table
-שרד	17327	paal	שׂרד
-רשם	17245	paal	רשם
-קשר	17172	paal	קשר
-נפטר	17136	nifal	פטר
-בנה	17001	paal	בנה
-הציג	16992	hifil	יצג	{"assim":true}
-טס	16975	paal	טוס
-שתק	16955	paal	שתק
-דמיין	16923	piel	דמין		inf: לְדַמְיֵן // לדמיין
-נישק	16851	piel	נשק
-לחץ	16822	paal	לחץ
-חתם	16712	paal	חתם
-הסתיר	16614	hifil	סתר
-דיווח	16476	piel	דוח
-הרוויח	16270	hifil	רוח	{"strong":true}	by hand: no Wiktionary table
-פספס	16164	piel	פֿספֿס
-הודאג	16151	hufal	דאג
-נפרד	16148	nifal	פרד
-העלה	15923	hifil	עלה
-חתך	15790	paal	חתך	{"noChataf":true}
-חישב	15776	piel	חשב
-מנע	15733	paal	מנע
-ניחש	15633	piel	נחש
-מילא	15525	piel	מלא
-איתר	15405	piel	אתר
-נפגע	15336	nifal	פגע
-קלט	15067	paal	קלט
-חקר	14949	paal	חקר
-הסתלק	14926	hitpael	סלק
-סיפק	14901	piel	ספק
-דר	14761	paal	דור
-השתגע	14736	hitpael	שגע
-קבע	14635	paal	קבע
-ציווה	14581	piel	צוה
-נח	14545	paal	נוח
-טען	14541	paal	טען
-התערב	14492	hitpael	ערב
-ספר	14444	paal	ספר
-נשמע	14415	nifal	שמע
-חטף	14244	paal	חטף
-צעק	14189	paal	צעק
-התעסק	14128	hitpael	עסק		by hand: no Wiktionary table
-דחה	14094	paal	דחה
-רכב	14036	paal	רכב	{"futureVowel":"a","override":{"infinitive.inf":"לi1:2a3"}}	checked: infinitive לִרְכַּב
-הגיש	14017	hifil	נגש
-אפשר	13958	piel	אפשר
-דרש	13868	paal	דרש
-העמיד	13792	hifil	עמד
-הפעיל	13785	hifil	פעל
-התייחס	13707	hitpael	יחס
-פתר	13588	paal	פתר
-גידל	13400	piel	גדל
-תבע	13357	paal	תבע
-איחר	13306	piel	אחר
-הורה	13276	hifil	ורה
-סירב	13268	piel	סרב
-חשד	13163	paal	חשד
-חלם	13140	paal	חלם
-הבחין	13136	hifil	בחן		by hand: no Wiktionary table
-התכונן	13088	hitpael	כון	{"polel":true}
-חש	13080	paal	חוש
-העדיף	13063	hifil	עדף
-הקסים	12943	hifil	קסם
-תקף	12857	paal	תקף
-הצביע	12782	hifil	צבע
-פוצץ	12694	piel	פצץ	{"polel":true}
-פרץ	12689	paal	פרץ
-דמה	12681	paal	דמה
-תיאר	12667	piel	תאר
-ביטל	12666	piel	בטל
-נמאס	12488	nifal	מאס
-העיף	12487	hifil	עוף
-חיסל	12430	piel	חסל
-חגג	12416	paal	חגג
-סיכן	12410	piel	סכן
-כינס	12377	piel	כנס
-ניצל	12367	piel	נצל
-ויתר	12256	piel	ותר
-הזיז	12219	hifil	זוז
-נעשה	12212	nifal	עשׂה
-בגד	12149	paal	בגד
-בירר	12008	piel	ברר		by hand: no Wiktionary table
-הוסיף	11952	hifil	וסף
-הטריד	11907	hifil	טרד		by hand: no Wiktionary table
-ניגש	11866	nifal	נגש	{"manual":true}	by hand: no Wiktionary table
-נאלץ	11854	nifal	אלץ		by hand: no Wiktionary table
-הריח	11841	hifil	רוח
-שפט	11750	paal	שפט
-שרף	11725	paal	שׂרף
-הופתע	11651	hufal	פתע
-קרע	11620	paal	קרע
-נמשך	11493	nifal	משך
-הכריח	11331	hifil	כרח
-מיהר	11284	piel	מהר
-נותר	11255	nifal	ותר
-הגיב	11229	hifil	גוב
-אימן	11199	piel	אמן
-התקדם	11177	hitpael	קדם
-התרחש	11109	hitpael	רחש
-כיבה	11059	piel	כבה
-חשף	11016	paal	חשׂף
-שקל	10918	paal	שקל
-תקשר	10794	piel	תקשר		by hand: no Wiktionary table
-הסתבר	10677	hitpael	סבר		by hand: no Wiktionary table
-העיר	10557	hifil	עור
-האט	10556	hifil	אטט
-שכר	10491	paal	שׂכר
-ניגן	10370	piel	נגן
-שוחח	10321	piel	שׂיח	{"polel":true}
-חנה	10313	paal	חנה	{"patahPrefix":true}
-נכשל	10294	nifal	כשל
-הפיל	10221	hifil	נפל
-נטש	10141	paal	נטש		inf: לנטוש / לִנְטֹשׁ
-השפיע	10077	hifil	שפע
-נעדר	10062	nifal	עדר		by hand: no Wiktionary table
-עישן	10060	piel	עשן
-שיתף	10055	piel	שתף
-ארגן	9998	piel	ארגן
-הוכיח	9924	hifil	וכח
-אישר	9868	piel	אשר
-נתפס	9732	nifal	תפס
-שירת	9691	piel	שרת
-הפתיע	9673	hifil	פתע
-התעלם	9596	hitpael	עלמ
-שעמם	9570	piel	שעמם
-נתקל	9540	nifal	תקל
-התפלל	9418	hitpael	פלל
-עצבן	9345	piel	עצבן		by hand: no Wiktionary table
-העניק	9320	hifil	ענק
-חצה	9284	paal	חצה
-התפוצץ	9245	hitpael	פצץ	{"polel":true}
-השגיח	9234	hifil	שגח
-נעל	9207	paal	נעל
-ריגל	9178	piel	רגל
-הזדקק	9165	hitpael	זקק
-כיבד	9160	piel	כבד
-תמך	9052	paal	תמך
-בחן	9002	paal	בחן
-שכנע	9000	piel	שכנע		by hand: no Wiktionary table
-ארז	8943	paal	ארז
-התחנן	8909	hitpael	חנן
-נמלט	8776	nifal	מלט
-קיים	8491	piel	קים
-שימש	8448	piel	שמש
-השתלט	8427	hitpael	שלט
-התקבל	8420	hitpael	קבל
-השתחרר	8373	hitpael	שחרר
-השקיע	8369	hifil	שקע
-התגבר	8323	hitpael	גבר
-נעצר	8315	nifal	עצר		by hand: no Wiktionary table
-שוחרר	8304	pual	שחרר
-חלף	8210	paal	חלף
-חזה	8131	paal	חזה
-השמיד	8121	hifil	שמד
-כיוון	8095	piel	כון
-פינה	8058	piel	פנה
-הזהיר	8041	hifil	זהר
-חסך	8041	paal	חסך
-ניתק	8038	piel	נתק
-התחמק	8029	hitpael	חמק
-נועד	8018	nifal	ועד
-ציין	7981	piel	צין
-העיד	7980	hifil	עוד
-איחד	7947	piel	אחד
-פרש	7863	paal	פרש
-קבר	7771	paal	קבר
-יידע	7768	piel	ידע
-כיסה	7760	piel	כסה
-סחר	7725	paal	סחר
-הדליק	7709	hifil	דלק
-הרחיק	7702	hifil	רחק
-בוקר	7678	pual	בקר
-התאמן	7674	hitpael	אמן
-השתתף	7633	hitpael	שתף
-בעט	7565	paal	בעט
-פישל	7527	piel	פֿשל
-חל	7468	paal	חול
-זהר	7455	paal	זהר
-תלה	7423	paal	תלה
-דחף	7334	paal	דחף	{"futureVowel":"o"}	checked: future יִדְחֹף as Hspell
-נקרא	7300	nifal	קרא
-הרגיע	7284	hifil	רגע
-נדרש	7277	nifal	דרש		by hand: no Wiktionary table
-התחבא	7273	hitpael	חבא
-נסגר	7257	nifal	סגר
-בישל	7173	piel	בשל
-אילץ	7169	piel	אלץ		by hand: no Wiktionary table
-התרגש	7168	hitpael	רגש
-מחק	7163	paal	מחק
-התרכז	7094	hitpael	רכז
-התבייש	7070	hitpael	ביש		by hand: no Wiktionary table
-חפר	7033	paal	חפר
-הועיל	7017	hifil	ועל
-קרס	7010	paal	קרס
-קישר	6945	piel	קשר
-ריפא	6893	piel	רפא
-דימם	6872	piel	דמם
-רימה	6863	piel	רמה
-התברר	6808	hitpael	ברר		by hand: no Wiktionary table
-נזכר	6780	nifal	זכר
-השלים	6748	hifil	שלם
-השמיע	6708	hifil	שמע
-המציא	6670	hifil	מצא
-גסס	6654	paal	גסס		by hand: no Wiktionary table
-פוטר	6654	pual	פטר
-השתפר	6636	hitpael	שפר
-עורר	6622	piel	עור	{"polel":true}
-התנגד	6549	hitpael	נגד
-הביע	6513	hifil	נבע
-צעד	6499	paal	צעד
-מצץ	6466	paal	מצץ
-התחבר	6465	hitpael	חבר
-נשלח	6451	nifal	שלח
-פירק	6413	piel	פרק
-נפתח	6369	nifal	פתח
-עודד	6341	piel	עדד	{"polel":true}
-העז	6339	hifil	עזז
-בירך	6321	piel	ברך
-שדד	6320	paal	שדד		by hand: no Wiktionary table
-הזיק	6318	hifil	נזק
-סובב	6307	piel	סוב	{"polel":true}
-העריץ	6285	hifil	ערץ
-צלצל	6269	piel	צלצל
-הסתתר	6264	hitpael	סתר
-הזדרז	6238	hitpael	זרז
-ראיין	6232	piel	ראין		by hand: no Wiktionary table
-היווה	6213	piel	הוה
-תרם	6213	paal	תרם
-תקע	6178	paal	תקע
-הקל	6177	hifil	קלל
-התאהב	6172	hitpael	אהב
-נכנע	6165	nifal	כנע
-התמקד	6129	hitpael	מקד		by hand: no Wiktionary table
-שחה	6077	paal	שׂחה
-התלבש	6057	hitpael	לבש
-קינא	6053	piel	קנא
-ייצג	6050	piel	יצג
-הרביץ	6020	hifil	רבץ
-נלקח	5992	nifal	לקח
-נרדם	5992	nifal	רדם
-הסתבך	5988	hitpael	סבך
-נרצח	5988	nifal	רצח
-אימץ	5972	piel	אמץ
-פרסם	5958	piel	פרסם
-טעם	5919	paal	טעם
-גיבה	5899	piel	גבה
-ניתח	5852	piel	נתח
-התעקש	5837	hitpael	עקש
-טיפס	5799	piel	טפס
-גרר	5790	paal	גרר
-הסיע	5780	hifil	נסע
-צייר	5765	piel	ציר
-נהיה	5758	nifal	היה	{"noChataf":true,"omit":["future","literary","infinitive"]}
-חילק	5734	piel	חלק
-הימר	5672	piel	המר
-הלם	5666	paal	הלם
-נשרף	5640	nifal	שׂרף
-ניתן	5608	nifal	נתן	{"assimT":true}
-התלונן	5595	hitpael	לון	{"polel":true}
-הקיא	5577	hifil	קיא
-צרח	5562	paal	צרח
-נמנע	5556	nifal	מנע
-העליב	5547	hifil	עלב
-החביא	5495	hifil	חבא	{"noChataf":true}
-החליק	5459	hifil	חלק
-נשבר	5455	nifal	שבר
-קירב	5405	piel	קרב		by hand: no Wiktionary table
-לכד	5404	paal	לכד
-אכזב	5328	piel	אכזב
-האכיל	5304	hifil	אכל		by hand: no Wiktionary table
-זרם	5284	paal	זרם
-חיזק	5221	piel	חזק
-התחרט	5193	hitpael	חרט
-ביאס	5193	piel	באס
-כינה	5192	piel	כנה
-נישא	5149	nifal	נשׂא		by hand: no Wiktionary table
-הכריז	5147	hifil	כרז
-הריץ	5139	hifil	רוץ
-עדכן	5136	piel	עדכן		by hand: no Wiktionary table
-כיסח	5091	piel	כסח		by hand: no Wiktionary table
-התכופף	5072	hitpael	כפף	{"polel":true}
-פיצה	5058	piel	פצה
-ריגש	5051	piel	רגש
-טבע	5047	paal	טבע
-התפטר	5033	hitpael	פטר
-התקיים	5020	hitpael	קים		by hand: no Wiktionary table
-חווה	5005	paal	חוה
-התווכח	4997	hitpael	וכח
-שטף	4995	paal	שטף
-התפשט	4956	hitpael	פשט
-הביס	4942	hifil	בוס
-צץ	4938	paal	צוץ
-הסגיר	4923	hifil	סגר
-ייצר	4912	piel	יצר		by hand: no Wiktionary table
-השיב	4882	hifil	שוב
-החמיר	4876	hifil	חמר	{"noChataf":true}	by hand: no Wiktionary table
-טרח	4875	paal	טרח		by hand: no Wiktionary table
-התחרה	4868	hitpael	חרה
-דקר	4852	paal	דקר
-צבע	4841	paal	צבע
-סטר	4829	paal	סטר		by hand: no Wiktionary table
-גירש	4773	piel	גרש
-הלווה	4756	hifil	לוה		by hand: no Wiktionary table
-מינה	4748	piel	מנה
-השתבש	4721	hitpael	שבש		by hand: no Wiktionary table
-הציב	4707	hifil	יצב	{"assim":true}
-הדאיג	4687	hifil	דאג
-החמיץ	4660	hifil	חמץ	{"noChataf":true}
-התבגר	4640	hitpael	בגר		by hand: no Wiktionary table
-חסם	4638	paal	חסם
-נחת	4619	paal	נחת
-הוזמן	4608	hufal	זמן		by hand: no Wiktionary table
-סרק	4591	paal	סרק
-בלע	4581	paal	בלע
-טייל	4540	piel	טיל
-שיגע	4536	piel	שגע
-הפריד	4515	hifil	פרד
-התעניין	4497	hitpael	ענין		by hand: no Wiktionary table
-הבהיר	4472	hifil	בהר
-נשך	4468	paal	נשך	{"futureVowel":"o"}	checked: future יִשֹּׁךְ as Hspell
-הציק	4462	hifil	צוק		by hand: no Wiktionary table
-הסתכן	4460	hitpael	סכן
-התאבד	4376	hitpael	אבד
-הרשים	4371	hifil	רשם
-בלבל	4358	piel	בלבל
-נחשב	4347	nifal	חשב	{"noChataf":true}
-הסיר	4333	hifil	סור
-הקריב	4312	hifil	קרב
-העסיק	4305	hifil	עסק		by hand: no Wiktionary table
-השתין	4293	hifil	שתן
-נקם	4283	paal	נקם		checked: future יִקֹּם as Hspell (יקום), Wiktionary יִקַּם
-עיצב	4265	piel	עצב
-הרכיב	4230	hifil	רכב
-השתדל	4228	hitpael	שדל
-התגנב	4214	hitpael	גנב		by hand: no Wiktionary table
-התחרפן	4101	hitpael	חרפֿן
-מתח	4071	paal	מתח
-נוצר	4043	nifal	וצר
-נפצע	4039	nifal	פצע
-נרשם	4029	nifal	רשם		by hand: no Wiktionary table
-שיטח	4024	piel	שטח
-טיווח	3989	piel	טוח		by hand: no Wiktionary table
-אבטח	3978	piel	אבטח
-בוצע	3976	pual	בצע		by hand: no Wiktionary table
-בער	3970	paal	בער
-נאבק	3934	nifal	אבק
-הכחיש	3919	hifil	כחש
-נתקע	3917	nifal	תקע		by hand: no Wiktionary table
-התנדב	3894	hitpael	נדב
-הגדיר	3881	hifil	גדר
-איחל	3854	piel	אחל
-שהה	3852	paal	שהה
-נחטף	3847	nifal	חטף		by hand: no Wiktionary table
-הפנה	3845	hifil	פנה
-שיפר	3845	piel	שפר
-הכאיב	3842	hifil	כאב
-שילב	3822	piel	שלב
-הועבר	3812	hufal	עבר
-גייס	3799	piel	גיס
-אחז	3794	paal	אחז	{"peAlef":true}
-בישר	3771	piel	בשׂר
-שפך	3760	paal	שפך
-ליווה	3734	piel	לוה
-אפה	3697	paal	אפה	{"peAlef":true}
-ריחם	3690	piel	רחם		by hand: no Wiktionary table
-נגנב	3687	nifal	גנב
-הסיח	3674	hifil	נסח		by hand: no Wiktionary table
-תרגל	3666	piel	תרגל
-חבט	3654	paal	חבט
-רכש	3650	paal	רכש
-נהרס	3640	nifal	הרס
-השליך	3631	hifil	שלך
-עיכב	3593	piel	עכב
-נטה	3587	paal	נטה		inf: לִנְטוֹת
-הגזים	3565	hifil	גזם
-ייצא	3525	piel	יצא
-נדפק	3495	nifal	דפק		by hand: no Wiktionary table
-רמז	3482	paal	רמז
-החלים	3445	hifil	חלם	{"noChataf":true}
-ירש	3444	paal	ירש	{"keepYod":true,"override":{"infinitive.inf":"לA2e3eת"}}	checked: infinitive לָרֶשֶׁת
-הלשין	3429	hifil	לשן
-התקלח	3427	hitpael	קלח
-הפיק	3411	hifil	פוק
-הרגיז	3397	hifil	רגז
-אסר	3380	paal	אסר
-אובטח	3378	pual	אבטח
-הבריח	3378	hifil	ברח
-נגרם	3378	nifal	גרם
-זייף	3359	piel	זיף
-התעצבן	3336	hitpael	עצבן		by hand: no Wiktionary table
-סייע	3321	piel	סיע
-חילץ	3317	piel	חלץ
-סחב	3278	paal	סחב
-נחשף	3266	nifal	חשף		by hand: no Wiktionary table
-שידר	3257	piel	שדר
-פקפק	3256	piel	פקפק		by hand: no Wiktionary table
-יישר	3253	piel	ישר
-תוקן	3232	pual	תקן		by hand: no Wiktionary table
-הותקף	3228	hufal	תקף
-אירח	3196	piel	ארח
-ספג	3192	paal	ספג
-שעשע	3188	piel	שעשע		by hand: no Wiktionary table
-הוטרד	3162	hufal	טרד		by hand: no Wiktionary table
-כבש	3159	paal	כבש
-ענד	3122	paal	ענד	{"futureVowel":"o"}	checked: future יַעֲנֹד as Hspell
-התגרש	3119	hitpael	גרש
-זמם	3093	paal	זמם
-סילק	3078	piel	סלק
-אזל	3076	paal	אזל	{"futureVowel":"a"}
-העניש	3071	hifil	ענש
-חמק	3066	paal	חמק
-נודע	3063	nifal	ודע
-התפרק	3030	hitpael	פרק
-נטל	3009	paal	נטל	{"override":{"infinitive.inf":"לi2*o3"}}	checked: infinitive לִטֹּל
-כיפר	3008	piel	כפר
-התחפף	2992	hitpael	חפף		by hand: no Wiktionary table
-כלא	2984	paal	כלא
-רעד	2984	paal	רעד
-התנקש	2980	hitpael	נקש
-התעלף	2965	hitpael	עלף
-חיפה	2963	piel	חפה
-צלל	2949	paal	צלל
-השתיק	2945	hifil	שתק
-התוודה	2935	hitpael	ודה		by hand: no Wiktionary table
-נמכר	2928	nifal	מכר
-ציית	2924	piel	צית
-בהה	2915	paal	בהה
-הזריק	2898	hifil	זרק
-זומן	2886	pual	זמן		by hand: no Wiktionary table
-חתר	2881	paal	חתר
-חיבק	2879	piel	חבק
-הימם	2862	piel	המם
-סחט	2860	paal	סחט
-המליץ	2833	hifil	מלץ
-הואשם	2813	hufal	אשם		by hand: no Wiktionary table
-עקף	2783	paal	עקף
-שתל	2777	paal	שתל
-צחקק	2747	piel	צחקק
-השפיל	2746	hifil	שפל
-התגלה	2745	hitpael	גלה
-הגביר	2744	hifil	גבר
-התפרץ	2743	hitpael	פרץ		by hand: no Wiktionary table
-גישר	2726	piel	גשר
-פרק	2715	paal	פרק
-שאף	2714	paal	שאף
-התקשה	2706	hitpael	קשה		by hand: no Wiktionary table
-נשף	2706	paal	נשף	{"noAssim":true}
-דיכא	2700	piel	דכא
-התבונן	2694	hitpael	בינ	{"polel":true}
-שלף	2691	paal	שלף
-נדבק	2673	nifal	דבק		by hand: no Wiktionary table
-האזין	2670	hifil	אזן
-הפיץ	2670	hifil	פוץ
-התמוטט	2666	hitpael	מוט	{"polel":true}
-התאמץ	2659	hitpael	אמץ
-שאב	2651	paal	שאב
-השתכר	2644	hitpael	שכר
-הציץ	2632	hifil	צוץ
-נבהל	2625	nifal	בהל
-תפקד	2616	piel	תפקד
-חימם	2615	piel	חמם
-האיר	2610	hifil	אור
-התרשם	2605	hitpael	רשם		by hand: no Wiktionary table
-התפתח	2600	hitpael	פתח
-כבה	2599	paal	כבה		by hand: no Wiktionary table
-התייצב	2581	hitpael	יצב
-התחשב	2579	hitpael	חשב
-זעזע	2560	piel	זעזע
-חנק	2549	paal	חנק
-עיבד	2526	piel	עבד
-הותיר	2513	hifil	ותר
-הטיל	2501	hifil	נטל		by hand: no Wiktionary table
-פיתה	2494	piel	פתה
-הפליל	2489	hifil	פלל	{"strong":true}	by hand: no Wiktionary table
-הטביע	2467	hifil	טבע
-סיכם	2463	piel	סכם
-התחזה	2455	hitpael	חזה		by hand: no Wiktionary table
-לחש	2455	paal	לחש
-הזיע	2436	hifil	יזע	{"assim":true}
-החמיא	2431	hifil	חמא
-גלש	2427	paal	גלש
-חילל	2418	piel	חלל
-התחמם	2415	hitpael	חמם
-הקדיש	2406	hifil	קדש
-התגורר	2382	hitpael	גרר	{"polel":true}
-התגלגל	2377	hitpael	גלגל
-נחנק	2370	nifal	חנק
-התרסק	2370	hitpael	רסק
-מדד	2366	paal	מדד
-הקליט	2350	hifil	קלט
-גירד	2350	piel	גרד
-הקפיץ	2348	hifil	קפץ
-התגשם	2345	hitpael	גשם
-הדביק	2343	hifil	דבק
-גיחך	2341	piel	גחך
-קפא	2335	paal	קפא
-זעם	2333	paal	זעם
-אתגר	2333	piel	אתגר
-ריסק	2330	piel	רסק
-נותק	2322	pual	נתק		by hand: no Wiktionary table
-השווה	2306	hifil	שוה		by hand: no Wiktionary table
-הדיח	2302	hifil	דוח
-התמחה	2299	hitpael	מחה		by hand: no Wiktionary table
-התבצע	2292	hitpael	בצע		by hand: no Wiktionary table
-צולם	2292	pual	צלם		by hand: no Wiktionary table
-צפן	2273	paal	צפן
-התאושש	2269	hitpael	איש	{"polel":true}
-הלחיץ	2256	hifil	לחץ
-החשיב	2254	hifil	חשב	{"noChataf":true}	by hand: no Wiktionary table
-השתוקק	2245	hitpael	שקק	{"polel":true}	by hand: no Wiktionary table
-התחשק	2243	hitpael	חשק		by hand: no Wiktionary table
-התרומם	2201	hitpael	רום	{"polel":true}
-לווה	2199	paal	לוה
-ליקק	2198	piel	לקק
-הפליג	2194	hifil	פלג
-הזדקן	2189	hitpael	זקן
-הזעיק	2185	hifil	זעק		by hand: no Wiktionary table
-התנהל	2185	hitpael	נהל
-התעכב	2175	hitpael	עכב
-שט	2165	paal	שוט
-ניער	2156	piel	נער
-רוקן	2135	piel	רקן	{"polel":true}
-הצית	2128	hifil	נצת
-הובא	2123	hufal	בוא		by hand: no Wiktionary table
-יישב	2120	piel	ישב
-נסחף	2094	nifal	סחף
-הבדיל	2093	hifil	בדל
-שוטט	2072	piel	שוט	{"polel":true}
-התלהב	2068	hitpael	להב		by hand: no Wiktionary table
-הריע	2063	hifil	רוע		by hand: no Wiktionary table
-המריא	2063	hifil	מרא
-פענח	2061	piel	פענח		by hand: no Wiktionary table
-טרק	2057	paal	טרק		by hand: no Wiktionary table
-אבד	2044	paal	אבד	{"peAlef":true}
-השתלב	2028	hitpael	שלב
-הגדיל	2027	hifil	גדל
-השאיל	2023	hifil	שאל
-תרגם	2018	piel	תרגם
-הושמד	2015	hufal	שמד		by hand: no Wiktionary table
-היסס	2014	piel	הסס
-התנשק	2013	hitpael	נשק
-שחזר	2012	piel	שחזר		by hand: no Wiktionary table
-זרח	2009	paal	זרח
-נערך	1999	nifal	ערך		by hand: no Wiktionary table
-ביטא	1998	piel	בטא
-מזג	1986	paal	מזג
-התבדח	1986	hitpael	בדח
-קרקע	1982	piel	קרקע		by hand: no Wiktionary table
-הקריא	1973	hifil	קרא
-כרה	1972	paal	כרה
-ניווט	1971	piel	נוט
-הואיל	1970	hifil	ואל
-מימן	1945	piel	ממן
-נטרל	1938	piel	נטרל		by hand: no Wiktionary table
-תחם	1927	paal	תחם	{"futureVowel":"o"}	checked: future יִתְחֹם as Hspell
-נהפך	1925	nifal	הפך		by hand: no Wiktionary table
-גלגל	1909	piel	גלגל
-תפר	1895	paal	תפר
-איפס	1891	piel	אפס		by hand: no Wiktionary table
-חיבל	1867	piel	חבל
-דילג	1862	piel	דלג		by hand: no Wiktionary table
-הפגין	1862	hifil	פגן
-נזרק	1858	nifal	זרק
-בלם	1855	paal	בלם
-צמצם	1853	piel	צמצם
-הרחיב	1852	hifil	רחב
-נפתר	1845	nifal	פתר		by hand: no Wiktionary table
-נקט	1842	paal	נקט	{"noAssim":true}	by hand: no Wiktionary table
-השתולל	1830	hitpael	שלל	{"polel":true}	by hand: no Wiktionary table
-הרפה	1814	hifil	רפה		by hand: no Wiktionary table
-הנמיך	1812	hifil	נמך	{"noAssim":true}
-התפצל	1808	hitpael	פצל		by hand: no Wiktionary table
-התיישב	1801	hitpael	ישב
-הצטיין	1798	hitpael	צין		by hand: no Wiktionary table
-זחל	1798	paal	זחל
-מחץ	1797	paal	מחץ
-נסוג	1791	nifal	סוג		inf: לְהִסּוֹג // להיסוג
-נצמד	1790	nifal	צמד		by hand: no Wiktionary table
-זלזל	1789	piel	זלזל		by hand: no Wiktionary table
-הובס	1788	hufal	בוס
-חדל	1786	paal	חדל	{"presentShort":true,"futureVowel":"a"}	checked: future יֶחְדַּל as Hspell
-חשמל	1785	piel	חשמל		by hand: no Wiktionary table
-נפסק	1783	nifal	פסק		by hand: no Wiktionary table
-נדחה	1781	nifal	דחה
-התאבל	1777	hitpael	אבל
-התנשף	1741	hitpael	נשף
-פלש	1737	paal	פלש
-פרח	1735	paal	פרח
-הפליא	1732	hifil	פלא
-הקים	1724	hifil	קום
-החריד	1721	hifil	חרד		by hand: no Wiktionary table
-צף	1716	paal	צוף
-דרס	1709	paal	דרס
-צמח	1707	paal	צמח
-הגשים	1685	hifil	גשם		by hand: no Wiktionary table
-מרח	1677	paal	מרח
-הונה	1670	hifil	ינה		by hand: no Wiktionary table
-התמזמז	1670	hitpael	מזמז		by hand: no Wiktionary table
-נעזר	1669	nifal	עזר		by hand: no Wiktionary table
-האיץ	1667	hifil	אוץ
-הבהיל	1660	hifil	בהל		by hand: no Wiktionary table
-הושיט	1658	hifil	ישט		by hand: no Wiktionary table
-ארב	1653	paal	ארב
-לעס	1649	paal	לעס
-חיטט	1647	piel	חטט		by hand: no Wiktionary table
-הדפיס	1641	hifil	דפס
-ערבב	1641	piel	ערבב
-התאגרף	1638	hitpael	אגרף
-ניסח	1630	piel	נסח
-נעלב	1622	nifal	עלב		by hand: no Wiktionary table
-לעג	1620	paal	לעג		by hand: no Wiktionary table
-הקיף	1614	hifil	נקף
-ירק	1604	paal	ירק	{"keepYod":true}
-התעמת	1600	hitpael	עמת		by hand: no Wiktionary table
-שיגר	1596	piel	שגר
-נבדק	1588	nifal	בדק
-הקדים	1584	hifil	קדם
-הטיף	1580	hifil	נטף
-טמן	1579	paal	טמן
-רעה	1578	paal	רעה
-הבריז	1577	hifil	ברז		by hand: no Wiktionary table
-פקח	1577	paal	פקח
-התנשא	1558	hitpael	נשׂא
-התחייב	1534	hitpael	חיב		by hand: no Wiktionary table
-נייד	1533	piel	ניד		by hand: no Wiktionary table
-העלים	1529	hifil	עלם
-קילל	1523	piel	קלל
-קלקל	1522	piel	קלקל		by hand: no Wiktionary table
-סיבך	1518	piel	סבך		by hand: no Wiktionary table
-התהפך	1511	hitpael	הפך		by hand: no Wiktionary table
-נאם	1509	paal	נאם		by hand: no Wiktionary table
-הפציץ	1507	hifil	פצץ	{"strong":true}
-עטף	1504	paal	עטף
-נקבר	1501	nifal	קבר
-חטא	1497	paal	חטא
-הוגש	1489	hufal	נגש		by hand: no Wiktionary table
-העתיק	1488	hifil	עתק
-האריך	1466	hifil	ארך
-ייעץ	1457	piel	יעץ
-התלוצץ	1454	hitpael	ליץ	{"polel":true}	by hand: no Wiktionary table
-התקרר	1445	hitpael	קרר
-התעלל	1442	hitpael	עלל
-ריחף	1441	piel	רחף
-שכן	1440	paal	שכן
-הטעה	1429	hifil	טעה
-נלחץ	1428	nifal	לחץ		by hand: no Wiktionary table
-התקין	1428	hifil	תקן
-התרוצץ	1426	hitpael	רוץ	{"polel":true}	by hand: no Wiktionary table
-נשען	1419	nifal	שען		by hand: no Wiktionary table
-רחרח	1410	piel	רחרח
-כרת	1405	paal	כרת
-צנח	1404	paal	צנח
-התבלבל	1401	hitpael	בלבל
-כייף	1396	piel	כיף
-התנגש	1394	hitpael	נגש
-התאחד	1392	hitpael	אחד
-ציטט	1389	piel	צטט
-פלט	1381	paal	פלט
-נבנה	1371	nifal	בנה
-הרעיל	1370	hifil	רעל
-הצדיק	1359	hifil	צדק		by hand: no Wiktionary table
-קיצר	1357	piel	קצר
-נעץ	1347	paal	נעץ
-הערים	1346	hifil	ערם		by hand: no Wiktionary table
-נאחז	1327	nifal	אחז
-התמשך	1324	hitpael	משך		by hand: no Wiktionary table
-נדלק	1322	nifal	דלק		by hand: no Wiktionary table
-התאסף	1320	hitpael	אסף
-נחתך	1318	nifal	חתך		by hand: no Wiktionary table
-התארגן	1314	hitpael	ארגן
-הסתפק	1308	hitpael	ספק
-ניפץ	1306	piel	נפץ
-טיהר	1301	piel	טהר
-קלע	1298	paal	קלע
-כופף	1297	piel	כפף	{"polel":true}	by hand: no Wiktionary table
-נופף	1296	piel	נוף	{"polel":true}
-עיכל	1296	piel	עכל
-התפנה	1290	hitpael	פנה
-חייג	1285	piel	חיג
-התבקש	1281	hitpael	בקש
-הקפיא	1280	hifil	קפא
-הסתגל	1279	hitpael	סגל
-הצהיר	1271	hifil	צהר
-הוכה	1264	hufal	נכה
-הכפיל	1257	hifil	כפל
-התרגז	1250	hitpael	רגז
-איית	1245	piel	אית
-אירס	1243	piel	ארס		by hand: no Wiktionary table
-הכריע	1243	hifil	כרע
-הפר	1242	hifil	פרר
-נרקב	1237	nifal	רקב		by hand: no Wiktionary table
-הורשע	1224	hufal	רשע
-התגאה	1221	hitpael	גאה
-התאפק	1214	hitpael	אפק
-פירש	1209	piel	פרש
-החיה	1205	hifil	חיה		checked: hifil הֶחֱיָה, מַחֲיֶה; Wiktionary's hand table mixes in piel forms
-נדד	1203	paal	נדד
-קידם	1202	piel	קדם
-בלגן	1198	piel	בלגן		by hand: no Wiktionary table
-שיחד	1198	piel	שחד
-ייחל	1197	piel	יחל		by hand: no Wiktionary table
-איפר	1189	piel	אפר
-פיזר	1188	piel	פזר
-שולם	1182	pual	שלם		by hand: no Wiktionary table
-הידק	1179	piel	הדק
-התגרה	1172	hitpael	גרה		by hand: no Wiktionary table
-פסל	1167	paal	פסל
-הכעיס	1159	hifil	כעס
-חימש	1157	piel	חמש
-הסתער	1154	hitpael	סער		by hand: no Wiktionary table
-התרגל	1151	hitpael	רגל
-ערער	1136	piel	ערער
-התכנס	1129	hitpael	כנס
-הפחית	1120	hifil	פחת
-הזדהה	1109	hitpael	זהה
-ניגב	1105	piel	נגב
-חולל	1103	piel	חול	{"polel":true}
-נענש	1094	nifal	ענש
-התכבד	1091	hitpael	כבד		by hand: no Wiktionary table
-גזר	1090	paal	גזר
-צירף	1078	piel	צרף
-ייבש	1076	piel	יבש
-התעלה	1074	hitpael	עלה
-תיעב	1072	piel	תעב
-התעדכן	1070	hitpael	עדכן		by hand: no Wiktionary table
-רחץ	1067	paal	רחץ
-הדגים	1064	hifil	דגם
-חיקה	1061	piel	חקה
-נקלע	1060	nifal	קלע		by hand: no Wiktionary table
-נשפך	1059	nifal	שפך		by hand: no Wiktionary table
-פטפט	1056	piel	פטפט
-נבע	1053	paal	נבע	{"noAssim":true}
-שגשג	1046	piel	שׂגשׂג
-קיטר	1041	piel	קטר
-התחלף	1040	hitpael	חלף		by hand: no Wiktionary table
-אירע	1040	piel	ארע	{"omit":["future","literary"]}
-התניע	1034	hifil	תנע
-שיבש	1031	piel	שבש		by hand: no Wiktionary table
-הסתמך	1028	hitpael	סמך
-שפשף	1019	piel	שפשף
-הצטלם	1012	hitpael	צלם
-התקלקל	1011	hitpael	קלקל
-הסיק	1010	hifil	נסק
-נענע	1010	piel	נענע
-השתווה	1002	hitpael	שוה		by hand: no Wiktionary table
-נקרע	1002	nifal	קרע		by hand: no Wiktionary table
-תסכל	1001	piel	תסכל
-יילל	998	piel	ילל		by hand: no Wiktionary table
-רענן	995	piel	רענן		by hand: no Wiktionary table
-נשלט	994	nifal	שלט
-לכלך	992	piel	לכלך
-ביים	991	piel	בים
-דלף	985	paal	דלף
+חיכה	99159	piel	חכה
+שאל	97874	paal	שאל
+גרם	95010	paal	גרם
+שיחק	94709	piel	שׂחק
+ביקש	93158	piel	בקש
+הצליח	90811	hifil	צלח
+שמר	85914	paal	שמר
+השתמש	84221	hitpael	שמש
+בדק	83393	paal	בדק
+תפס	83376	paal	תפס
+השיג	81897	hifil	נשׂג
+הצטרך	80020	hitpael	צרך
+הודה	76624	hifil	ודה
+פגש	76236	paal	פגש
+הפך	75661	paal	הפך
+שם	74059	paal	שׂים
+איבד	73854	piel	אבד
+סיים	73061	piel	סים
+שמח	72372	paal	שׂמח	{"presentShort":true}
+גילה	72070	piel	גלה
+זז	71785	paal	זוז
+הוציא	71428	hifil	וצא
+שכח	70838	paal	שכח
+הראה	69374	hifil	ראה	{"segolPrefix":true}
+ישב	68137	paal	ישב
+הביא	67092	hifil	בוא
+ירד	66856	paal	ירד
+הוכן	66125	hufal	כון	{"override":{"present.fs":"מוU1A3Aה"}}	checked: מוּכָנָה as spoken (decision 21)
+הציל	66027	hifil	נצל
+שינה	64686	piel	שנה
+קנה	64504	paal	קנה
+השאיר	64352	hifil	שאר
+למד	63692	paal	למד	{"futureVowel":"a"}
+נמצא	63585	nifal	מצא
+התראה	61041	hitpael	ראה
+סלח	60557	paal	סלח
+ישן	60128	paal	ישן	{"presentShort":true,"keepYod":true}
+שלח	59756	paal	שלח
+צדק	59472	paal	צדק	{"futureVowel":"a"}
+שילם	58748	piel	שלם
+נסע	58557	paal	נסע		inf: לנסוע / לִנְסֹעַ
+הבטיח	58139	hifil	בטח
+החזיק	57195	hifil	חזק	{"noChataf":true}
+רב	56973	paal	ריב
+טיפל	56461	piel	טפל
+פגע	56305	paal	פגע
+ניצח	56240	piel	נצח
+שתה	54950	paal	שתה
+נוסף	54306	nifal	וסף
+צחק	53547	paal	צחק
+ברח	53012	paal	ברח
+בחר	51608	paal	בחר
+עלה	49901	paal	עלה
+הדהים	48563	hifil	דהם
+קיווה	47693	piel	קוה
+ירה	46402	paal	ירה
+הוריד	45715	hifil	ורד
+זרק	44834	paal	זרק
+הזמין	44551	hifil	זמן
+החזיר	44146	hifil	חזר	{"noChataf":true}
+הציע	44053	hifil	יצע	{"assim":true}
+חלה	42608	paal	חלה
+הכניס	42035	hifil	כנס
+החליט	41906	hifil	חלט	{"noChataf":true}
+הושלם	41462	hufal	שלם
+נגמר	41445	nifal	גמר
+נפגש	41043	nifal	פגש
+נרגע	41026	nifal	רגע
+ציפה	40542	piel	צפה
+הכין	40159	hifil	כון
+פתח	39923	paal	פתח
+סמך	39900	paal	סמך
+גמר	39560	paal	גמר
+הרס	39132	paal	הרס
+הגן	38942	hifil	גנן
+הצחיק	38876	hifil	צחק
+הסכים	37614	hifil	סכם
+פיטר	37542	piel	פטר
+לבש	37522	paal	לבש	{"futureVowel":"a"}
+רצח	36494	paal	רצח
+כתב	36358	paal	כתב
+יצר	35940	paal	יצר	{"keepYod":true,"futureVowel":"o"}	checked: future יִיצֹר as Hspell (ייצור); Hspell 1s אצור
+ביצע	35743	piel	בצע
+התמודד	35525	hitpael	מדד	{"polel":true}
+מכר	35255	paal	מכר
+רץ	35155	paal	רוץ
+שחרר	34508	piel	שחרר
+נלחם	34405	nifal	לחם
+ניהל	34214	piel	נהל
+גר	34199	paal	גור
+שיקר	33371	piel	שקר
+פיתח	33326	piel	פתח
+הופיע	33267	hifil	ופע
+דן	33150	paal	דון
+נגע	32749	paal	נגע	{"segolateInfinitive":true,"variants":{"infinitive.inf":["לנגוע"]}}	checked: infinitive לָגַעַת; second infinitive לנגוע (spoken)
+עקב	31870	paal	עקב
+הסביר	31841	hifil	סבר
+זכה	31799	paal	זכה
+העביר	31794	hifil	עבר
+ענה	31655	paal	ענה
+הביך	31279	hifil	בוך
+הסתובב	31248	hitpael	סבב	{"polel":true}
+דפק	31163	paal	דפק
+הוביל	30734	hifil	ובל
+כעס	30721	paal	כעס
+התחתן	30656	hitpael	חתן
+הפחיד	30602	hifil	פחד
+הצטרף	30406	hitpael	צרף
+טעה	30280	paal	טעה
+בילה	30157	piel	בלה
+התאים	29906	hifil	תאם
+נפל	29404	paal	נפל	{"override":{"infinitive.inf":"לi2*o3"},"variants":{"infinitive.inf":["לנפול"]}}	checked: second infinitive לנפול
+הסתדר	29368	hitpael	סדר
+נהג	29286	paal	נהג
+וידא	29259	piel	ודא
+חיבר	29113	piel	חבר
+התגעגע	28638	hitpael	געגע
+התנהג	28554	hitpael	נהג
+קפץ	28521	paal	קפץ
+שנא	28504	paal	שׂנא	{"pastVowel":"E"}
+התעורר	28254	hitpael	עור	{"polel":true}
+נהנה	27973	nifal	הנה		checked: infinitive לְהֵהָנוֹת as Hspell (להיהנות), Wiktionary לֵהָנוֹת
+לימד	27916	piel	למד
+התרחק	27709	hitpael	רחק		by hand: no Wiktionary table
+גנב	27677	paal	גנב
+שכב	27338	paal	שכב	{"futureVowel":"a","override":{"infinitive.inf":"לi1:2a3"}}	checked: infinitive לִשְׁכַּב
+קם	27110	paal	קום
+ניקה	26872	piel	נקה
+תיקן	26660	piel	תקן
+פנה	26526	paal	פנה
+נעלם	26519	nifal	עלם
+הפסיד	26185	hifil	פסד
+הכה	26141	hifil	נכה
+השתנה	26110	hitpael	שנה
+התקרב	26091	hitpael	קרב
+הרים	25976	hifil	רום
+ילד	25864	paal	ילד
+סגר	25860	paal	סגר
+תהה	25773	paal	תהה	{"futureVowel":"o"}
+אסף	25716	paal	אסף
+חייך	25711	piel	חיך
+העריך	25667	hifil	ערך
+שבר	25400	paal	שבר
+סבל	25257	paal	סבל
+הרשה	25024	hifil	רשה
+פעל	24479	paal	פעל
+חלק	24173	paal	חלק
+הפריע	23910	hifil	פרע
+ערך	23869	paal	ערך
+כאב	23845	paal	כאב
+החליף	23805	hifil	חלף	{"noChataf":true}
+שלט	23129	paal	שלט
+חידש	23041	piel	חדש
+עף	23015	paal	עוף
+פחד	22869	paal	פחד
+צפה	22844	paal	צפה
+נשא	22821	paal	נשׂא	{"override":{"infinitive.inf":"לA2E3ת"}}	checked: infinitive לָשֵׂאת
+משך	22654	paal	משך
+נזהר	22328	nifal	זהר
+חשש	22322	paal	חשש
+הודיע	22255	hifil	ודע
+צילם	22164	piel	צלם
+הזכיר	21897	hifil	זכר
+רקד	21857	paal	רקד
+הביט	21856	hifil	נבט
+ביקר	21840	piel	בקר
+נשם	21510	paal	נשם	{"noAssim":true}
+סידר	21335	piel	סדר
+חיבב	21315	piel	חבב		by hand: no Wiktionary table
+נשבע	21150	nifal	שבע
+רדף	20997	paal	רדף
+אשם	20828	paal	אשׂם	{"futureVowel":"a","presentShort":true}	checked: present אָשֵׁם as Hspell
+מסר	20781	paal	מסר
+האשים	20666	hifil	אשם
+זיהה	20278	piel	זהה
+שיער	20253	piel	שער
+המתין	20026	hifil	מתן
+איים	19970	piel	אים
+שר	19966	paal	שיר
+נולד	19958	nifal	ולד
+בכה	19902	paal	בכה
+התנצל	19864	hitpael	נצל
+כלל	19581	paal	כלל	{"futureVowel":"o"}	checked: future יִכְלֹל as Hspell
+נהרג	19375	nifal	הרג
+נע	19365	paal	נוע		checked: literary future only: Hspell תנוענה
+קשר	19223	paal	קשר
+פיקד	19211	piel	פקד
+שרד	19161	paal	שׂרד
+תכנן	19106	piel	תכנן
+עסק	19031	paal	עסק		by hand: no Wiktionary table
+בזבז	19022	piel	בזבז
+טס	19017	paal	טוס
+גדל	19000	paal	גדל	{"presentShort":true,"futureVowel":"a"}
+רשם	18874	paal	רשם
+הציג	18727	hifil	יצג	{"assim":true}
+נפטר	18620	nifal	פטר
+בטח	18598	paal	בטח
+דיווח	18505	piel	דוח
+לחץ	18390	paal	לחץ
+נישק	18337	piel	נשק
+הסתיים	18235	hitpael	סים
+שתק	18208	paal	שתק
+חתם	18158	paal	חתם
+בנה	18099	paal	בנה
+הסתיר	18072	hifil	סתר
+הרוויח	17916	hifil	רוח	{"strong":true}	by hand: no Wiktionary table
+דמיין	17766	piel	דמין		inf: לְדַמְיֵן // לדמיין
+מילא	17567	piel	מלא
+נפרד	17523	nifal	פרד
+חתך	17413	paal	חתך	{"noChataf":true}
+מנע	17369	paal	מנע
+פספס	17160	piel	פֿספֿס
+איתר	16927	piel	אתר
+חישב	16867	piel	חשב
+חקר	16710	paal	חקר
+קלט	16651	paal	קלט
+הודאג	16501	hufal	דאג
+ניחש	16391	piel	נחש
+סיפק	16347	piel	ספק
+נפגע	16335	nifal	פגע
+קבע	16291	paal	קבע
+הסתלק	16245	hitpael	סלק
+העלה	16179	hifil	עלה
+חטף	16117	paal	חטף
+טען	16065	paal	טען
+צעק	15886	paal	צעק
+הגיש	15809	hifil	נגש
+השתגע	15634	hitpael	שגע
+נח	15628	paal	נוח
+דחה	15623	paal	דחה
+אפשר	15615	piel	אפשר
+דר	15567	paal	דור
+התערב	15464	hitpael	ערב
+נשמע	15463	nifal	שמע
+העמיד	15433	hifil	עמד
+רכב	15431	paal	רכב	{"futureVowel":"a","override":{"infinitive.inf":"לi1:2a3"}}	checked: infinitive לִרְכַּב
+התעסק	15430	hitpael	עסק		by hand: no Wiktionary table
+פתר	15198	paal	פתר
+דרש	15190	paal	דרש
+ספר	15122	paal	ספר
+התייחס	15084	hitpael	יחס
+גידל	14976	piel	גדל
+הפעיל	14957	hifil	פעל
+תבע	14952	paal	תבע
+סירב	14950	piel	סרב
+חלם	14636	paal	חלם
+תקף	14589	paal	תקף
+התכונן	14543	hitpael	כון	{"polel":true}
+חש	14516	paal	חוש
+פוצץ	14462	piel	פצץ	{"polel":true}
+פרץ	14391	paal	פרץ
+הורה	14305	hifil	ורה
+ביטל	14271	piel	בטל
+הצביע	14234	hifil	צבע
+חיסל	14222	piel	חסל
+איחר	14170	piel	אחר
+העדיף	14115	hifil	עדף
+ציווה	14047	piel	צוה
+הבחין	14039	hifil	בחן		by hand: no Wiktionary table
+חשד	14013	paal	חשד
+סיכן	13919	piel	סכן
+ניצל	13871	piel	נצל
+הקסים	13865	hifil	קסם
+חגג	13817	paal	חגג
+העיף	13803	hifil	עוף
+תיאר	13690	piel	תאר
+בגד	13572	paal	בגד
+הטריד	13523	hifil	טרד		by hand: no Wiktionary table
+הוסיף	13329	hifil	וסף
+שפט	13307	paal	שפט
+כינס	13287	piel	כנס
+הזיז	13286	hifil	זוז
+שרף	13197	paal	שׂרף
+קרע	13117	paal	קרע
+ניגש	13100	nifal	נגש	{"manual":true}	by hand: no Wiktionary table
+בירר	13074	piel	ברר		by hand: no Wiktionary table
+נעשה	13037	nifal	עשׂה
+דמה	13021	paal	דמה
+הריח	12997	hifil	רוח
+הכריח	12995	hifil	כרח
+חשף	12858	paal	חשׂף
+ויתר	12844	piel	ותר
+נאלץ	12767	nifal	אלץ		by hand: no Wiktionary table
+הופתע	12588	hufal	פתע
+הגיב	12579	hifil	גוב
+כיבה	12450	piel	כבה
+נמשך	12398	nifal	משך
+מיהר	12352	piel	מהר
+שקל	12321	paal	שקל
+נותר	12208	nifal	ותר
+אימן	12126	piel	אמן
+ניגן	12036	piel	נגן
+התקדם	11849	hitpael	קדם
+שכר	11745	paal	שׂכר
+שוחח	11653	piel	שׂיח	{"polel":true}
+חנה	11591	paal	חנה	{"patahPrefix":true}
+נכשל	11585	nifal	כשל
+תקשר	11569	piel	תקשר		by hand: no Wiktionary table
+התרחש	11561	hitpael	רחש
+העיר	11549	hifil	עור
+שיתף	11543	piel	שתף
+האט	11536	hifil	אטט
+אישר	11522	piel	אשר
+הפיל	11459	hifil	נפל
+ארגן	11409	piel	ארגן
+הפתיע	11330	hifil	פתע
+נטש	11314	paal	נטש		inf: לנטוש / לִנְטֹשׁ
+עישן	11263	piel	עשן
+השפיע	11232	hifil	שפע
+השגיח	11158	hifil	שגח
+התפלל	11107	hitpael	פלל
+נעדר	11070	nifal	עדר		by hand: no Wiktionary table
+הסתבר	11028	hitpael	סבר		by hand: no Wiktionary table
+העניק	11028	hifil	ענק
+שירת	10983	piel	שרת
+התעלם	10927	hitpael	עלמ
+כיבד	10913	piel	כבד
+עצבן	10832	piel	עצבן		by hand: no Wiktionary table
+נתפס	10803	nifal	תפס
+נעל	10793	paal	נעל
+חצה	10685	paal	חצה
+בחן	10667	paal	בחן
+התפוצץ	10571	hitpael	פצץ	{"polel":true}
+הוכיח	10550	hifil	וכח
+נתקל	10523	nifal	תקל
+תמך	10514	paal	תמך
+ריגל	10486	piel	רגל
+התחנן	10295	hitpael	חנן
+שעמם	10198	piel	שעמם
+הזדקק	10186	hitpael	זקק
+ארז	10025	paal	ארז
+השתחרר	9971	hitpael	שחרר
+נמלט	9964	nifal	מלט
+שכנע	9839	piel	שכנע		by hand: no Wiktionary table
+קישר	9800	piel	קשר
+השתלט	9795	hitpael	שלט
+חלף	9757	paal	חלף
+השקיע	9747	hifil	שקע
+קיים	9723	piel	קים
+התקבל	9699	hitpael	קבל
+קבר	9634	paal	קבר
+השמיד	9624	hifil	שמד
+שימש	9622	piel	שמש
+התגבר	9365	hitpael	גבר
+ניתק	9365	piel	נתק
+כיוון	9287	piel	כון
+שוחרר	9283	pual	שחרר
+התחמק	9281	hitpael	חמק
+נעצר	9228	nifal	עצר		by hand: no Wiktionary table
+חסך	9225	paal	חסך
+העיד	9145	hifil	עוד
+כיסה	9124	piel	כסה
+הרחיק	9097	hifil	רחק
+השתתף	9038	hitpael	שתף
+חזה	9025	paal	חזה
+איחד	9005	piel	אחד
+בעט	8965	paal	בעט
+יידע	8963	piel	ידע
+ציין	8940	piel	צין
+פרש	8926	paal	פרש
+הזהיר	8903	hifil	זהר
+זהר	8899	paal	זהר
+פינה	8847	piel	פנה
+התאמן	8772	hitpael	אמן
+תלה	8766	paal	תלה
+הרגיע	8753	hifil	רגע
+סחר	8699	paal	סחר
+התחבא	8672	hitpael	חבא
+הדליק	8657	hifil	דלק
+חפר	8618	paal	חפר
+בישל	8593	piel	בשל
+פישל	8477	piel	פֿשל
+אילץ	8405	piel	אלץ		by hand: no Wiktionary table
+נמאס	8393	nifal	מאס
+ריפא	8355	piel	רפא
+נדרש	8330	nifal	דרש		by hand: no Wiktionary table
+מחק	8289	paal	מחק
+דחף	8223	paal	דחף	{"futureVowel":"o"}	checked: future יִדְחֹף as Hspell
+נועד	8169	nifal	ועד
+התרכז	8160	hitpael	רכז
+נקרא	8157	nifal	קרא
+רימה	8143	piel	רמה
+דימם	8052	piel	דמם
+עודד	8011	piel	עדד	{"polel":true}
+השלים	8011	hifil	שלם
+נזכר	7980	nifal	זכר
+התרגש	7962	hitpael	רגש
+התחבר	7929	hitpael	חבר
+חל	7899	paal	חול
+נסגר	7872	nifal	סגר
+תרם	7865	paal	תרם
+צעד	7862	paal	צעד
+מצץ	7834	paal	מצץ
+בוקר	7823	pual	בקר
+השמיע	7776	hifil	שמע
+המציא	7712	hifil	מצא
+שחה	7688	paal	שׂחה
+שדד	7686	paal	שדד		by hand: no Wiktionary table
+הסתתר	7680	hitpael	סתר
+פוטר	7661	pual	פטר
+עורר	7657	piel	עור	{"polel":true}
+הועיל	7652	hifil	ועל
+נשלח	7616	nifal	שלח
+התבייש	7605	hitpael	ביש		by hand: no Wiktionary table
+קרס	7597	paal	קרס
+אימץ	7547	piel	אמץ
+בירך	7533	piel	ברך
+הביע	7519	hifil	נבע
+סובב	7467	piel	סוב	{"polel":true}
+ניתח	7437	piel	נתח
+התנגד	7421	hitpael	נגד
+גסס	7407	paal	גסס		by hand: no Wiktionary table
+פרסם	7397	piel	פרסם
+פירק	7388	piel	פרק
+התמקד	7386	hitpael	מקד		by hand: no Wiktionary table
+התלבש	7383	hitpael	לבש
+צלצל	7378	piel	צלצל
+גרר	7340	paal	גרר
+העריץ	7325	hifil	ערץ
+השתפר	7320	hitpael	שפר
+טעם	7303	paal	טעם
+ייצג	7286	piel	יצג
+התברר	7285	hitpael	ברר		by hand: no Wiktionary table
+התאהב	7269	hitpael	אהב
+נרדם	7261	nifal	רדם
+הסיע	7258	hifil	נסע
+תקע	7252	paal	תקע
+נכנע	7243	nifal	כנע
+ראיין	7225	piel	ראין		by hand: no Wiktionary table
+טיפס	7164	piel	טפס
+הסתבך	7157	hitpael	סבך
+נפתח	7126	nifal	פתח
+הרביץ	7077	hifil	רבץ
+היווה	7061	piel	הוה
+העז	7026	hifil	עזז
+החביא	6922	hifil	חבא	{"noChataf":true}
+לכד	6912	paal	לכד
+נשרף	6892	nifal	שׂרף
+הימר	6883	piel	המר
+הזדרז	6844	hitpael	זרז
+נרצח	6838	nifal	רצח
+קינא	6836	piel	קנא
+צייר	6812	piel	ציר
+נמנע	6797	nifal	מנע
+הזיק	6770	hifil	נזק
+נלקח	6724	nifal	לקח
+נישא	6721	nifal	נשׂא		by hand: no Wiktionary table
+הקל	6695	hifil	קלל
+הקיא	6690	hifil	קיא
+החליק	6676	hifil	חלק
+התלונן	6656	hitpael	לון	{"polel":true}
+צרח	6616	paal	צרח
+התעקש	6534	hitpael	עקש
+העליב	6513	hifil	עלב
+הכריז	6499	hifil	כרז
+כיסח	6482	piel	כסח		by hand: no Wiktionary table
+התחרט	6382	hitpael	חרט
+האכיל	6364	hifil	אכל		by hand: no Wiktionary table
+זרם	6362	paal	זרם
+שטף	6354	paal	שטף
+גיבה	6350	piel	גבה
+ניתן	6302	nifal	נתן	{"assimT":true}
+אכזב	6258	piel	אכזב
+נהיה	6236	nifal	היה	{"noChataf":true,"omit":["future","literary","infinitive"]}
+דקר	6224	paal	דקר
+חילק	6218	piel	חלק
+חיזק	6208	piel	חזק
+הסגיר	6179	hifil	סגר
+התווכח	6158	hitpael	וכח
+הלם	6132	paal	הלם
+גירש	6131	piel	גרש
+כינה	6128	piel	כנה
+עדכן	6113	piel	עדכן		by hand: no Wiktionary table
+ייצר	6111	piel	יצר		by hand: no Wiktionary table
+הביס	6081	hifil	בוס
+התבגר	6077	hitpael	בגר		by hand: no Wiktionary table
+נשבר	6077	nifal	שבר
+קירב	6048	piel	קרב		by hand: no Wiktionary table
+חווה	6033	paal	חוה
+הריץ	6031	hifil	רוץ
+חסם	5966	paal	חסם
+התפטר	5953	hitpael	פטר
+התפשט	5949	hitpael	פשט
+השיב	5944	hifil	שוב
+מינה	5928	piel	מנה
+התחרה	5885	hitpael	חרה
+הציק	5858	hifil	צוק		by hand: no Wiktionary table
+בלע	5838	paal	בלע
+ביאס	5830	piel	באס
+צבע	5818	paal	צבע
+נחת	5798	paal	נחת
+סטר	5792	paal	סטר		by hand: no Wiktionary table
+עיצב	5756	piel	עצב
+התקיים	5753	hitpael	קים		by hand: no Wiktionary table
+טבע	5747	paal	טבע
+נשך	5723	paal	נשך	{"futureVowel":"o"}	checked: future יִשֹּׁךְ as Hspell
+התכופף	5718	hitpael	כפף	{"polel":true}
+פיצה	5703	piel	פצה
+צץ	5692	paal	צוץ
+החמיר	5690	hifil	חמר	{"noChataf":true}	by hand: no Wiktionary table
+ריגש	5677	piel	רגש
+הציב	5658	hifil	יצב	{"assim":true}
+סרק	5624	paal	סרק
+העסיק	5621	hifil	עסק		by hand: no Wiktionary table
+הפריד	5611	hifil	פרד
+החמיץ	5573	hifil	חמץ	{"noChataf":true}
+הבהיר	5570	hifil	בהר
+הסתכן	5539	hitpael	סכן
+טייל	5498	piel	טיל
+בלבל	5471	piel	בלבל
+טרח	5465	paal	טרח		by hand: no Wiktionary table
+שיגע	5445	piel	שגע
+ליווה	5400	piel	לוה
+הלווה	5363	hifil	לוה		by hand: no Wiktionary table
+שהה	5345	paal	שהה
+התעניין	5338	hitpael	ענין		by hand: no Wiktionary table
+הדאיג	5308	hifil	דאג
+התגנב	5268	hitpael	גנב		by hand: no Wiktionary table
+גייס	5263	piel	גיס
+הוזמן	5252	hufal	זמן		by hand: no Wiktionary table
+הקריב	5252	hifil	קרב
+התאבד	5201	hitpael	אבד
+השליך	5189	hifil	שלך
+נרשם	5188	nifal	רשם		by hand: no Wiktionary table
+נחשב	5125	nifal	חשב	{"noChataf":true}
+השתדל	5084	hitpael	שדל
+אחז	5076	paal	אחז	{"peAlef":true}
+נתקע	5065	nifal	תקע		by hand: no Wiktionary table
+הרשים	5051	hifil	רשם
+שיפר	5030	piel	שפר
+הרכיב	5005	hifil	רכב
+השתבש	5001	hitpael	שבש		by hand: no Wiktionary table
+נאבק	4981	nifal	אבק
+חילץ	4964	piel	חלץ
+הגדיר	4901	hifil	גדר
+תרגל	4893	piel	תרגל
+מתח	4885	paal	מתח
+הכחיש	4868	hifil	כחש
+חבט	4868	paal	חבט
+התחרפן	4850	hitpael	חרפֿן
+השתין	4840	hifil	שתן
+אבטח	4832	piel	אבטח
+עיכב	4831	piel	עכב
+הסיר	4816	hifil	סור
+רכש	4815	paal	רכש
+הועבר	4802	hufal	עבר
+התנדב	4787	hitpael	נדב
+הסיח	4770	hifil	נסח		by hand: no Wiktionary table
+נוצר	4714	nifal	וצר
+שילב	4698	piel	שלב
+שפך	4682	paal	שפך
+נקם	4672	paal	נקם		checked: future יִקֹּם as Hspell (יקום), Wiktionary יִקַּם
+ריחם	4670	piel	רחם		by hand: no Wiktionary table
+נחטף	4664	nifal	חטף		by hand: no Wiktionary table
+איחל	4659	piel	אחל
+סילק	4655	piel	סלק
+סייע	4652	piel	סיע
+בישר	4608	piel	בשׂר
+נפצע	4603	nifal	פצע
+הבריח	4593	hifil	ברח
+הרגיז	4589	hifil	רגז
+אסר	4577	paal	אסר
+אירח	4538	piel	ארח
+כלא	4537	paal	כלא
+כבש	4510	paal	כבש
+שידר	4507	piel	שדר
+הלשין	4503	hifil	לשן
+הכאיב	4479	hifil	כאב
+חמק	4475	paal	חמק
+שיטח	4474	piel	שטח
+ספג	4469	paal	ספג
+ירש	4446	paal	ירש	{"keepYod":true,"override":{"infinitive.inf":"לA2e3eת"}}	checked: infinitive לָרֶשֶׁת
+החלים	4408	hifil	חלם	{"noChataf":true}
+זייף	4343	piel	זיף
+הפיק	4338	hifil	פוק
+בער	4299	paal	בער
+נהרס	4296	nifal	הרס
+הקים	4296	hifil	קום
+בוצע	4294	pual	בצע		by hand: no Wiktionary table
+נדפק	4287	nifal	דפק		by hand: no Wiktionary table
+אפה	4268	paal	אפה	{"peAlef":true}
+התקלח	4249	hitpael	קלח
+ענד	4244	paal	ענד	{"futureVowel":"o"}	checked: future יַעֲנֹד as Hspell
+העניש	4221	hifil	ענש
+התגרש	4191	hitpael	גרש
+טיווח	4162	piel	טוח		by hand: no Wiktionary table
+רמז	4141	paal	רמז
+נטה	4136	paal	נטה		inf: לִנְטוֹת
+הגזים	4126	hifil	גזם
+נגרם	4119	nifal	גרם
+יישר	4119	piel	ישר
+סחב	4105	paal	סחב
+בהה	4101	paal	בהה
+פרק	4101	paal	פרק
+נחשף	4090	nifal	חשף		by hand: no Wiktionary table
+שלף	4054	paal	שלף
+נגנב	4049	nifal	גנב
+פקפק	4044	piel	פקפק		by hand: no Wiktionary table
+התעלף	4033	hitpael	עלף
+סחט	4021	paal	סחט
+הותקף	4008	hufal	תקף
+חיבק	4005	piel	חבק
+שתל	3999	paal	שתל
+ציית	3995	piel	צית
+הפנה	3986	hifil	פנה
+התעצבן	3984	hitpael	עצבן		by hand: no Wiktionary table
+האזין	3950	hifil	אזן
+צלל	3950	paal	צלל
+עקף	3945	paal	עקף
+השתכר	3935	hitpael	שכר
+התוודה	3922	hitpael	ודה		by hand: no Wiktionary table
+הזריק	3918	hifil	זרק
+אזל	3918	paal	אזל	{"futureVowel":"a"}
+התבונן	3917	hitpael	בינ	{"polel":true}
+חיפה	3916	piel	חפה
+הימם	3892	piel	המם
+השפיל	3888	hifil	שפל
+חימם	3857	piel	חמם
+השתיק	3843	hifil	שתק
+הואשם	3814	hufal	אשם		by hand: no Wiktionary table
+התפרץ	3814	hitpael	פרץ		by hand: no Wiktionary table
+הפיץ	3809	hifil	פוץ
+התחפף	3808	hitpael	חפף		by hand: no Wiktionary table
+ייצא	3806	piel	יצא
+נמכר	3804	nifal	מכר
+ריסק	3785	piel	רסק
+שעשע	3778	piel	שעשע		by hand: no Wiktionary table
+אובטח	3757	pual	אבטח
+הדיח	3751	hifil	דוח
+שאב	3742	paal	שאב
+תוקן	3730	pual	תקן		by hand: no Wiktionary table
+הגביר	3712	hifil	גבר
+הפליל	3674	hifil	פלל	{"strong":true}	by hand: no Wiktionary table
+זמם	3664	paal	זמם
+התגלגל	3656	hitpael	גלגל
+הותיר	3637	hifil	ותר
+פיתה	3636	piel	פתה
+רעד	3626	paal	רעד
+נודע	3621	nifal	ודע
+חתר	3595	paal	חתר
+הוטרד	3593	hufal	טרד		by hand: no Wiktionary table
+נטל	3593	paal	נטל	{"override":{"infinitive.inf":"לi2*o3"}}	checked: infinitive לִטֹּל
+התקשה	3590	hitpael	קשה		by hand: no Wiktionary table
+נדבק	3590	nifal	דבק		by hand: no Wiktionary table
+נשף	3587	paal	נשף	{"noAssim":true}
+התפתח	3546	hitpael	פתח
+הטביע	3538	hifil	טבע
+דיכא	3537	piel	דכא
+שאף	3520	paal	שאף
+הקדיש	3517	hifil	קדש
+זומן	3515	pual	זמן		by hand: no Wiktionary table
+חנק	3512	paal	חנק
+התגלה	3492	hitpael	גלה
+התנקש	3473	hitpael	נקש
+התרשם	3462	hitpael	רשם		by hand: no Wiktionary table
+הדביק	3460	hifil	דבק
+המליץ	3457	hifil	מלץ
+התפרק	3454	hitpael	פרק
+דילג	3450	piel	דלג		by hand: no Wiktionary table
+הציץ	3423	hifil	צוץ
+התרסק	3422	hitpael	רסק
+נבהל	3418	nifal	בהל
+גלש	3417	paal	גלש
+התמוטט	3410	hitpael	מוט	{"polel":true}
+התגורר	3392	hitpael	גרר	{"polel":true}
+פענח	3390	piel	פענח		by hand: no Wiktionary table
+רוקן	3388	piel	רקן	{"polel":true}
+גירד	3383	piel	גרד
+התאמץ	3367	hitpael	אמץ
+כיפר	3345	piel	כפר
+קפא	3315	paal	קפא
+הפליג	3314	hifil	פלג
+זעזע	3298	piel	זעזע
+התייצב	3298	hitpael	יצב
+הצית	3286	hifil	נצת
+האיר	3270	hifil	אור
+מדד	3260	paal	מדד
+ליקק	3253	piel	לקק
+לחש	3251	paal	לחש
+התאושש	3242	hitpael	איש	{"polel":true}
+נקט	3233	paal	נקט	{"noAssim":true}	by hand: no Wiktionary table
+התנשק	3226	hitpael	נשק
+התחזה	3222	hitpael	חזה		by hand: no Wiktionary table
+הזדקן	3216	hitpael	זקן
+הטיל	3205	hifil	נטל		by hand: no Wiktionary table
+הזעיק	3203	hifil	זעק		by hand: no Wiktionary table
+הקליט	3196	hifil	קלט
+הזיע	3174	hifil	יזע	{"assim":true}
+תפר	3165	paal	תפר
+התחמם	3157	hitpael	חמם
+סיכם	3154	piel	סכם
+צחקק	3131	piel	צחקק
+החמיא	3123	hifil	חמא
+נטרל	3122	piel	נטרל		by hand: no Wiktionary table
+התחשב	3115	hitpael	חשב
+התיישב	3110	hitpael	ישב
+צולם	3092	pual	צלם		by hand: no Wiktionary table
+שוטט	3085	piel	שוט	{"polel":true}
+כרת	3084	paal	כרת
+נחנק	3082	nifal	חנק
+המריא	3056	hifil	מרא
+עיבד	3036	piel	עבד
+זחל	3014	paal	זחל
+הקפיץ	2998	hifil	קפץ
+תפקד	2980	piel	תפקד
+שיגר	2975	piel	שגר
+הרחיב	2953	hifil	רחב
+התעכב	2950	hitpael	עכב
+עטף	2939	paal	עטף
+גישר	2938	piel	גשר
+השתוקק	2926	hitpael	שקק	{"polel":true}	by hand: no Wiktionary table
+הלחיץ	2923	hifil	לחץ
+הקיף	2910	hifil	נקף
+מימן	2902	piel	ממן
+חילל	2895	piel	חלל
+החשיב	2893	hifil	חשב	{"noChataf":true}	by hand: no Wiktionary table
+הובא	2891	hufal	בוא		by hand: no Wiktionary table
+אתגר	2890	piel	אתגר
+נסחף	2887	nifal	סחף
+זעם	2870	paal	זעם
+הובס	2859	hufal	בוס
+הפגין	2856	hifil	פגן
+טרק	2848	paal	טרק		by hand: no Wiktionary table
+התנהל	2830	hitpael	נהל
+הגדיל	2828	hifil	גדל
+גלגל	2828	piel	גלגל
+חיבל	2825	piel	חבל
+התרומם	2822	hitpael	רום	{"polel":true}
+נותק	2819	pual	נתק		by hand: no Wiktionary table
+שט	2804	paal	שוט
+ביטא	2800	piel	בטא
+נזרק	2797	nifal	זרק
+ניער	2796	piel	נער
+השתלב	2791	hitpael	שלב
+תרגם	2779	piel	תרגם
+צמצם	2768	piel	צמצם
+פיזר	2760	piel	פזר
+מזג	2760	paal	מזג
+השתולל	2754	hitpael	שלל	{"polel":true}	by hand: no Wiktionary table
+התלהב	2752	hitpael	להב		by hand: no Wiktionary table
+מרח	2736	paal	מרח
+יישב	2732	piel	ישב
+התגשם	2730	hitpael	גשם
+התבצע	2710	hitpael	בצע		by hand: no Wiktionary table
+התמזמז	2695	hitpael	מזמז		by hand: no Wiktionary table
+התמחה	2679	hitpael	מחה		by hand: no Wiktionary table
+דרס	2667	paal	דרס
+הריע	2653	hifil	רוע		by hand: no Wiktionary table
+היסס	2650	piel	הסס
+הנמיך	2649	hifil	נמך	{"noAssim":true}
+מחץ	2649	paal	מחץ
+השווה	2646	hifil	שוה		by hand: no Wiktionary table
+שחזר	2644	piel	שחזר		by hand: no Wiktionary table
+קילל	2643	piel	קלל
+הושיט	2640	hifil	ישט		by hand: no Wiktionary table
+הושמד	2616	hufal	שמד		by hand: no Wiktionary table
+ערבב	2611	piel	ערבב
+נערך	2610	nifal	ערך		by hand: no Wiktionary table
+הואיל	2609	hifil	ואל
+ירק	2608	paal	ירק	{"keepYod":true}
+צמח	2595	paal	צמח
+גיחך	2591	piel	גחך
+הגשים	2590	hifil	גשם		by hand: no Wiktionary table
+אבד	2587	paal	אבד	{"peAlef":true}
+נסוג	2586	nifal	סוג		inf: לְהִסּוֹג // להיסוג
+נצמד	2579	nifal	צמד		by hand: no Wiktionary table
+התבדח	2562	hitpael	בדח
+השאיל	2548	hifil	שאל
+העלים	2534	hifil	עלם
+התחשק	2532	hitpael	חשק		by hand: no Wiktionary table
+האיץ	2529	hifil	אוץ
+הקריא	2525	hifil	קרא
+הדפיס	2521	hifil	דפס
+הצטיין	2513	hitpael	צין		by hand: no Wiktionary table
+נהפך	2512	nifal	הפך		by hand: no Wiktionary table
+חיטט	2511	piel	חטט		by hand: no Wiktionary table
+התחייב	2510	hitpael	חיב		by hand: no Wiktionary table
+חייג	2496	piel	חיג
+זרח	2490	paal	זרח
+כבה	2484	paal	כבה		by hand: no Wiktionary table
+חדל	2483	paal	חדל	{"presentShort":true,"futureVowel":"a"}	checked: future יֶחְדַּל as Hspell
+פלש	2474	paal	פלש
+פרח	2470	paal	פרח
+הוגש	2466	hufal	נגש		by hand: no Wiktionary table
+צף	2463	paal	צוף
+התאבל	2463	hitpael	אבל
+קלקל	2460	piel	קלקל		by hand: no Wiktionary table
+צפן	2460	paal	צפן
+התנגש	2448	hitpael	נגש
+ארב	2444	paal	ארב
+הבדיל	2441	hifil	בדל
+נעץ	2437	paal	נעץ
+התעלל	2421	hitpael	עלל
+הבריז	2418	hifil	ברז		by hand: no Wiktionary table
+בלם	2414	paal	בלם
+הבהיל	2406	hifil	בהל		by hand: no Wiktionary table
+ייעץ	2403	piel	יעץ
+זלזל	2396	piel	זלזל		by hand: no Wiktionary table
+התעמת	2392	hitpael	עמת		by hand: no Wiktionary table
+ניסח	2389	piel	נסח
+ריחף	2389	piel	רחף
+נדחה	2386	nifal	דחה
+נבדק	2380	nifal	בדק
+נאם	2374	paal	נאם		by hand: no Wiktionary table
+לעס	2364	paal	לעס
+סיבך	2362	piel	סבך		by hand: no Wiktionary table
+חשמל	2354	piel	חשמל		by hand: no Wiktionary table
+הטיף	2354	hifil	נטף
+ניווט	2351	piel	נוט
+נפסק	2338	nifal	פסק		by hand: no Wiktionary table
+חטא	2336	paal	חטא
+הפציץ	2328	hifil	פצץ	{"strong":true}
+התפצל	2308	hitpael	פצל		by hand: no Wiktionary table
+התנשא	2307	hitpael	נשׂא
+לעג	2305	paal	לעג		by hand: no Wiktionary table
+נופף	2276	piel	נוף	{"polel":true}
+טמן	2274	paal	טמן
+הקפיא	2262	hifil	קפא
+התרוצץ	2251	hitpael	רוץ	{"polel":true}	by hand: no Wiktionary table
+נפתר	2247	nifal	פתר		by hand: no Wiktionary table
+התפנה	2245	hitpael	פנה
+נדד	2225	paal	נדד
+נקבר	2218	nifal	קבר
+הונה	2217	hifil	ינה		by hand: no Wiktionary table
+נשען	2217	nifal	שען		by hand: no Wiktionary table
+התקין	2217	hifil	תקן
+התהפך	2212	hitpael	הפך		by hand: no Wiktionary table
+קרקע	2211	piel	קרקע		by hand: no Wiktionary table
+הורשע	2202	hufal	רשע
+החריד	2189	hifil	חרד		by hand: no Wiktionary table
+נעזר	2173	nifal	עזר		by hand: no Wiktionary table
+טיהר	2165	piel	טהר
+קלע	2164	paal	קלע
+התקרר	2164	hitpael	קרר
+קיצר	2160	piel	קצר
+כרה	2158	paal	כרה
+לווה	2151	paal	לוה
+התבקש	2147	hitpael	בקש
+נדלק	2133	nifal	דלק		by hand: no Wiktionary table
+פקח	2129	paal	פקח
+התאגרף	2126	hitpael	אגרף
+ייבש	2125	piel	יבש
+התבלבל	2116	hitpael	בלבל
+כופף	2115	piel	כפף	{"polel":true}	by hand: no Wiktionary table
+איפס	2107	piel	אפס		by hand: no Wiktionary table
+דחק	2107	paal	דחק	{"futureVowel":"a"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל+,נפ,הפ+,הו)
+שכן	2099	paal	שכן
+לכלך	2097	piel	לכלך
+הכפיל	2093	hifil	כפל
+נלחץ	2089	nifal	לחץ		by hand: no Wiktionary table
+הרפה	2083	hifil	רפה		by hand: no Wiktionary table
+התאחד	2082	hitpael	אחד
+התרגז	2082	hitpael	רגז
+תחם	2080	paal	תחם	{"futureVowel":"o"}	checked: future יִתְחֹם as Hspell
+התארגן	2075	hitpael	ארגן
+התנשף	2075	hitpael	נשף
+נעלב	2073	nifal	עלב		by hand: no Wiktionary table
+רחץ	2067	paal	רחץ
+רחרח	2065	piel	רחרח
+האריך	2055	hifil	ארך
+הצהיר	2051	hifil	צהר
+נרקב	2047	nifal	רקב		by hand: no Wiktionary table
+הרעיל	2040	hifil	רעל
+הכריע	2038	hifil	כרע
+צנח	2035	paal	צנח
+העמיס	2034	hifil	עמס
+הרדים	2025	hifil	רדם		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,הפ+,הו,פעול)
+פלט	2023	paal	פלט
+כייף	2021	piel	כיף
+הידק	2016	piel	הדק
+מיקם	2009	piel	מקם
+רעה	2004	paal	רעה
+הוכה	1998	hufal	נכה
+ניפץ	1993	piel	נפץ
+נבנה	1979	nifal	בנה
+ציטט	1976	piel	צטט
+גילח	1976	piel	גלח
+ניגב	1973	piel	נגב
+הפחית	1966	hifil	פחת
+הצמיד	1964	hifil	צמד
+הסתגל	1949	hitpael	סגל
+תלש	1941	paal	תלש	{"futureVowel":"o"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול+)
+דלף	1929	paal	דלף
+פירש	1924	piel	פרש
+צירף	1922	piel	צרף
+שפשף	1922	piel	שפשף
+צלה	1900	paal	צלה
+הוליך	1897	hifil	ולך
+העתיק	1894	hifil	עתק
+הסתפק	1893	hitpael	ספק
+חולל	1890	piel	חול	{"polel":true}
+התיר	1887	hifil	נתר
+הקדים	1879	hifil	קדם
+התאסף	1875	hitpael	אסף
+גזר	1870	paal	גזר
+נבע	1860	paal	נבע	{"noAssim":true}
+הסתער	1858	hitpael	סער		by hand: no Wiktionary table
+פסל	1855	paal	פסל
+נחתך	1835	nifal	חתך		by hand: no Wiktionary table
+נשפך	1829	nifal	שפך		by hand: no Wiktionary table
+הפליא	1823	hifil	פלא
+שולם	1822	pual	שלם		by hand: no Wiktionary table
+ערער	1822	piel	ערער
+איית	1816	piel	אית
+שיחד	1810	piel	שחד
+ביים	1805	piel	בים
+קיצץ	1804	piel	קצץ
+צבר	1791	paal	צבר
+התגאה	1791	hitpael	גאה
+נענש	1783	nifal	ענש
+נפנף	1777	piel	נפנף		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+הוצב	1776	hufal	יצב		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו,הת,פי+,פו)
+התחלף	1764	hitpael	חלף		by hand: no Wiktionary table
+הצדיק	1763	hifil	צדק		by hand: no Wiktionary table
+הסיט	1756	hifil	סוט
+התייעץ	1754	hitpael	יעץ		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,הת,נפ)
+הוצג	1753	hufal	יצג		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו,פי+,פו)
+הצטלם	1752	hitpael	צלם
+התאפק	1750	hitpael	אפק
+התכנס	1747	hitpael	כנס
+חיקה	1747	piel	חקה
+הערים	1734	hifil	ערם		by hand: no Wiktionary table
+גילם	1733	piel	גלם		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,הת,פעול)
+כבל	1725	paal	כבל	{"futureVowel":"o"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,נפ)
+התעדכן	1722	hitpael	עדכן		by hand: no Wiktionary table
+הושיב	1717	hifil	ושב
+התגרה	1716	hitpael	גרה		by hand: no Wiktionary table
+סעד	1715	paal	סעד	{"futureVowel":"a"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל,אין_שם_פעולה,אין_פעול)
+ייחל	1708	piel	יחל		by hand: no Wiktionary table
+צחצח	1707	piel	צחצח
+נקלע	1705	nifal	קלע		by hand: no Wiktionary table
+נענע	1702	piel	נענע
+הטעה	1699	hifil	טעה
+התניע	1699	hifil	תנע
+גזל	1693	paal	גזל
+הכעיס	1691	hifil	כעס
+שיבש	1688	piel	שבש		by hand: no Wiktionary table
+כרע	1687	paal	כרע
+שגשג	1686	piel	שׂגשׂג
+עיכל	1685	piel	עכל
+נאחז	1683	nifal	אחז
+זרע	1677	paal	זרע
+נלכד	1674	nifal	לכד		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול+,נפ,פי,פו,הת)
+נייד	1668	piel	ניד		by hand: no Wiktionary table
+הסיק	1663	hifil	נסק
+ערף	1659	paal	ערף	{"futureVowel":"o"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול)
+טלפן	1656	piel	טלפן
+ייצב	1648	piel	יצב		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו,הת,פי+,פו)
+איפר	1648	piel	אפר
+ביסס	1646	piel	בסס
+עקר	1634	paal	עקר
+התמשך	1632	hitpael	משך		by hand: no Wiktionary table
+סימם	1632	piel	סמם		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת,שמור_עע)
+התנדנד	1628	hitpael	נדנד
+הניף	1626	hifil	נוף
+הושפע	1625	hufal	שפע
+הלביש	1624	hifil	לבש
+התעלה	1621	hitpael	עלה
+מחא	1620	paal	מחא	{"futureVowel":"a"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל,אין_פעול)
+הזדהה	1620	hitpael	זהה
+נגרר	1618	nifal	גרר		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,קל_אפעול,נפ,שמור_עע)
+ננעל	1618	nifal	נעל	{"noAssim":true}	by hand: פ"נ keeping its נ (as Hspell)
+פקד	1618	paal	פקד
+השכיב	1616	hifil	שכב
+התלוצץ	1611	hitpael	ליץ	{"polel":true}	by hand: no Wiktionary table
+נצר	1603	paal	נצר	{"noAssim":true}
+השתעשע	1602	hitpael	שעשע		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+התעייף	1602	hitpael	עיף
+הדגיש	1599	hifil	דגש
+תיעב	1597	piel	תעב
+השתווה	1593	hitpael	שוה		by hand: no Wiktionary table
+התפזר	1592	hitpael	פזר		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+גורש	1591	pual	גרש
+המעיט	1584	hifil	מעט		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,הת,גם_נת,הפ,הו)
+תיעד	1582	piel	תעד
+התמלא	1578	hitpael	מלא
+התקפל	1574	hitpael	קפל		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+נשלט	1574	nifal	שלט
+פטפט	1571	piel	פטפט
+נשכח	1569	nifal	שכח
+התנתק	1562	hitpael	נתק		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,הת,נפ)
+השכיר	1562	hifil	שׂכר		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול+,הפ+,הו,הת)
+שיתק	1555	piel	שתק
+בלגן	1546	piel	בלגן		by hand: no Wiktionary table
+נמחק	1537	nifal	מחק
+הדגים	1537	hifil	דגם
+קידם	1536	piel	קדם
+נקרע	1534	nifal	קרע		by hand: no Wiktionary table
+ליטף	1534	piel	לטף
+יילל	1533	piel	ילל		by hand: no Wiktionary table
+נמסר	1529	nifal	מסר		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה)
+ברא	1529	paal	ברא
+נשר	1528	paal	נשר	{"noAssim":true}
+תמרן	1527	piel	תמרן
+נדחף	1515	nifal	דחף
+הסתמך	1514	hitpael	סמך
+הרשיע	1512	hifil	רשע		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו)
+התייבש	1512	hitpael	יבש
+אלתר	1508	piel	אלתר
+חימש	1503	piel	חמש
+נגס	1501	paal	נגס	{"futureVowel":"o","noAssim":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,שמור_פנ,נפ)
+ינק	1494	paal	ינק	{"keepYod":true}
+מצמץ	1489	piel	מצמץ
+טיפח	1485	piel	טפח		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל,אין_פעול,פי,פו)
+זירז	1464	piel	זרז
+התמסטל	1459	hitpael	מסטל		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,הת)
+קיבץ	1459	piel	קבץ
+תסכל	1458	piel	תסכל
+אירס	1455	piel	ארס		by hand: no Wiktionary table
+הרטיב	1455	hifil	רטב
+הפר	1451	hifil	פרר
+התקלקל	1450	hitpael	קלקל
+שיבח	1449	piel	שבח
+נענה	1446	nifal	ענה		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,פי+,פו,הת)
+קיפץ	1441	piel	קפץ
+הוחזר	1440	hufal	חזר		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,הפ+,הו,פי,פו,אין_פעול)
+רענן	1434	piel	רענן		by hand: no Wiktionary table
+שכפל	1429	piel	שכפל
+קיטר	1426	piel	קטר
+התמקם	1422	hitpael	מקם		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+הגביל	1417	hifil	גבל
+קשקש	1416	piel	קשקש		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו)
+התגייס	1410	hitpael	גיס
+הפשיט	1408	hifil	פשט
+התרחץ	1399	hitpael	רחץ
+הסתכם	1397	hitpael	סכם		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול+,פי+,פו,הת,הפ,הו)
+השתעמם	1397	hitpael	שעמם
+רתח	1395	paal	רתח
+הדף	1393	paal	הדף	{"futureVowel":"o"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול+)
+נשדד	1390	nifal	שדד		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,נפ,אין_שם_פעולה,שמור_עע)
+עקץ	1390	paal	עקץ
+סתר	1389	paal	סתר
+רטט	1388	paal	רטט	{"futureVowel":"o"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,אין_פעול,שמור_עע,הפ+,נפ,פי)
+זינק	1386	piel	זנק		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,הפ+,הו)
+התנפח	1371	hitpael	נפח
+אטם	1367	paal	אטם
+בייש	1365	piel	ביש		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת,שמור_עו)
+נשמר	1361	nifal	שמר
+צרב	1355	paal	צרב	{"futureVowel":"o"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול)
+אירע	1352	piel	ארע	{"omit":["future","literary"]}
+שחט	1351	paal	שחט
+איזן	1350	piel	אזן
+פדה	1348	paal	פדה
+התרחב	1345	hitpael	רחב		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו,הת)
+גונן	1342	piel	גנן	{"polel":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,הת,הפ,הו)
+טבל	1342	paal	טבל
+התפרנס	1340	hitpael	פרנס
+נכתב	1339	nifal	כתב
+נזקק	1337	nifal	זקק		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת,נפ,שמור_עע)
+שיפץ	1334	piel	שפץ		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו)
+הזדמן	1332	hitpael	זמן		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת,הפ+,הו)
+הזיל	1330	hifil	נזל		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ,הו)
+התרברב	1326	hitpael	רברב		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת)
+טאטא	1318	piel	טאטא
+התפרסם	1316	hitpael	פרסם
+ניחם	1314	piel	נחם
+הסווה	1310	hifil	סוה		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו,שמור_עו,שם_פעולה=הסוואה)
+התכבד	1301	hitpael	כבד		by hand: no Wiktionary table
+החיה	1299	hifil	חיה		checked: hifil הֶחֱיָה, מַחֲיֶה; Wiktionary's hand table mixes in piel forms
+הפגיש	1299	hifil	פגש		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול+,אין_פעול,הו,הפ+)
+ריסס	1299	piel	רסס
+השמין	1295	hifil	שמן
+שיקף	1295	piel	שקף
+סלל	1292	paal	סלל
+הצליף	1290	hifil	צלף		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,אין_פעול,הפ,)
+רוסק	1286	pual	רסק		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+עיוור	1284	piel	עור		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,הת,שמור_עו)
+התנקם	1282	hitpael	נקם
+עולל	1281	piel	עלל	{"polel":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,אין_שם_פעולה)
+הקפיד	1265	hifil	קפד		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ,הו,פי,פו,הת)
+דגדג	1262	piel	דגדג
+התאפס	1261	hitpael	אפס		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל,אין_פעול,בינוני_שמן,פי,פו,הת)
+כרסם	1261	piel	כרסם
+התיש	1257	hifil	נתש
+נקשר	1256	nifal	קשר		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,נפ,פי,פו,הת)
+גירה	1256	piel	גרה
+התחלק	1256	hitpael	חלק
+סגד	1254	paal	סגד
+התנקה	1253	hitpael	נקה
+נבחן	1250	nifal	בחן		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל+,אין_פעול,נפ,הפ,הו)
+הוחלף	1248	hufal	חלף		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,אין_פעול,הפ+,הו,הת)
+התדרדר	1247	hitpael	דרדר		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת,שמור_פד)
+החטיף	1246	hifil	חטף		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ,אין_שם_פעולה)
+הבריא	1244	hifil	ברא
+חינך	1242	piel	חנך
+זיכה	1240	piel	זכה
+חרק	1238	paal	חרק
+התכווץ	1236	hitpael	כוץ
+הושפל	1235	hufal	שפל		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו,הת)
+התכחש	1234	hitpael	כחש		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו,הת,פי)
+כיבס	1234	piel	כבס
+נחקר	1232	nifal	חקר	{"noChataf":true}
+הפליץ	1230	hifil	פלץ
+הסדיר	1228	hifil	סדר		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת,הפ+,הו)
+הלהיב	1227	hifil	להב		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו,הת)
+נמנם	1223	piel	נמנם		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,הת)
+המיר	1223	hifil	מור
+תחקר	1221	piel	תחקר
+הטריף	1220	hifil	טרף		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה,הפ)
+הוצא	1218	hufal	וצא
+ייסד	1217	piel	יסד
+נרדף	1215	nifal	רדף		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה)
+התפלא	1213	hitpael	פלא
+התאבק	1212	hitpael	אבק		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,הת,נפ,הפ+,הו)
+תעה	1209	paal	תעה
+נאמר	1208	nifal	אמר
+הרהר	1208	piel	הרהר
+סולק	1202	pual	סלק		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+הניק	1197	hifil	ננק		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+)
+השקיף	1190	hifil	שקף
+השחית	1187	hifil	שחת
+הקרין	1186	hifil	קרן
+נאסף	1183	nifal	אסף		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,הת)
+ריכז	1179	piel	רכז
+פיצל	1178	piel	פצל		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+קיפל	1173	piel	קפל
+הציף	1172	hifil	צוף
+הרעיש	1171	hifil	רעש		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו)
+קישט	1169	piel	קשט
+נתלה	1168	nifal	תלה		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל+,נפ)
+התחכם	1166	hitpael	חכם		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ,הת)
+אושפז	1164	pual	אשפז
+זנח	1164	paal	זנח
+עוצב	1162	pual	עצב		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,הפ+,הו,פי,פו,הת)
+תיאם	1162	piel	תאם		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו,פי,פו,קל_אפעל)
+קילף	1158	piel	קלף
+התרגל	1157	hitpael	רגל
+התמזג	1153	hitpael	מזג		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת,קל_אפעול)
+זעק	1151	paal	זעק
+טחן	1150	paal	טחן
+התמזל	1148	hitpael	מזל		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת)
+התרבה	1143	hitpael	רבה
+נחלש	1142	nifal	חלש		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,נפ,הפ+,הו)
+צותת	1142	piel	צתת	{"polel":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,פי)
+עיין	1135	piel	עין
+הצטבר	1135	hitpael	צבר
+הכניע	1134	hifil	כנע
+הושעה	1129	hufal	שעה
+השיק	1127	hifil	נשק		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,הת,הפ,הו)
+התחזק	1127	hitpael	חזק
+הושבת	1126	hufal	שבת		checked: past הוּשְׁבַּתִּי; Hspell הושבתתי
+טיגן	1126	piel	טגן
+הוקלט	1123	hufal	קלט
+סקרן	1121	piel	סקרן
+חגר	1119	paal	חגר
+זיהם	1117	piel	זהם
+התלווה	1114	hitpael	לוה
+אוורר	1107	piel	אורר
+מלמל	1105	piel	מלמל
+התעודד	1102	hitpael	עדד	{"polel":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+הכשיל	1102	hifil	כשל
+קטף	1098	paal	קטף
+החליש	1094	hifil	חלש		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,נפ,הפ+,הו)
+התבכיין	1092	hitpael	בכין
+הוקיר	1090	hifil	יקר		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,הת,הפ+)
+התנפל	1088	hitpael	נפל
+זימר	1085	piel	זמר
+ריכך	1085	piel	רכך
+העציב	1080	hifil	עצב
+בוזבז	1079	pual	בזבז		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+צפר	1079	paal	צפר
+אחסן	1078	piel	אחסן
+הקיש	1077	hifil	נקש
+צייץ	1076	piel	ציץ		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,שמור_עו)
+רימז	1075	piel	רמז		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה,פי)
+ריסן	1074	piel	רסן		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,הת)
+הושלך	1073	hufal	שלך		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו)
+נשפט	1073	nifal	שפט		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה)
+פיצח	1071	piel	פצח		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל,אין_פעול,פי,פו)
+השתעל	1071	hitpael	שעל
+התאכזב	1066	hitpael	אכזב
+התפשר	1063	hitpael	פשר		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת,פי+)
+כיווץ	1061	piel	כוץ
+שיקם	1058	piel	שקם		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+יירט	1058	piel	ירט		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו)
+פרנס	1057	piel	פרנס
+הצליב	1054	hifil	צלב		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,הפ+,הו,הת)
+התחפש	1049	hitpael	חפשׂ
+צייד	1045	piel	ציד		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,הת,שמור_עו)
+התבטל	1043	hitpael	בטל
+הרע	1043	hifil	רעע
+מעך	1038	paal	מעך
+שרץ	1037	paal	שרץ
+התיידד	1035	hitpael	ידד		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת,שמור_עע)
+החדיר	1034	hifil	חדר	{"noChataf":true}
+רמס	1033	paal	רמס	{"futureVowel":"o"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול+)
+צפצף	1032	piel	צפצף		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי)
+נכחד	1031	nifal	כחד		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,הפ+,הו,נפ)
+ננשך	1028	nifal	נשך	{"noAssim":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול+,נפ,שמור_פנ)
+נטר	1027	paal	נטר	{"override":{"infinitive.inf":"לi1:2וo3"}}	by hand: infinitive לִנְטוֹר (as Wiktionary)
+התעשת	1022	hitpael	עשת		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת)
+סינן	1020	piel	סנן
+הסתפר	1012	hitpael	ספר
+העמיק	1012	hifil	עמק
+אכף	1006	paal	אכף	{"futureVowel":"o"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול+)
+התפרע	1004	hitpael	פרע
+שאג	1003	paal	שאג	{"futureVowel":"a"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל,אין_פעול,שם_פעולה=שאגה)
+נאסר	1003	nifal	אסר
+הבקיע	1001	hifil	בקע
+עינג	999	piel	ענג		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+הוקם	999	hufal	קום
+התפוגג	998	hitpael	פוג	{"polel":true}
+ניפח	996	piel	נפח
+התעשר	996	hitpael	עשר
+הפציר	995	hifil	פצר
+הוריש	994	hifil	ורש
+השביע	990	hifil	שבע		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו,נפ)
+עיסה	989	piel	עסה
+גידר	986	piel	גדר		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת,הפ+,הו,פעול)
+הבהב	986	piel	הבהב
+שיסף	980	piel	שסף		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו)
+התבודד	980	hitpael	בדד	{"polel":true}
+הפיג	977	hifil	פוג		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,הת,הפ,הו)
+הסב	976	hifil	סבב
+התפתל	976	hitpael	פתל
+הגה	974	paal	הגה	{"segolPrefix":true}	by hand: future יֶהֱגֶה (as Wiktionary)
+נפרץ	972	nifal	פרץ		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה)
+כיתר	972	piel	כתר
+הבעיר	970	hifil	בער
+נוטרל	968	pual	נטרל		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו)
+שרק	968	paal	שרק
+הוזכר	966	hufal	זכר
+מיפה	965	piel	מפה
+תופף	963	piel	תפף	{"polel":true}
+דעך	954	paal	דעך
+נדרס	954	nifal	דרס
+תועד	948	pual	תעד		checked: מְתֻעָד with kubutz, as פֻּעַל; Wiktionary מְתֹעָד
+יישם	944	piel	ישׂם
+נדנד	942	piel	נדנד		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,הת)
+סירק	940	piel	סרק
+טבח	939	paal	טבח
+הקליד	937	hifil	קלד
+תקתק	931	piel	תקתק		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי)
+פילס	930	piel	פלס
+הומצא	928	hufal	מצא		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל+,נפ,הפ+,הו,הת,אין_פעול)
+התערבב	926	hitpael	ערבב
+הוקל	924	hufal	קלל		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ,הו)
+הבחיל	923	hifil	בחל		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל,אין_פעול,הפ,הו)
+רחש	922	paal	רחש	{"futureVowel":"a"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל,אין_פעול,אין_שם_פעולה)
+הופרד	916	hufal	פרד		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו,נפ,פעול)
+התיימר	916	hitpael	ימר		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת)
+אבחן	916	piel	אבחן
+אשפז	914	piel	אשפז
+רומם	913	piel	רום	{"polel":true}
+זקף	908	paal	זקף
+גנח	906	paal	גנח	{"futureVowel":"a"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל,אין_פעול)
+התמיד	902	hifil	תמד
+תדלק	901	piel	תדלק
+השתחווה	900	hitpael	שחוה		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת)
+תשאל	900	piel	תשאל
+שינן	899	piel	שנן
+שידך	897	piel	שדך		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+התארס	897	hitpael	ארס		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת,פי,אין_שם_פעולה,פעול)
+קודד	893	piel	קדד	{"polel":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו)
+פייס	892	piel	פיס		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת,שמור_עו)
+הרתיח	890	hifil	רתח
+נקש	885	paal	נקש	{"noAssim":true}
+פרט	883	paal	פרט	{"futureVowel":"o"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,פי+,פו,הפ+,הו)
+נרפא	883	nifal	רפא		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת,נפ)
+בילף	882	piel	בלף		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,אין_שם_פעולה)
+הועלה	881	hufal	עלה		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל,אין_פעול,הו,הת)
+מיצה	881	piel	מצה		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+הוכרז	880	hufal	כרז		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ,הו)
+נידון	880	nifal	דון	{"nifalDagesh":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,נפ_ניזון,אין_שם_פעולה)
+חשק	880	paal	חשק	{"futureVowel":"o"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,פי,פו,הת)
+אתחל	879	piel	אתחל		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו)
+נגמל	878	nifal	גמל		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה)
+תפעל	875	piel	תפעל
+גינה	872	piel	גנה
+חיתן	871	piel	חתן
+בזז	870	paal	בזז
+הקצה	868	hifil	קצה
+התענג	868	hitpael	ענג
+הגיח	867	hifil	נגח
+נשב	865	paal	נשב	{"noAssim":true}	checked: future יִנְשֹׁב as Wiktionary; Hspell יישוב
+לגלג	864	piel	לגלג
+סחף	863	paal	סחף
+התבשל	856	hitpael	בשל
+ננטש	855	nifal	נטש	{"noAssim":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,נפ,שמור_פנ,אין_שם_פעולה)
+התמקח	854	hitpael	מקח
+הסניף	851	hifil	סנף
+הוענק	850	hufal	ענק		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו)
+הוכנס	846	hufal	כנס
+סיקר	844	piel	סקר
+התגלח	844	hitpael	גלח
+טשטש	838	piel	טשטש
+צבט	837	paal	צבט	{"futureVowel":"o"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,נפ)
+נחר	837	paal	נחר	{"futureVowel":"a"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל,אין_פעול)
+הסית	836	hifil	סות		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו)
+זמזם	835	piel	זמזם
+רעם	834	paal	רעם	{"futureVowel":"a"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל,אין_שם_פעולה,אין_פעול)
+נדהם	831	nifal	דהם		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,נפ)
+גויס	829	pual	גיס
+נחלץ	828	nifal	חלץ
+מיקד	825	piel	מקד
+חונך	824	pual	חנך
+אזק	820	paal	אזק	{"futureVowel":"o"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,נפ)
+התייאש	820	hitpael	יאש
+ייסר	819	piel	יסר		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+נפלט	818	nifal	פלט		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,אין_פעול,נפ,הפ+,הו)
+ניקב	817	piel	נקב
+התהלך	815	hitpael	הלך		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת,פי)
+התגונן	815	hitpael	גנן	{"polel":true}
+דהר	814	paal	דהר
+התחנף	813	hitpael	חנף		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת)
+נהם	811	paal	נהם	{"futureVowel":"a"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל,אין_פעול)
+הכביד	811	hifil	כבד
+השפריץ	810	hifil	שפרץ
+נדר	802	paal	נדר	{"futureVowel":"o"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,אין_פעול,הפ+,הו)
+בקע	802	paal	בקע
+אובחן	801	pual	אבחן
+הזדווג	800	hitpael	זוג		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,שמור_עו,פו,הת)
+מיזג	797	piel	מזג
+נשטף	796	nifal	שטף		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה)
+התפתה	792	hitpael	פתה
+התיז	791	hifil	נתז
+ניקז	790	piel	נקז
+אולץ	787	pual	אלץ		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,נפ)
+התחבק	787	hitpael	חבק		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת,קל_אפעול)
+נבגד	786	nifal	בגד		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה)
+מישש	786	piel	משש		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,שמור_עע)
+הוצע	786	hufal	יצע	{"assim":true}
+מיין	786	piel	מין
+הצמיח	785	hifil	צמח		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל,אין_פעול,הפ+,פי)
+החטיא	785	hifil	חטא	{"noChataf":true}
+סקר	784	paal	סקר
+נקבע	780	nifal	קבע
+נגזר	778	nifal	גזר		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה)
+הרצה	776	hifil	רצה
+התבסס	775	hitpael	בסס		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת,שמור_עע)
+הצדיע	775	hifil	צדע
+נשאל	774	nifal	שאל		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל+,נפ,הפ+,הו)
+עודכן	768	pual	עדכן		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+הצריך	768	hifil	צרך		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,הת,הפ,הו,אין_שם_פעולה,גם_נת)
+נשכר	768	nifal	שׂכר		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה)
+ניבא	768	piel	נבא
+תכנת	766	piel	תכנת
+שגה	763	paal	שגה
+העצים	762	hifil	עצם
+שבת	760	paal	שבת		checked: past שָׁבַתִּי; Hspell שבתתי
+גמגם	759	piel	גמגמ
+לגם	757	paal	לגם
+הסתנן	754	hitpael	סנן		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת,שמור_עע)
+ניזוק	753	nifal	זוק	{"nifalDagesh":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,נפ_ניזון,אין_שם_פעולה,אין_עתיד,אין_ציווי,אין_מקור)
+התייפח	750	hitpael	יפח
+טלטל	746	piel	טלטל
+השתפן	741	hitpael	שפֿן
+התנסה	740	hitpael	נסה
+כיכב	738	piel	ככב
+שבה	737	paal	שבה
+שיכן	736	piel	שכן		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,הת,הפ+,הו)
+שיבץ	729	piel	שבץ		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+טפטף	728	piel	טפטף		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי)
+ערם	727	paal	ערם	{"futureVowel":"o"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול+,נפ,הפ+,הו)
+הרתיע	722	hifil	רתע		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל,אין_פעול,נפ,הפ+,הו)
+התכרבל	718	hitpael	כרבל
+החריב	716	hifil	חרב		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו)
+התעטש	716	hitpael	עטש
+אומת	715	pual	אמת		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+הנהן	715	piel	הנהן		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי)
+הטביל	714	hifil	טבל		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול+,הפ+,הו)
+ייבב	709	piel	יבב		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,שמור_עע,אין_שם_פעולה)
+ניסר	709	piel	נסר
+אותת	703	piel	אות	{"polel":true}
+הסמיק	702	hifil	סמק
+זלל	701	paal	זלל	{"futureVowel":"o"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,אין_פעול,שמור_עע,נפ)
+הודפס	699	hufal	דפס		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו)
+נרטב	697	nifal	רטב
+צידד	695	piel	צדד		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,שמור_עע)
+התנפץ	695	hitpael	נפץ
+מוטט	694	piel	מוט	{"polel":true}
+אייש	691	piel	איש		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,שמור_עו)
+הדהד	691	piel	הדהד		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי)
+הקניט	686	hifil	קנט		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ,הו)
+ריכל	686	piel	רכֿל
+תייג	686	piel	תיג
+חרש	685	paal	חרש
+פיסל	684	piel	פסל
+סנוור	684	piel	סנור
+הכתים	682	hifil	כתם
+תדרך	680	piel	תדרך		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו)
+הסתלבט	679	hitpael	סלבט		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת)
+נטפל	676	nifal	טפל		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,נפ)
+הפשיר	676	hifil	פשר
+תחזק	676	piel	תחזק
+הקטין	675	hifil	קטן
+התעופף	674	hitpael	עוף	{"polel":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו,הת)
+עיווה	674	piel	עוה		by hand: no Wiktionary table; binyan and root from Hspell (פ,שמור_עו,פי,אין_שם_פעולה)
+ניתב	674	piel	נתב
+הזרים	671	hifil	זרם		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,אין_פעול,הפ+,הו)
+נרכש	671	nifal	רכש		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה)
+הושאר	671	hufal	שאר		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,הפ+,הו)
+התרועע	671	hitpael	רעע	{"polel":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ,הו,הת,פעול)
+דקלם	671	piel	דקלם
+פנטז	669	piel	פֿנטז
+התבהר	664	hitpael	בהר		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו,הת)
+הופץ	663	hufal	פוץ		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו)
+דחס	663	paal	דחס
+קרץ	663	paal	קרץ
+השתייך	662	hitpael	שיך
+שכתב	661	piel	שכתב
+חנך	659	paal	חנך
+התארח	655	hitpael	ארח		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,הת)
+מילט	654	piel	מלט		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,פי+,הפ,הו)
+שימן	653	piel	שמן
+חיטא	652	piel	חטא
+נוקה	650	pual	נקה		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+הוחרם	648	hufal	חרם		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו)
+גיבש	647	piel	גבש		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+סירס	647	piel	סרס		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו)
+חרט	646	paal	חרט	{"futureVowel":"o"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,הת)
+שיכך	646	piel	שכך		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל,שמור_עע,אין_פעול,פי,פו)
+התעמל	642	hitpael	עמל
+השתיל	640	hifil	שתל
+נזף	640	paal	נזף	{"noAssim":true}
+הוקצה	638	hufal	קצה		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו,שם_פעולה=הקצאה)
+תירץ	636	piel	תרץ
+השמיט	628	hifil	שמט
+הילל	627	piel	הלל
+גיהץ	626	piel	גהץ		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו)
+התנגן	626	hitpael	נגן		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,הת)
+שדרג	624	piel	שדרג		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו)
+התאכסן	624	hitpael	אכסן		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת)
+חידד	624	piel	חדד
+חפף	620	paal	חפף
+שיווק	619	piel	שוק		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,שמור_עו)
+פסע	618	paal	פסע
+דייק	612	piel	דיק		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,שמור_עו)
+הטריח	611	hifil	טרח		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו)
+מלצר	611	piel	מלצר
+פטרל	608	piel	פטרל		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי)
+הוזהר	606	hufal	זהר		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל,אין_פעול,נפ,הפ+,הו)
+הושתל	605	hufal	שתל		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,נפ,הפ+,הו)
+התלכלך	604	hitpael	לכלך
+היגר	603	piel	הגר
+רטן	602	paal	רטן
+דגמן	602	piel	דגמן
+תגמל	601	piel	תגמל		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו)
+התמכר	600	hitpael	מכר
+הטעין	599	hifil	טען		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל,הפ+,הו)
+פישט	599	piel	פשט
+נכבה	596	nifal	כבה		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל,אין_שם_פעולה,נפ)
+התפכח	592	hitpael	פכח		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת)
+דילל	590	piel	דלל
+התחרז	589	hitpael	חרז		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,הת)
+התלבט	584	hitpael	לבט		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת)
+נשאב	584	nifal	שאב		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל,נפ)
+קרצף	582	piel	קרצף		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,הת)
+חורר	582	piel	חור	{"polel":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,הת)
+התחצף	580	hitpael	חצף		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת,פעול,הפ)
+הצטלב	579	hitpael	צלב		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,הפ+,הו,הת)
+התרענן	577	hitpael	רענן		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,הת)
+הוסר	576	hufal	נסר		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הפ+,הו)
+נאכל	575	nifal	אכל
+רתם	571	paal	רתם
+גרע	567	paal	גרע	{"futureVowel":"a"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל,נפ)
+התנועע	566	hitpael	נעע	{"polel":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,הת)
+התראיין	566	hitpael	ראין		checked: הִתְרַאְיֵן with a silent sheva, as ראיין; Wiktionary הִתְרַאֲיֵן
+השתרע	564	hitpael	שרע		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת,פעול)
+הניב	561	hifil	ניב		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ)
+התבזבז	556	hitpael	בזבז
+הצטופף	555	hitpael	צפף	{"polel":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,הת)
+התחדש	555	hitpael	חדש
+הלחין	551	hifil	לחן		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו)
+הניא	550	hifil	נוא		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו)
+פורק	548	pual	פרק		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת,קל_אפעול)
+הופקד	547	hufal	פקד		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול+,נפ,הפ+,הו,פי,הת)
+הסתחרר	546	hitpael	סחרר		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,הת)
+עיקל	546	piel	עקל		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+הותקן	546	hufal	תקן
+נכלא	545	nifal	כלא		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה)
+תיעל	545	piel	תעל		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו)
+דלה	545	paal	דלה
+הבליט	544	hifil	בלט
+הפנט	542	piel	הפנט		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,הת)
+נפסל	539	nifal	פסל		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,קל_אפעול+,נפ)
+רקם	536	paal	רקם	{"futureVowel":"o"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,נפ)
+עטה	536	paal	עטה
+נכווה	535	nifal	כוה
+נטרף	533	nifal	טרף		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה,הפ)
+התפגר	532	hitpael	פגר		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,הת)
+התבטא	530	hitpael	בטא
+הטיח	517	hifil	טוח		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו)
+הופסק	516	hufal	פסק		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,נפ,פי,פו,הפ+,הו)
+תחב	516	paal	תחב
+הנציח	515	hifil	נצח	{"noAssim":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הפ+,הו,שמור_פנ,הת)
+התקבץ	514	hitpael	קבץ
+כיהן	511	piel	כהן
+התפרש	510	hitpael	פרש		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,פי+,פו,הת,הפ+,הו)
+נצנץ	509	piel	נצנץ		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו)
+שידל	508	piel	שדל
+ייבא	507	piel	יבא
+השתטה	506	hitpael	שטה		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת,פי)
+הדחיק	506	hifil	דחק
+הרעיב	504	hifil	רעב		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו)
+המריץ	503	hifil	מרץ		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו)
+התמסר	502	hitpael	מסר		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול+,הת)
+הצטמצם	502	hitpael	צמצם		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+נגעל	502	nifal	געל
+נשנש	500	piel	נשנש		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי)
+התריע	500	hifil	תרע
+השחיל	498	hifil	שחל		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו,הת)
+שקשק	498	piel	שקשק		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,הת)
+התחולל	497	hitpael	חול	{"polel":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,הפ+,הו,פי,פו,הת)
+התמהמה	496	hitpael	מהמהּ
+נערם	491	nifal	ערם		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול+,נפ,הפ+,הו)
+קרקר	491	piel	קרקר		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי)
+צם	491	paal	צום
+התחקה	490	hitpael	חקה		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,הת)
+העיק	489	hifil	עוק		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ,אין_שם_פעולה)
+התרכך	488	hitpael	רכך		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת,שמור_עע)
+השתזף	486	hitpael	שזף
+התרוקן	484	hitpael	רקן	{"polel":true}
+הגריל	483	hifil	גרל		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו)
+התפורר	483	hitpael	פרר	{"polel":true}
+ליהק	480	piel	להק		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו)
+נקלט	479	nifal	קלט		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול+,נפ,הפ+,הו)
+אמד	479	paal	אמד
+פישק	478	piel	פשק		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו)
+הסתגר	477	hitpael	סגר
+תייק	476	piel	תיק
+התנער	474	hitpael	נער
+התעוור	473	hitpael	עור		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,הת,שמור_עו)
+גישש	473	piel	גשש
+משכן	470	piel	משכן		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו)
+הופלל	469	hufal	פלל	{"strong":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,הת,שמור_עע,הפ+,הו)
+פוענח	467	pual	פענח		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו)
+התמצא	467	hitpael	מצא
+נמחץ	465	nifal	מחץ		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל+,נפ)
+התקוטט	465	hitpael	קטט	{"polel":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,הת)
+ליקט	465	piel	לקט
+הפליק	460	hifil	פלק		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ,אין_שם_פעולה)
+הצטנן	460	hitpael	צנן
+חולק	459	pual	חלק		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת,פי,פו,נפ,הפ+,הו)
+ערפל	459	piel	ערפל		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,הת)
+נמרח	458	nifal	מרח		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל+,נפ,הת)
+התפרס	457	hitpael	פרס		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,נפ,הת,הפ)
+גילף	457	piel	גלף
+הוקפא	456	hufal	קפא		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל,הפ+,הו)
+נטף	456	paal	נטף	{"futureVowel":"o","noAssim":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,אין_שם_פעולה,אין_פעול,שמור_פנ,ציווי_שמור_פנ)
+התחכך	453	hitpael	חכך		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,אין_פעול,פי,הת,שמור_עע)
+נחפז	451	nifal	חפז		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,פעול)
+השתמע	450	hitpael	שמע		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל+,אין_פעול,הפ+,הו,הת)
+נשלל	449	nifal	שלל		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,אין_פעול,נפ,שמור_עע)
+הכתיר	449	hifil	כתר
+התאפשר	446	hitpael	אפשר		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,הת)
+מסגר	446	piel	מסגר		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו)
+הפריך	445	hifil	פרך		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו)
+אמלל	445	piel	אמלל
+השמיץ	438	hifil	שמץ		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו)
+התאפר	438	hitpael	אפר
+התכתב	438	hitpael	כתב
+נדחק	436	nifal	דחק		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל+,נפ,הפ+,הו)
+נצפה	436	nifal	צפה		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה)
+מסמר	436	piel	מסמר		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו)
+נחסם	435	nifal	חסם		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה)
+הצחין	435	hifil	צחן		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ)
+הניד	435	hifil	נוד		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ)
+תעתע	434	piel	תעתע		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו)
+סיכל	434	piel	סכל
+מיגן	433	piel	מגן		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+אפף	431	paal	אפף	{"futureVowel":"o"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול+,אין_שם_פעולה,שמור_עע)
+הטמין	428	hifil	טמן
+התחסד	427	hitpael	חסד		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת)
+הופק	424	hufal	פיק		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו)
+דהה	424	paal	דהה	{"futureVowel":"a"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,שמור_עע,קל_אפעל)
+בעבע	424	piel	בעבע
+שיפד	423	piel	שפד		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+התרפס	421	hitpael	רפס		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת)
+השיל	419	hifil	נשל		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הפ+,הו)
+טייח	419	piel	טיח
+נבר	418	paal	נבר	{"futureVowel":"o","noAssim":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,שמור_פנ,אין_פעול)
+הרעיד	417	hifil	רעד		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל,אין_פעול,הפ+,הו)
+רבץ	416	paal	רבץ		checked: future יִרְבֹּץ as Hspell; Wiktionary יִרְבַּץ
+נכלל	414	nifal	כלל
+נסדק	412	nifal	סדק		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,נפ)
+התעלס	412	hitpael	עלס		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת)
+מחזר	411	piel	מחזר
+הקנה	410	hifil	קנה		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל+,הפ+,הו)
+תוגמל	410	pual	תגמל		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו)
+המתיק	409	hifil	מתק		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו)
+שרר	406	paal	שׂרר	{"futureVowel":"o"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,שמור_עע,אין_פעול,אין_שם_פעולה,הת)
+עיקם	406	piel	עקם		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+השתקע	405	hitpael	שקע		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו,קל_אפעל,פי,פו,הת)
+חלחל	405	piel	חלחל		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,הת)
+השיט	404	hifil	שיט		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו)
+נוסד	404	nifal	וסד
+שייט	404	piel	שיט
+התממש	402	hitpael	ממש		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+הקיז	401	hifil	נקז		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת,הפ+,הו)
+נישל	400	piel	נשל		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הפ+,הו)
+הוכפל	400	hufal	כפל		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,הפ+,הו)
+הוכתר	397	hufal	כתר
+העשיר	392	hifil	עשר		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו,הת)
+תזמן	391	piel	תזמן
+הכפיש	389	hifil	כפש		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו)
+התפייס	388	hitpael	פיס		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת,שמור_עו)
+התרשל	387	hitpael	רשל		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת)
+פקסס	387	piel	פֿקסס
+אכלס	386	piel	אכלס
+הזניח	384	hifil	זנח
+התפעל	383	hitpael	פעל
+נקע	382	paal	נקע		checked: future יִקַּע as Wiktionary; Hspell יינקע
+התבלט	377	hitpael	בלט		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,אין_פעול,הפ+,הו,הת)
+הרקיע	375	hifil	רקע		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל,הפ,פי,פו)
+דמע	375	paal	דמע
+עוכב	374	pual	עכב		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+שרטט	372	piel	שׂרטט
+השהה	371	hifil	שהה	{"strong":true}	by hand: a strong root (as Hspell)
+נקטע	370	nifal	קטע		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה)
+טווה	369	paal	טוה
+חישל	368	piel	חשל		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+היטיב	368	hifil	יטב	{"yodHifil":true}	by hand: הֵיטִיב, the yod kept (as Wiktionary)
+התרווח	367	hitpael	רוח		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,הת,שמור_עו)
+התייסר	367	hitpael	יסר		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+התקומם	366	hitpael	קום	{"polel":true}
+רכן	365	paal	רכן	{"futureVowel":"o"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,הפ+,הו)
+אותר	364	pual	אתר
+הרקיב	363	hifil	רקב		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה,הפ)
+נחבט	360	nifal	חבט		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה)
+נעמד	359	nifal	עמד		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,אין_פעול,נפ,פי,פו,הפ+,הו)
+ניצוד	358	nifal	צוד	{"nifalDagesh":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,נפ_ניזון,אין_שם_פעולה)
+נחתם	356	nifal	חתם		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה)
+נספג	356	nifal	ספג		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה)
+שילש	356	piel	שלש		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו)
+התיישר	356	hitpael	ישר		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+השתהה	354	hitpael	שהה
+נמדד	353	nifal	מדד		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,שמור_עע,אין_שם_פעולה)
+נתקף	353	nifal	תקף		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול+,נפ,הפ+,הו)
+שופץ	352	pual	שפץ		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו)
+שעבד	352	piel	שעבד
+נועץ	350	nifal	יעץ		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,הת,נפ)
+עמעם	349	piel	עמעם		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת,פי,פו)
+המטיר	348	hifil	מטר		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו)
+התנחם	347	hitpael	נחם		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,פי+,פו,הת)
+השלה	347	hifil	שלה		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ,הו)
+הפגיז	347	hifil	פגז
+דווח	346	pual	דוח		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,שמור_עו)
+נכבש	346	nifal	כבש		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה)
+תיבל	345	piel	תבל
+הנפיק	344	hifil	נפק	{"noAssim":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הפ+,הו,שמור_פנ)
+טפח	343	paal	טפח
+הפשיל	341	hifil	פשל		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו,פי,פו,הת)
+קעקע	341	piel	קעקע
+רכס	340	paal	רכס	{"futureVowel":"o"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,נפ)
+נתלש	339	nifal	תלש		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה)
+הוכרע	338	hufal	כרע		by hand: no Wiktionary table; binyan and root from Hspell (פ,הו,קל_אפעל)
+דרבן	337	piel	דרבן
+הצטייד	336	hitpael	ציד		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,הת,שמור_עו)
+התנדף	336	hitpael	נדף
+ניתר	336	piel	נתר
+קיבע	336	piel	קבע
+פילח	335	piel	פלח		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,הת)
+נקנה	335	nifal	קנה
+נתבע	332	nifal	תבע		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה)
+תצפת	332	piel	תצפת		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,אין_שם_פעולה)
+השתכנע	332	hitpael	שכנע
+נטען	331	nifal	טען		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה)
+נמוג	331	nifal	מוג		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,נסוב_מודרני)
+הבזיק	329	hifil	בזק		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,הפ,הו)
+הוסט	329	hufal	סוט		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו)
+נעקץ	329	nifal	עקץ		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,נפ)
+הוקרן	328	hufal	קרן		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,אין_פעול,הפ+,הו)
+נופץ	327	pual	נפץ		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+סיבב	327	piel	סבב		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל+,אין_פעול,פי,פו,שמור_עע)
+התמתח	327	hitpael	מתח
+התרפא	327	hitpael	רפא
+נטע	326	paal	נטע		inf: [[לנטוע|לנטוע / לִנְטֹעַ]], [[לָטַעַת]]
+טרטר	325	piel	טרטר		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו)
+נמתח	324	nifal	מתח		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל,נפ,הת)
+השתתק	324	hitpael	שתק		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,אין_פעול,הת,הפ+,הו,פי,פו)
+נתמך	324	nifal	תמך		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה)
+התאדה	324	hitpael	אדה
+נידב	323	piel	נדב		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+השתקף	322	hitpael	שקף		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,הת,הפ)
+שוחזר	321	pual	שחזר		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+התעצל	321	hitpael	עצל
+נטבח	319	nifal	טבח		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל,נפ,אין_שם_פעולה)
+הגביה	316	hifil	גבהּ
+נשחט	315	nifal	שחט		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה)
+תחמן	314	piel	תחמן		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי)
+החריף	313	hifil	חרף		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו,פי+)
+הצטייר	313	hitpael	ציר		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת,שמור_עו)
+התנזר	312	hitpael	נזר
+פזל	311	paal	פזל	{"futureVowel":"o"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,אין_פעול)
+הפקיר	311	hifil	פקר
+החסיר	309	hifil	חסר		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל,הפ,אין_שם_פעולה,אין_פעול,בינוני_שמן,הו)
+הזדהם	308	hitpael	זהם		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,הת)
+התגנדר	307	hitpael	גנדר		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת)
+ניתז	306	nifal	נתז		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה)
+התיך	306	hifil	נתך
+הוטבל	305	hufal	טבל		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול+,הפ+,הו)
+התנודד	305	hitpael	נדד	{"polel":true}
+נצרך	301	nifal	צרך		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,הת,הפ,הו,אין_שם_פעולה,גם_נת)
+קטלג	301	piel	קטלג
+קינן	299	piel	קנן
+בחש	299	paal	בחש
+שיסע	295	piel	שסע		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,פעול)
+עתר	295	paal	עתר
+השתקם	294	hitpael	שקם		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+התפאר	294	hitpael	פאר
+השתטח	293	hitpael	שטח		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת)
+התמוסס	292	hitpael	מסס	{"polel":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו,הת)
+השקיט	292	hifil	שקט		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,אין_שם_פעולה,אין_פעול,הפ+,הו)
+מזער	292	piel	מזער		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו)
+כייל	291	piel	כיל		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת,שמור_עו)
+התחפר	289	hitpael	חפר		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,הת)
+צווח	287	paal	צוח	{"futureVowel":"a","strong":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,שמור_עו,אין_פעול,קל_אפעל,שם_פעולה=צווחה)
+זלג	285	paal	זלג	{"futureVowel":"o"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,אין_פעול)
+הדיף	285	hifil	נדף		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת,הפ)
+התעמק	283	hitpael	עמק		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו,הת)
+התעוות	281	hitpael	עות		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת,שמור_עו)
+הופצץ	280	hufal	פצץ	{"strong":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ,הו,שמור_עע)
+הרכין	278	hifil	רכן		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,הפ+,הו)
+גרגר	276	piel	גרגר		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי)
+התאזר	276	hitpael	אזר		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,נפ,הת)
+השחיר	275	hifil	שחר
+הזדעזע	274	hitpael	זעזע
+התברך	273	hitpael	ברך		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת,גם_נת)
+הוזרק	271	hufal	זרק		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,קל_אפעול,הפ+,הו)
+נחרב	271	nifal	חרב		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,אין_שם_פעולה,אין_פעול,נפ)
+התאשפז	271	hitpael	אשפז
+הטמיע	269	hifil	טמע		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו,נפ,קל_אפעל,אין_פעול)
+הסלים	269	hifil	סלם		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ,הו)
+התלקח	269	hitpael	לקח
+ליטש	267	piel	לטש
+הכיש	267	hifil	נכש
+הוצת	266	hufal	נצת		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו)
+הקשיח	266	hifil	קשח
+צוטט	265	pual	צטט
+הונפק	264	hufal	נפק	{"noAssim":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הפ+,הו,שמור_פנ)
+העפיל	264	hifil	עפל
+העיב	263	hifil	עוב		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ,הו)
+לפת	263	paal	לפת	{"futureVowel":"o"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,נפ)
+המליט	262	hifil	מלט		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,פי+,הפ,הו)
+נערף	262	nifal	ערף		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ,נפ,אין_שם_פעולה)
+דפדף	262	piel	דפדף
+השתובב	261	hitpael	שבב	{"polel":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,הת,פי)
+נשלף	261	nifal	שלף		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,נפ)
+הפיח	260	hifil	פוח		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ,הו)
+התוודע	260	hitpael	ודע
+התיישן	258	hitpael	ישן		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+גער	258	paal	גער	{"futureVowel":"a"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל,אין_פעול,שם_פעולה=גערה)
+השחיז	258	hifil	שחז
+התפרפר	257	hitpael	פרפר		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,הת)
+התמנה	253	hitpael	מנה		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל+,נפ,פי+,פו,הת,גם_נת)
+המחיש	253	hifil	מחש
+צינן	253	piel	צנן
+גיהק	252	piel	גהק
+נספר	251	nifal	ספר		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול+,נפ,פי+,פו,הת)
+צהל	251	paal	צהל	{"futureVowel":"a"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל,שם_פעולה=צהלה,אין_פעול)
+התמסד	251	hitpael	מסד		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,הת)
+נתרם	250	nifal	תרם		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,נפ,אין_שם_פעולה)
+התרעם	250	hitpael	רעם		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ,הת)
+התכסה	249	hitpael	כסה		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+נטרק	248	nifal	טרק		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה)
+ניגח	247	piel	נגח		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,פי,פו,הת)
+שרבט	246	piel	שרבט		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו)
+התבאס	245	hitpael	באס		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,הת)
+נברא	244	nifal	ברא
+נרתע	243	nifal	רתע		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה)
+הועף	243	hufal	עוף		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו,הת)
+פיזז	243	piel	פזז		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,שמור_עע)
+החליד	242	hifil	חלד	{"noChataf":true}
+הצטנע	241	hitpael	צנע		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו,הת)
+תפח	239	paal	תפח
+דובב	238	piel	דבב	{"polel":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,פי)
+התנופף	238	hitpael	נוף	{"polel":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו,פי,פו,הת)
+תגבר	237	piel	תגבר
+התאקלם	237	hitpael	אקלם
+הסתייג	236	hitpael	סיג		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת,שמור_עו)
+נאטם	235	nifal	אטם		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול+,נפ)
+התבצר	234	hitpael	בצר		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,פי+,פו,הת)
+התגבש	234	hitpael	גבש
+קימט	233	piel	קמט		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+התנחל	233	hitpael	נחל
+קמל	232	paal	קמל	{"futureVowel":"o","presentShort":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,בינוני_שמן,אין_פעול)
+הוזז	232	hufal	זוז
+התקמצן	231	hitpael	קמצן		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת)
+התווסף	230	hitpael	וסף		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת,גם_נת)
+נפגם	230	nifal	פגם		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,נפ)
+קינח	230	piel	קנח
+ויסת	230	piel	וסת
+הרעיף	228	hifil	רעף		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו)
+נשמט	228	nifal	שמט		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול+,נפ,הפ+,הו,הת)
+אישש	227	piel	אשש		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,שמור_עע)
+נשכב	226	nifal	שכב		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה)
+רשרש	226	piel	רשרש
+התעצם	224	hitpael	עצם		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,נפ,הפ+,הו,הת)
+חצב	223	paal	חצב
+הבריג	221	hifil	ברג
+נשחק	219	nifal	שחק		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,פי,אין_שם_פעולה,פו)
+התפלש	219	hitpael	פלש
+הזדקף	219	hitpael	זקף
+פחלץ	218	piel	פחלץ		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו)
+ערג	217	paal	ערג
+הקציף	217	hifil	קצף
+התחמש	216	hitpael	חמש		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+הוקרב	216	hufal	קרב		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת,הפ+,הו)
+התווה	216	hifil	תוה
+נצלה	215	nifal	צלה		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה)
+התביית	215	hitpael	בית		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,הת,שמור_עו)
+הכחיד	215	hifil	כחד
+הודלף	214	hufal	דלף		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,הפ+,הו,אין_פעול)
+הוסדר	214	hufal	סדר		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת,הפ+,הו)
+התחשמל	214	hitpael	חשמל
+הועתק	212	hufal	עתק		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו,נפ)
+התריס	212	hifil	תרס		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ)
+חרז	212	paal	חרז
+הומת	211	hufal	מות		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו)
+נימול	211	nifal	מול	{"nifalDagesh":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,נפ_ניזון,אין_שם_פעולה)
+הסתקרן	211	hitpael	סקרן		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,הת)
+דיווש	211	piel	דוש		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,שמור_עו)
+התכוונן	209	hitpael	כונן		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,הת)
+יורט	208	pual	ירט		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו)
+הובהר	206	hufal	בהר		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו,הת)
+התארך	206	hitpael	ארך		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו,הת)
+ננקט	205	nifal	נקט	{"noAssim":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,נפ,שמור_פנ)
+נרמס	204	nifal	רמס		by hand: no Wiktionary table; binyan and root from Hspell (פ,אין_שם_פעולה,נפ)
+נבלע	204	nifal	בלע		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל+,אין_פעול,נפ,הפ+,הו)
+השתחצן	203	hitpael	שחצן		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת,אין_שם_פעולה)
+הזניק	202	hifil	זנק		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,הפ+,הו)
+התחבב	201	hitpael	חבב		by hand: no Wiktionary table; binyan and root from Hspell (פ,שמור_עע,הת)
+ריפד	201	piel	רפד
+נספה	200	nifal	ספה		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ)
+כוונן	200	piel	כונן		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,הת)
+התמרמר	200	hitpael	מרמר
+לבלב	199	piel	לבלב
+התנוון	197	hitpael	נון		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,הת,שמור_עו)
+נשרט	196	nifal	שׂרט		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה)
+פיהק	196	piel	פהק
+השתמט	195	hitpael	שמט
+נתפר	194	nifal	תפר		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה)
+דגר	192	paal	דגר	{"futureVowel":"o"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,אין_פעול,הפ+,הו)
+התגרד	191	hitpael	גרד		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,הת)
+סרסר	191	piel	סרסר		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי)
+הצטמק	191	hitpael	צמק
+צנזר	190	piel	צנזר
+הזדחל	189	hitpael	זחל		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל,אין_פעול,הת)
+התקלף	189	hitpael	קלף		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,הת)
+גדע	188	paal	גדע	{"futureVowel":"a"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל+,נפ)
+קוצץ	188	pual	קצץ
+כדרר	188	piel	כדרר
+רפרף	187	piel	רפרף		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי)
+סלד	187	paal	סלד	{"futureVowel":"o"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,אין_פעול,)
+החוויר	187	hifil	חור	{"strong":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ,הו)
+הושתק	187	hufal	שתק
+התאכזר	186	hitpael	אכזר		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת)
+גלל	186	paal	גלל
+ניפה	186	piel	נפה
+הצפין	185	hifil	צפן
+נדחס	184	nifal	דחס		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל+,נפ)
+הושמע	184	hufal	שמע		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל+,אין_פעול,הפ+,הו,הת)
+נגאל	184	nifal	גאל
+תמה	184	paal	תמהּ	{"presentShort":true}
+נשבה	184	nifal	שבה
+נצלב	183	nifal	צלב		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה)
+השריץ	183	hifil	שרץ		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו,קל_אפעול,אין_פעול)
+השתחל	182	hitpael	שחל		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו,הת)
+חרך	182	paal	חרך
+בייץ	179	piel	ביץ		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,שמור_עו)
+השכיח	178	hifil	שכח		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל+,נפ,הת,הפ+,הו)
+היתל	177	piel	התל		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי)
+גנז	177	paal	גנז
+הסתרק	176	hitpael	סרק		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,פי,פו,הת,נפ)
+דשדש	176	piel	דשדש		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי)
+נטמע	176	nifal	טמע
+הוחדר	175	hufal	חדר		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,הפ+,הו)
+הקהה	175	hifil	קהה	{"strong":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל,שמור_עע,הפ+,הו)
+כסס	175	paal	כסס	{"futureVowel":"o"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,שמור_עע)
+זיקק	175	piel	זקק
+התפקע	174	hitpael	פקע		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל,אין_פעול,הפ+,הו,הת)
+דישן	174	piel	דשן		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו)
+הוקיע	174	hifil	וקע
+התפנק	173	hitpael	פנק		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+נעקר	172	nifal	עקר		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת,קל_אפעול+,נפ)
+התסיס	172	hifil	תסס	{"strong":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,שמור_עע,אין_פעול,הפ+,הו)
+התחוור	172	hitpael	חור		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת,שמור_עו,גם_נת)
+התמרד	171	hitpael	מרד		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,הפ+,הו,הת)
+השתרך	170	hitpael	שרך		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת,נפ,קל_אפעול)
+הזעיף	169	hifil	זעף		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ,הת)
+שינע	169	piel	שנע		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו)
+כייס	169	piel	כיס
+התדיין	166	hitpael	דין		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת,שמור_עו,שמור_פד)
+התהולל	166	hitpael	הלל	{"polel":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,הת)
+שריין	166	piel	שרין		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו)
+שייף	166	piel	שיף
+נלמד	165	nifal	למד		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה,הת)
+נדף	165	paal	נדף	{"futureVowel":"o"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,אין_פעול,אין_שם_פעולה,ציווי_שמור_פנ)
+נשתל	165	nifal	שתל		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,נפ,הפ+,הו)
+החריש	165	hifil	חרש		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,הפ+,הו,הת)
+מיגר	165	piel	מגר		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו)
+השכין	163	hifil	שכן		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,הת,הפ+,הו)
+השעין	163	hifil	שען		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,הפ+,הו)
+התאזן	163	hitpael	אזן
+פשפש	162	piel	פשפש		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי)
+הסתכסך	161	hitpael	סכסך		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,הת)
+בצבץ	161	piel	בצבץ		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי)
+שרך	160	paal	שרך	{"futureVowel":"o"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,הת,נפ,קל_אפעול)
+געגע	160	piel	געגע		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת,פי)
+תודרך	160	pual	תדרך		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו)
+התקצר	159	hitpael	קצר		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול+,פי+,פו,הת)
+נשקל	158	nifal	שקל		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה)
+חרחר	158	piel	חרחר		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי)
+נמעך	158	nifal	מעך		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל,נפ)
+הכחיל	156	hifil	כחל
+תקלט	155	piel	תקלט		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי)
+קרקף	155	piel	קרקף		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו)
+השתכן	154	hitpael	שכן		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,הת,הפ+,הו)
+נדבר	153	nifal	דבר		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,פי,פו,הפ+,הו)
+כשכש	153	piel	כשכש		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי)
+הרזה	153	hifil	רזה		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ)
+התנוסס	152	hitpael	נסס	{"polel":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,הת)
+נעתר	152	nifal	עתר		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,אין_פעול,נפ,הפ,הו)
+השתפשף	152	hitpael	שפשף		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת)
+פמפם	152	piel	פמפם		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי)
+האפיר	151	hifil	אפר		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ,פי,פו,הת)
+השתלשל	151	hitpael	שלשל		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,הת)
+עיטר	151	piel	עטר
+התלחש	150	hitpael	לחש		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל,אין_פעול,הת)
+צונזר	150	pual	צנזר
+נחבל	149	nifal	חבל		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,אין_שם_פעולה,נפ,פי,פו)
+נחשד	149	nifal	חשד		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,נפ,אין_שם_פעולה)
+האציל	148	hifil	אצל		by hand: no Wiktionary table; binyan and root from Hspell (פ,הפ+,הו)
+מינף	148	piel	מנף		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו)
+נימק	147	piel	נמק		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו)
+התנקז	147	hitpael	נקז		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי+,פו,הת,הפ+,הו)
+הלהיט	147	hifil	להט
+רואיין	146	pual	ראין		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,הת)
+התבוסס	146	hitpael	בוס	{"polel":true}
+כפתר	146	piel	כפתר
+התדפק	144	hitpael	דפק		by hand: no Wiktionary table; binyan and root from Hspell (פ,הת,שמור_פד)
+התעצב	144	hitpael	עצב		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,הפ+,הו,פי,פו,הת)
+התאגד	144	hitpael	אגד
+התקהל	143	hitpael	קהל
+ריתך	143	piel	רתך
+נחרט	142	nifal	חרט		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,אין_שם_פעולה)
+התהדר	142	hitpael	הדר		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,הת)
+התפלח	142	hitpael	פלח		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,הת)
+הספיד	140	hifil	ספד		by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעול,הפ+,הו,אין_שם_פעולה,אין_פעול)
+הכליל	140	hifil	כלל	{"strong":true}
+ניעור	139	nifal	עור	{"nifalDagesh":true}	by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,נפ_ניזון,אין_שם_פעולה)
+גמע	139	paal	גמע	{"futureVowel":"a"}	by hand: no Wiktionary table; binyan and root from Hspell (פ,קל_אפעל,אין_פעול)
+נבזז	137	nifal	בזז		by hand: no Wiktionary table; binyan and root from Hspell (פ,נפ,שמור_עע,אין_שם_פעולה)
+התהדק	137	hitpael	הדק		by hand: no Wiktionary table; binyan and root from Hspell (פ,פי,פו,הת)

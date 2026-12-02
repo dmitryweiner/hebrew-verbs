@@ -41,15 +41,15 @@ describe('dictionary search', () => {
     expect(ids('ח־ש־ב')).toEqual(['חשב', 'חישב', 'נחשב', 'התחשב', 'החשיב']);
     expect(ids('ח.ש.ב')).toEqual(ids('ח־ש־ב'));
     expect(ids('ח-ש-ב')).toEqual(ids('ח־ש־ב'));
-    expect(ids('ה.ל.ך')).toEqual(['הלך']);
-    expect(ids('ה.ל.כ')).toEqual(['הלך']);
+    expect(ids('ה.ל.ך')).toEqual(['הלך', 'התהלך']);
+    expect(ids('ה.ל.כ')).toEqual(['הלך', 'התהלך']);
     expect(ids('ח־ש')).toEqual([]);
   });
 
   it('finds Russian by the start of a word of a translation, without case and ё', () => {
     expect(ids('есть')[0]).toBe('אכל');
     expect(ids('Писать')[0]).toBe('כתב');
-    expect(ids('замуж')).toEqual(['התחתן', 'נישא']);
+    expect(ids('замуж')).toEqual(['התחתן', 'נישא', 'חיתן']);
     expect(ids('выходить за')).toEqual(['התחתן', 'נישא']);
     expect(ids('освобожден')).toContain('שוחרר');
     expect(ids('исать')).not.toContain('כתב');
