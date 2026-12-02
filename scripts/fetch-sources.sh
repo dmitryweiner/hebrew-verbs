@@ -5,7 +5,7 @@
 #
 #   sh scripts/fetch-sources.sh
 #
-# Makes: he_50k.txt (FrequencyWords, OpenSubtitles 2018, CC BY-SA 4.0);
+# Makes: he_full.txt (FrequencyWords, OpenSubtitles 2018, CC BY-SA 4.0, 19 MB);
 # hspell-1.4/ and from it woo-forms.txt (verb forms), wolig-forms.txt
 # (noun and adjective forms), milot.hif.txt, extrawords.hif.txt,
 # biza-nouns.hif.txt (Hspell, AGPL-3.0: build scripts only, never shipped).
@@ -16,8 +16,8 @@ dl="$(cd "$(dirname "$0")/.." && pwd)/.cache/dl"
 mkdir -p "$dl"
 cd "$dl"
 
-curl -sSfL -o he_50k.txt \
-  https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/he/he_50k.txt
+curl -sSfL -o he_full.txt \
+  https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/he/he_full.txt
 curl -sSfL -o hspell.tar.gz http://hspell.ivrix.org.il/hspell-1.4.tar.gz
 tar xzf hspell.tar.gz
 
@@ -30,4 +30,4 @@ for f in milot.hif extrawords.hif biza-nouns.hif; do
 done
 
 cd ..
-wc -l he_50k.txt woo-forms.txt wolig-forms.txt
+wc -l he_full.txt woo-forms.txt wolig-forms.txt

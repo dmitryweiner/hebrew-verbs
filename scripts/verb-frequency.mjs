@@ -2,7 +2,9 @@
 //
 // Verb forms (no nikud) come from Hspell's verb generator (AGPL; used only
 // here, never shipped), counts from the OpenSubtitles word list
-// (hermitdave/FrequencyWords he_50k.txt, CC BY-SA 4.0). A verb's frequency is
+// (hermitdave/FrequencyWords he_full.txt, CC BY-SA 4.0: the whole list; the
+// 50k one stops at a count of 132, too early for the second thousand of
+// verbs). A verb's frequency is
 // the sum over its forms, with the common one-letter prefixes (ו, ש, כש, ה…)
 // counted too. A form shared by several verbs is split in proportion to what
 // each verb has from its unshared forms; a form that is also a noun, an
@@ -13,7 +15,7 @@
 //   node scripts/verb-frequency.mjs [--top 300] [--detail אכל]
 //
 // Inputs, in .cache/dl/ (see scripts/fetch-sources.sh):
-//   he_50k.txt, woo-forms.txt (perl woo -d woo.dat | iconv to UTF-8),
+//   he_full.txt, woo-forms.txt (perl woo -d woo.dat | iconv to UTF-8),
 //   wolig-forms.txt (perl wolig.pl -d wolig.dat), milot.hif.txt,
 //   extrawords.hif.txt (both iconv'ed to UTF-8).
 // Writes .cache/verb-frequency.json: [{ lemma, freq, forms: {tag: form},
@@ -67,7 +69,7 @@ const INFINITIVE_PREFIXES = ['', 'ו', 'מ', 'ש'];
 
 /** @type {Map<string, number>} */
 const counts = new Map();
-for (const line of readFileSync(resolve(dl, 'he_50k.txt'), 'utf8').split('\n')) {
+for (const line of readFileSync(resolve(dl, 'he_full.txt'), 'utf8').split('\n')) {
   const [word, n] = line.trim().split(' ');
   if (word && n) counts.set(word, Number(n));
 }
