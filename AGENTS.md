@@ -10,7 +10,8 @@ The shared conventions behind this setup are in `~/projects/CLAUDE.md` and
 
 ## Plans
 
-- `plans/2026-11-24-hebrew-verbs.md` — the app plan, decisions, stages 0–9.
+- `plans/2026-11-24-hebrew-verbs.md` — the app plan, decisions 1–80,
+  stages 0–10 (all done; 10 — the users' try of 1.0.0, release 1.1.0).
 - `plans/2026-11-24-stage0-report.md` — stage 0: data sources checked on
   100 verbs; the conjugator approach.
 - `plans/2026-11-24-stage2-progress.md` — stage 2 (data pipeline): progress
@@ -28,10 +29,10 @@ Node.js — the version in `.node-version` (`fnm use`; check `node -v`).
   any work is called done.
 - `npm run smoke` — browser smoke on the dev server (port 5397): the home
   page, a `he-ru` round to its results after meeting its verbs (the header's
-  links hidden, the answer's card across both columns of options), a `past-person` round on a phone, a typed answer on a
-  phone, a meeting of part 3 on a phone (its past tables, then its game asks
-  at once), a dictionary search by a form and its card on a
-  phone, the menorah on a phone (flames on their arms, a binyan's card, an
+  links hidden, the answer's card across both columns of options), a
+  `past-person` round on a phone, a typed answer on a phone, a meeting of
+  part 3 on a phone (its past tables, then its game asks at once), a
+  dictionary search by a form and its card on a phone, the menorah on a phone (flames on their arms, a binyan's card, an
   example's card), the progress page on a phone (a played game's tiles, a
   hard verb's card, the reset), the about page on a phone (from the footer:
   the sources, their licenses, the version), no horizontal scroll on the

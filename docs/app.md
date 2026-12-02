@@ -20,7 +20,7 @@ of the settings. It holds:
   the view; what each source gave is in `src/texts.ts`;
 - **the licenses**: the verb data CC BY-SA 4.0, the code GPL-3.0-or-later,
   the source code on GitHub;
-- **the version**: "1.0.0 от 26.11.2026".
+- **the version**: "1.1.0 от 27.11.2026".
 
 ## The version
 

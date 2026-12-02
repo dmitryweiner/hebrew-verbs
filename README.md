@@ -17,9 +17,9 @@ Russian only. A static app that works offline (PWA):
   If a round needs new verbs, their cards come first.
 - **Nine games**, ten tasks a round: Hebrew → Russian, Russian → Hebrew and
   writing the infinitive in part 1; pronoun → form and form → pronoun in each
-  tense. After an answer you get the verb's card, and in the tense games the
-  phrase with its translation ("ты (ж.) ела / съела"). The round ends with
-  its results and a retry of the mistakes.
+  tense. After an answer the verb's card takes the right option's place, in
+  the tense games with the phrase and its translation ("ты (ж.) ела /
+  съела"). The round ends with its results and a retry of the mistakes.
 - **Spaced practice.** Each game opens the 20 most frequent verbs first. A
   verb is learned after three right answers in a row, mistakes come back
   sooner, and ten more verbs open once 80 % are learned.
