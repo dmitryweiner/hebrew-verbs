@@ -30,6 +30,8 @@ describe('conjugator input from Wiktionary parameters', () => {
     expect(fromWiktionary({ 1: 'pa', 2: 'שׂנא', past_char: 'i' })?.flags).toEqual({ pastVowel: 'E' });
     // A rafe stays (פִסְפֵס has no dagesh); other points go.
     expect(fromWiktionary({ 1: 'pi', 2: 'פֿספֿס' })?.root).toBe('פֿספֿס');
+    // A final ה with mappiq stays a consonant: גָּבַהּ.
+    expect(fromWiktionary({ 1: 'hif', 2: 'גבהּ' })?.root).toBe('גבהּ');
     expect(() => fromWiktionary({ 1: 'pu', 2: 'ס', 3: 'נְכְר', 4: 'ן' })).toThrow(/five-letter/);
   });
 
