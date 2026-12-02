@@ -88,8 +88,9 @@ Russian person and gender come from the Hebrew pronoun: я (м.) / я (ж.) →
 
 ## Illustrations
 
-Plan 1.4. `src/data/pictures.json` gives a verb, by id, one of: an emoji or a
-pair of them (`{"kind":"emoji","emoji":"🚶"}`, `"🧠💭"`), an own drawing
+Plan 1.4. `src/data/pictures.json` gives a verb, by id, one of: one to three
+emoji (`{"kind":"emoji","emoji":"🚶"}`, `"🧠💭"`, `"🧨➡️💥"`; three are drawn
+smaller, decision 86), an own drawing
 (`{"kind":"svg"}`, the file `public/pictures/<id>.svg`) or an explicit "no picture" for an abstract verb
 (`{"kind":"none"}`); each with a person's `review` — `pending`, `ok` or
 `redo` (with a `comment`). The app shows only `ok` pictures

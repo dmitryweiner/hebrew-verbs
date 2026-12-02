@@ -1,5 +1,5 @@
 // Sets the picture entries of a batch in src/data/pictures.json from lines
-// "<id> <what>" on stdin: what = an emoji or a pair of them (🧠💭), "svg"
+// "<id> <what>" on stdin: what = one to three emoji (🧠💭, 🧨➡️💥), "svg"
 // (the drawing public/pictures/<id>.svg must exist) or "none". An entry is
 // replaced whole, its comment dropped. The review is "ok" (decided
 // 2026-11-25: pictures are accepted without a review; the review page stays

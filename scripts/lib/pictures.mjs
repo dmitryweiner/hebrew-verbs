@@ -34,7 +34,7 @@ export function serializePictures(pictures, ranks) {
 }
 
 /**
- * Entries from "<id> <what>" lines, what = an emoji (or a pair), "svg" or
+ * Entries from "<id> <what>" lines, what = one to three emoji, "svg" or
  * "none"; blank lines and "#" comments are skipped. All get the given review.
  */
 export function parseBatch(text, review) {

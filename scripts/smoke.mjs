@@ -2,7 +2,8 @@
 // a round of a part-1 game and of a tense game run to their results, each
 // after meeting its verbs (the answer's card as wide as the options), a meeting of part 3 leads to its game, a typed
 // answer is taken, the dictionary finds a verb by a form and opens its card,
-// the menorah opens a binyan and leads to an example's card, the progress
+// a picture of three emoji fits its card on a phone, the menorah opens a
+// binyan and leads to an example's card, the progress
 // page shows a played game and resets it, the about page gives the sources
 // and the version, no horizontal scroll on a phone (home, game, dictionary,
 // card, menorah, progress and about screens), the menorah's arms meet its
@@ -160,6 +161,20 @@ try {
     await context.close();
   });
 
+  await step('a picture of three emoji on a phone holds them all and stays clear of the headword (decision 86)', async () => {
+    const { page, context } = await app.open({ viewport: VIEWPORTS.phone });
+    // ניסח: 💭➡️📝.
+    await page.goto(`${app.base}#/dict/${encodeURIComponent('ניסח')}`);
+    const picture = page.locator('.verb-head .picture.trio');
+    await picture.waitFor();
+    const fits = await picture.evaluate((el) => el.scrollWidth <= el.clientWidth);
+    check(fits, 'the three emoji spill out of their box');
+    const box = await picture.boundingBox();
+    const text = await page.locator('.verb-head .verb-text').boundingBox();
+    check(box && text && (box.x + box.width <= text.x || text.x + text.width <= box.x), 'the picture overlaps the headword');
+    await context.close();
+  });
+
   await step('the menorah opens a binyan on a phone, its arms under the branches, an example leads to its card', async () => {
     const { page, context } = await app.open({ viewport: VIEWPORTS.phone });
     await page.goto(app.base);
@@ -265,6 +280,8 @@ try {
           ['dictionary-form', `#/dict?q=${encodeURIComponent('אוכל')}`, '.hit'],
           // The longest translations and a picture: התחתן, "жениться, выходить замуж".
           ['card', `#/dict/${encodeURIComponent('התחתן')}`, '.forms'],
+          // A picture of three emoji: ניסח, 💭➡️📝.
+          ['card-trio', `#/dict/${encodeURIComponent('ניסח')}`, '.forms'],
           ['menorah', '#/menorah', '.menorah .branch'],
           // The longest model forms: hitpael's.
           ['menorah-hitpael', '#/menorah/hitpael', '.binyan-card .model'],
