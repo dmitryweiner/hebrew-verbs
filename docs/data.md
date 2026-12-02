@@ -2,19 +2,22 @@
 
 How the app's verb data is made, what it holds and how to change it. The
 decisions behind it are in the plan (`plans/2026-11-24-hebrew-verbs.md`,
-decisions 15–31) and the stage 2 report (`plans/2026-11-24-stage2-progress.md`).
+decisions 15–31, the second thousand 81–91) and the stage 2 report
+(`plans/2026-11-24-stage2-progress.md`; the second thousand:
+`plans/2026-12-02-2000-verbs-progress.md`).
 
 ## Pipeline
 
 ```
 FrequencyWords + Hspell ──verb-frequency.mjs──▶ ranking (.cache/)
 ranking + Wiktionary ──verb-list.mjs + a person──▶ data/verbs.tsv, data/not-verbs.tsv
+no Wiktionary table ──fill-from-hspell.mjs──▶ binyan and root from Hspell
 data/verbs.tsv ──lib/conjugate.mjs (+ data/tables.tsv by hand)──▶ forms, translit
 data/ru.tsv (by hand) ──ru-forms.py (pymorphy3)──▶ data/ru-forms.json
 all of data/ ──build-verbs.mjs──▶ src/data/verbs.json (the app reads only this)
 ```
 
-Only the first two steps need the downloaded sources in `.cache/`
+Only the first three steps need the downloaded sources in `.cache/`
 (`scripts/fetch-sources.sh`). Everything the app needs is committed:
 `build-verbs.mjs` runs from `data/` alone, with no network and no Python.
 
@@ -22,7 +25,7 @@ Only the first two steps need the downloaded sources in `.cache/`
 
 | File                  | What                                                                                                           | Made by                           |
 | --------------------- | -------------------------------------------------------------------------------------------------------------- | --------------------------------- |
-| `data/verbs.tsv`      | the 1000 verbs, most frequent first: lemma (the id), frequency, binyan, root, conjugator flags, note           | `verb-list.mjs`, then a person    |
+| `data/verbs.tsv`      | the 2000 verbs, most frequent first: lemma (the id), frequency, binyan, root, conjugator flags, note           | `verb-list.mjs`, then a person    |
 | `data/not-verbs.tsv`  | frequent candidates that are not verbs to learn, with the reason                                               | a person                          |
 | `data/tables.tsv`     | hand tables of the verbs the conjugator does not build (יכול, חי, ניגש), with translit                         | a person                          |
 | `data/ru.tsv`         | translations (the first is the main one), the aspect pair for phrases, a feminine pair where Russian needs one | a person                          |
@@ -110,7 +113,11 @@ checks the rules.
 
 A batch is set with `scripts/set-pictures.mjs` and goes in approved (decision
 32: a picture is an aid, no review needed); the review page is for a spot
-check. Review: `npm run review:pictures` — the cards in order of frequency,
+check. Since the second thousand (decisions 83–87): emoji first, up to
+three; almost every verb has a picture (only היה has none), a heavy theme a
+soft emoji; a passive takes its active's picture (a batch line `<id>
+=<other id>`) unless that shows the doer (победить 🏆, быть побеждённым 🏳️);
+synonyms share one. Review: `npm run review:pictures` — the cards in order of frequency,
 a batch by `?from=1&to=100`, a status by `?status=pending`. "хорошо" approves,
 "переделать" needs a comment, "убрать картинку" makes the verb an approved
 "no picture" and deletes its drawing.

@@ -1,6 +1,6 @@
 # Agents guide
 
-Глаголы иврита — a trainer of the ~1000 most frequent Hebrew verbs for
+Глаголы иврита — a trainer of the 2000 most frequent Hebrew verbs for
 Russian speakers. A static, offline-capable web app: TypeScript + Vite, no
 framework, tests on Vitest (node and jsdom) and a Playwright smoke. The
 interface is in Russian only. Deployed to GitHub Pages.
@@ -10,14 +10,18 @@ The shared conventions behind this setup are in `~/projects/CLAUDE.md` and
 
 ## Plans
 
-- `plans/2026-11-24-hebrew-verbs.md` — the app plan, decisions 1–80,
-  stages 0–10 (all done; 10 — the users' try of 1.0.0, release 1.1.0).
+- `plans/2026-11-24-hebrew-verbs.md` — the app plan, decisions 1–91,
+  stages 0–11 (all done; 10 — the users' try of 1.0.0, release 1.1.0;
+  11 — the second thousand of verbs and pictures for all, release 1.2.0).
 - `plans/2026-11-24-stage0-report.md` — stage 0: data sources checked on
   100 verbs; the conjugator approach.
 - `plans/2026-11-24-stage2-progress.md` — stage 2 (data pipeline): progress
   and the decisions taken on the way.
 - `plans/2026-11-24-stage2a-progress.md` — stage 2a (illustrations): the
   style, the batches and their review.
+- `plans/2026-12-02-2000-verbs.md` — stage 11: the plan of the second
+  thousand and pictures for all, decisions 81–88;
+  `plans/2026-12-02-2000-verbs-progress.md` — its progress, decisions 89–91.
 
 ## Commands
 
@@ -32,11 +36,14 @@ Node.js — the version in `.node-version` (`fnm use`; check `node -v`).
   links hidden, the answer's card across both columns of options), a
   `past-person` round on a phone, a typed answer on a phone, a meeting of
   part 3 on a phone (its past tables, then its game asks at once), a
-  dictionary search by a form and its card on a phone, the menorah on a phone (flames on their arms, a binyan's card, an
+  dictionary search by a form and its card on a phone (the full list of 2000
+  first, the time it takes printed), a card's picture of three emoji on a
+  phone, the menorah on a phone (flames on their arms, a binyan's card, an
   example's card), the progress page on a phone (a played game's tiles, a
   hard verb's card, the reset), the about page on a phone (from the footer:
   the sources, their licenses, the version), no horizontal scroll on the
-  home, settings, dictionary (all, a form found), card, menorah (alone,
+  home, settings, dictionary (all, a form found), card (one with three
+  emoji too), menorah (alone,
   hitpael's card), progress, meeting (part 1, part 4's future tables),
   about and game screens (`he-ru`, `write`, `present-form`,
   `future-person`), the canvas emoji test (dev only); `-- --preview` builds
@@ -66,15 +73,21 @@ Wiktionary pages are fetched on demand and cached in `.cache/wikt/`;
 After changing `data/`: `ru-forms.py` (if `ru.tsv` changed), then
 `build-verbs.mjs`, then `npm run check` — it fails on a stale output.
 
-- `scripts/fetch-sources.sh` — downloads FrequencyWords and Hspell, turns
-  Hspell's generators into UTF-8 word lists in `.cache/dl/`.
+- `scripts/fetch-sources.sh` — downloads FrequencyWords (the full Hebrew
+  list) and Hspell, turns Hspell's generators into UTF-8 word lists in
+  `.cache/dl/`.
 - `scripts/verb-frequency.mjs` — ranks Hspell's verbs by the OpenSubtitles
-  frequencies of their forms; the top needs a manual pass (nouns slip in).
+  frequencies of their forms; the top needs a manual pass (nouns,
+  adjectives, names slip in).
 - `scripts/verb-list.mjs` — drafts and refreshes the verb list `data/verbs.tsv`
   (the source of truth: lemma, frequency, binyan, root, flags, note) from the
   ranking and Wiktionary, keeping the lines a person decided (note `by hand:`
-  or `checked:`); skips `data/not-verbs.tsv`. `data/tables.tsv` holds the hand
-  tables of verbs the conjugator does not build (`manual` flag).
+  or `checked:`); skips `data/not-verbs.tsv`; `--count 2000`. `data/tables.tsv`
+  holds the hand tables of verbs the conjugator does not build (`manual` flag).
+- `scripts/fill-from-hspell.mjs` — fills the list's lines without a
+  Wiktionary table (`?`) with Hspell's binyan, root and paal future vowel
+  (a patched copy of Hspell's generator in `.cache/woo-roots/`); prints the
+  roots with ש to mark a sin by hand; `--pick` where Hspell has two.
 - `scripts/lib/verbs.mjs` — reads the list and the hand tables, gives a listed
   verb's forms; `verbs.test.mjs` checks the list (part of `npm test`).
 - `scripts/lib/translit.mjs` — Cyrillic transliteration as spoken, from the
@@ -127,23 +140,29 @@ Illustrations (plan 1.4, `docs/data.md` "Illustrations"):
 - `scripts/review-pictures.mjs` (`npm run review:pictures`) — the review page
   on the dev server; a decision is written to `pictures.json` at once.
 - `scripts/set-pictures.mjs` — sets a batch's entries from `<id> <emoji | svg
-| none>` lines on stdin, approved (`--review pending` to ask for a review).
+| none | =other id>` lines on stdin (`=` takes another verb's picture, a
+  drawing copied: a passive its active's), approved (`--review pending` to ask
+  for a review).
 - `scripts/fetch-emoji.mjs` — Twemoji copies of the emoji into one file,
   `public/twemoji.json` (network), drops the unused ones; rerun after
   changing emoji.
 
-What costs what: `fetch-sources.sh` — seconds (network); `verb-frequency.mjs` ~0.5 s;
-`wiktionary.mjs` ~0.5 s per cached page, ~2.5 s per lemma uncached (up to three
-titles, a polite delay; the top 1400 took ~70 min); `compare.mjs` ~0.3 s
-(`--list` ~1 s); `conjugator-golden.mjs` ~0.5 s; `verb-list.mjs` ~0.3 s; `review-list.mjs` ~0.3 s; `ru-forms.py` ~1.5 s; `build-verbs.mjs` ~0.2 s; `probe/translit.mjs` ~0.2 s;
+What costs what: `fetch-sources.sh` — seconds (network, 19 MB); `verb-frequency.mjs` ~2 s;
+`wiktionary.mjs` ~0.5 s per cached page, ~2.5–3 s per lemma uncached (up to three
+titles, a polite delay; the top 1400 took ~70 min, the 2100 candidates of the
+second thousand ~90 min; a network timeout stops it — rerun, the pages are
+cached); `compare.mjs` ~0.3 s (`--list` ~0.6 s); `conjugator-golden.mjs` ~0.5 s;
+`verb-list.mjs` ~0.1 s; `fill-from-hspell.mjs` ~1.5 s; `review-list.mjs` ~0.3 s;
+`ru-forms.py` ~2.7 s; `build-verbs.mjs` ~0.4 s; `probe/translit.mjs` ~0.2 s;
 `fetch-emoji.mjs` ~0.3 s per new emoji (network); `set-pictures.mjs` ~0.1 s;
-`review:pictures` starts in ~1 s. The app: a task (`makeQuestion`) ~0.2 ms for
-`he-ru`/`ru-he` (distractors scan all verbs), ~0.005 ms for a tense game;
-the dictionary's index (`searchIndex`) ~50 ms once, a query 0.2–3 ms;
-`npm run check` ~5 s, of it the whole-data task test ~1 s and the app's
-jsdom tests ~0.4 s — CI's runner is ~2.5× slower and vitest's timeout is
-5 s, so keep a test well under 2 s; `npm run smoke` ~9 s, `-- --preview`
-~12 s with the build.
+`review:pictures` starts in ~1 s. The app: a task (`makeQuestion`) ~0.02 ms for
+`he-ru`/`ru-he` (distractors walked outwards from the verb: the same with
+any verb count), ~0.004 ms for a tense game; the dictionary's index
+(`searchIndex`) ~95 ms once, a query 0.05–4 ms, the full list drawn on a
+phone viewport in ~0.4 s; `npm run check` ~5 s, of it the whole-data task
+test ~0.3 s and the app's jsdom tests ~0.4 s — CI's runner is ~2.5× slower
+and vitest's timeout is 5 s, so keep a test well under 2 s; `npm run smoke`
+~10 s, `-- --preview` ~14 s with the build.
 
 ## Test-driven development is mandatory
 
@@ -212,8 +231,8 @@ browser (service worker, layout, workers) → a step in `scripts/smoke.mjs`.
 - `src/pictures.ts` — the illustrations' types, `parsePictures` and
   `pictureOf` (only approved pictures reach the app).
 - `src/verbs.ts` — the verb data's types and `parseVerbs` (a shape check, so
-  the data is read without casts); `src/data/verbs.json` — the data (~3 MB,
-  ~410 KB gzip; the app fetches it and `pictures.json` as JSON files, which
+  the data is read without casts); `src/data/verbs.json` — the data (~6.2 MB,
+  ~830 KB gzip; the app fetches it and `pictures.json` as JSON files, which
   the service worker precaches, decision 44), `src/data/verbs.test.ts` — its
   test.
 - `src/sw-plugin.ts` — Vite plugin emitting `sw.js` that precaches the build;
@@ -222,7 +241,7 @@ browser (service worker, layout, workers) → a step in `scripts/smoke.mjs`.
   meeting is left (`_conventions/pwa.md`, `docs/app.md`).
 - `src/style.css` — mobile first, logical properties, light and dark.
 - `public/` — manifest, icons (`icon.svg` is the source); `pictures/` — own
-  drawings, `twemoji.json` — Twemoji copies.
+  drawings, `twemoji.json` — Twemoji copies (~1.3 MB, ~435 KB gzip).
 - `scripts/lib/harness.mjs` — Playwright plumbing; `scripts/smoke.mjs` — the
   smoke; `scripts/icons.mjs` — icon rendering.
 - `data/` — the hand-curated verb list, its exclusions, hand tables and
