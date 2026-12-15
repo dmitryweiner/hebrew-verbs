@@ -23,6 +23,8 @@
 //   peYod          paal future and infinitive as פ"י: הלך → יֵלֵךְ, לָלֶכֶת
 //   assim          paal future with C1 assimilated: לקח → יִקַּח (assim)
 //   assimT         C3 נ assimilates to the suffix ת: נָתַתִּי (assim_t)
+//   hitAssim       hitpael's ת assimilates to a C1 ד, ט, ת: הִדַּרְדֵּר,
+//                  הִטַּהֵר; without it the ת stays, as Hspell has התדפק
 //   futureVowel    paal future stem vowel: 'o' | 'a' | 'E' (fut_char);
 //                  hollow verbs: 'o' (יָבוֹא), default u (יָמוּת), ע"י i (יָשִׂים)
 //   pastVowel      paal past vowel 'E': hollow מֵת, stative שָׂנֵא (past_char)
@@ -751,6 +753,19 @@ function metathesis(segs) {
   return segs;
 }
 
+/** Hitpael's ת before a C1 ד, ט, ת: the ת drops, C1 doubles (הִדַּרְדֵּר). */
+function assimilateT(segs) {
+  for (let k = 0; k < segs.length - 1; k++) {
+    const t = segs[k];
+    const c = segs[k + 1];
+    if (t.l !== 'ת' || t.root !== 0 || c.root !== 1 || !'דטת'.includes(c.l)) continue;
+    c.forte = true;
+    segs.splice(k, 1);
+    break;
+  }
+  return segs;
+}
+
 const BUILD = { paal, nifal, piel, pual, hifil, hufal, hitpael };
 
 /**
@@ -790,7 +805,7 @@ export function conjugate({ binyan, root, flags = {} }) {
     if (flags.noPresent && key.startsWith('present.')) continue;
     if (flags.omit?.some((tense) => key.startsWith(`${tense}.`))) continue;
     let segs = parse(pattern, r);
-    if (binyan === 'hitpael') segs = metathesis(segs);
+    if (binyan === 'hitpael') segs = flags.hitAssim ? assimilateT(segs) : metathesis(segs);
     segs = rules(segs, opts);
     out[key] = { defective: render(segs), plain: plene(segs, opts), translit: translit(segs, { key, binyan }) };
   }

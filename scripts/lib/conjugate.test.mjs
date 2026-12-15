@@ -125,6 +125,24 @@ describe('conjugator on the second thousand', () => {
     ]);
   });
 
+  it("assimilates hitpael's ת to a C1 ד, ט, ת with hitAssim: הִדַּרְדֵּר, הִטַּהֵר", () => {
+    const hit = [...keys, 'past.1s', 'present.fs'];
+    expect(forms({ binyan: 'hitpael', root: 'דרדר', flags: { hitAssim: true } }, hit.slice(0, 5))).toEqual([
+      'הִדַּרְדֵּר הידרדר',
+      'הִדַּרְדַּרְתִּי הידרדרתי',
+      'מִדַּרְדֵּר מידרדר',
+      'יִדַּרְדֵּר יידרדר',
+      'לְהִדַּרְדֵּר להידרדר',
+    ]);
+    expect(forms({ binyan: 'hitpael', root: 'טהר', flags: { hitAssim: true } }, ['past.3ms', 'present.ms', 'future.3ms'])).toEqual([
+      'הִטַּהֵר היטהר',
+      'מִטַּהֵר מיטהר',
+      'יִטַּהֵר ייטהר',
+    ]);
+    // Without the flag the ת stays, as Hspell has התדרדר, התדפק.
+    expect(forms({ binyan: 'hitpael', root: 'דפק' }, ['past.3ms'])).toEqual(['הִתְדַּפֵּק התדפק']);
+  });
+
   it('conjugates a nifal פ"י ל"ה with נוֹ in the past and present: נוֹרָה, יִוָּרֶה', () => {
     expect(forms({ binyan: 'nifal', root: 'ירה' }, [...keys, 'past.3fs', 'present.fs'])).toEqual([
       'נוֹרָה נורה',
