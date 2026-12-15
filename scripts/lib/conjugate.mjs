@@ -670,14 +670,15 @@ function nifal(root, f) {
     };
   }
   // ל"ה with ע takes patah: נַעֲשָׂה (but נֶהֱנָה).
-  const L = c1 === 'ע' ? 'נa' : 'נi';
+  // פ"ו/פ"י (its י made ו) takes נוֹ in the past and present: נוֹרָה, נוֹרֶה.
+  const L = c1 === 'ו' ? 'נוo2' : c1 === 'ע' ? 'נa1:2' : 'נi1:2';
   if (root[2][0] === 'ה')
     return {
-      ...ls.past({ c: `${L}1:2`, v12: 'E' }),
-      'present.ms': `${L}1:2eה`,
-      'present.fs': `${L}1:2Eית`,
-      'present.mp': `${L}1:2iים`,
-      'present.fp': `${L}1:2וoת`,
+      ...ls.past({ c: L, v12: 'E' }),
+      'present.ms': `${L}eה`,
+      'present.fs': `${L}Eית`,
+      'present.mp': `${L}iים`,
+      'present.fp': `${L}וoת`,
       ...future({
         base: (p) => `${p}${p === 'א' ? 'e' : 'i'}1*A2eה`,
         vowelEnd: (p) => `${p}i1*A2`,

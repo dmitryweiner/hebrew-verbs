@@ -125,6 +125,18 @@ describe('conjugator on the second thousand', () => {
     ]);
   });
 
+  it('conjugates a nifal פ"י ל"ה with נוֹ in the past and present: נוֹרָה, יִוָּרֶה', () => {
+    expect(forms({ binyan: 'nifal', root: 'ירה' }, [...keys, 'past.3fs', 'present.fs'])).toEqual([
+      'נוֹרָה נורה',
+      'נוֹרֵיתִי נוריתי',
+      'נוֹרֶה נורה',
+      'יִוָּרֶה ייוורה',
+      'לְהִוָּרוֹת להיוורות',
+      'נוֹרְתָה נורתה',
+      'נוֹרֵית נורית',
+    ]);
+  });
+
   it('conjugates a pual ל"ה: נֻקָּה, מְנֻקֶּה / מְנֻקָּה', () => {
     expect(forms({ binyan: 'pual', root: 'נקה' }, [...keys.slice(0, 4), 'present.fs', 'future.2fs'])).toEqual([
       'נֻקָּה נוקה',
