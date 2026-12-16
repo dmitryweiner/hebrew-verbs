@@ -35,6 +35,15 @@ describe('conjugator input from Wiktionary parameters', () => {
     expect(() => fromWiktionary({ 1: 'pu', 2: 'ס', 3: 'נְכְר', 4: 'ן' })).toThrow(/five-letter/);
   });
 
+  it('reads fut_char u as holam (יִצֹּק), a five-letter root opening with a cluster, geminate', () => {
+    expect(fromWiktionary({ 1: 'pa', 2: 'יצק', assim: '+', fut_char: 'u' })?.flags).toEqual({ assim: true, futureVowel: 'o' });
+    // A hollow verb's u is its default shuruk: no flag.
+    expect(fromWiktionary({ 1: 'pa', 2: 'קום', fut_char: 'u' })?.flags).toEqual({});
+    // פְלִרְטֵט: the first parameter holds the cluster.
+    expect(fromWiktionary({ 1: 'pi', 2: 'פל', 3: 'רט', 4: 'ט' })).toMatchObject({ binyan: 'piel', root: 'פלרטט' });
+    expect(fromWiktionary({ 1: 'pa', 2: 'תמם', geminate: '+' })?.flags).toEqual({ geminate: true });
+  });
+
   it('leaves a hand-written table and an explicit infinitive to a person', () => {
     expect(fromWiktionary({ manual: '+' })).toBeNull();
     expect(fromWiktionary({ 1: 'pa', 2: 'אמר', elide: '+', inf: 'לוֹמַר' })?.notes).toEqual(['inf: לוֹמַר']);

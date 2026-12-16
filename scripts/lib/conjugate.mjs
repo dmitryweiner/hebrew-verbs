@@ -21,7 +21,8 @@
 // Wiktionary's {{he-conj}} parameters, in brackets):
 //   peAlef         paal פ"א with a quiet א: יֹאכַל, אֹמַר (elide)
 //   peYod          paal future and infinitive as פ"י: הלך → יֵלֵךְ, לָלֶכֶת
-//   assim          paal future with C1 assimilated: לקח → יִקַּח (assim)
+//   assim          paal future with C1 assimilated: לקח → יִקַּח; a פ"י
+//                  also its infinitive: יִצֹּק, לִצֹּק (assim)
 //   assimT         C3 נ assimilates to the suffix ת: נָתַתִּי (assim_t)
 //   hitAssim       hitpael's ת assimilates to a C1 ד, ט, ת: הִדַּרְדֵּר,
 //                  הִטַּהֵר; without it the ת stays, as Hspell has התדפק
@@ -44,6 +45,8 @@
 //   noAssim        פ"נ keeping its נ: paal יִנְשֹׁם (assim=-), nifal נִנְעַל,
 //                  hifil הִנְצִיחַ, hufal הֻנְפַּק
 //   strong         a root that looks hollow or geminate is strong: הִרְוִיחַ, הִפְלִיל
+//   geminate       paal and nifal C2 = C3 as a geminate: תַּם, נָמַס (without
+//                  it strong, as modern Hebrew has most of them: נָדַד)
 //   polel          piel and hitpael on the polel stem: פּוֹצֵץ, שׂוֹחֵחַ,
 //                  הִתְמוֹדֵד, הִתְעוֹרֵר (Wiktionary po, hitpo)
 //   nifalDagesh    nifal hollow with hiriq and dagesh: נִדּוֹן, נִזּוֹק (not נָדוֹן)
@@ -54,8 +57,10 @@
 // hifil with C2 C3 in a row (הִשְׁפְּרִיץ). A final ה with mappiq (גבהּ) is a
 // consonant: גָּבַהּ, הִגְבִּיהַּ. A root letter with rafe (רכֿל) takes no
 // dagesh: רִכֵל, as spoken.
-// Not covered yet: geminates in paal and nifal (סַבּוֹתִי, נָסַב), five-letter
-// roots.
+// A geminate paal and nifal (C2 = C3, with the geminate flag) take the -וֹתִי past, as Wiktionary:
+// תַּמּוֹתִי, נְמַסּוֹתִי. A five-letter root opening with a cluster takes the
+// four-letter patterns after C1 and a sheva: פְלִרְטֵט, מְפְלַרְטֵט. Not
+// covered yet: other five-letter shapes (סִנְכְּרֵן).
 
 import { translit } from './translit.mjs';
 
@@ -97,7 +102,7 @@ function parse(pattern, root) {
   while (i < pattern.length) {
     const ch = pattern[i++];
     let seg;
-    if (ch >= '1' && ch <= '4') {
+    if (ch >= '1' && ch <= '5') {
       const r = root[Number(ch) - 1];
       seg = { l: r[0], dot: r[1], v: '', root: Number(ch) };
     } else seg = { l: ch, v: '', root: 0 };
@@ -433,6 +438,31 @@ function paal(root, f) {
     });
     return P;
   }
+  if (f.geminate && c2 === c3) {
+    // Geminate: תַּם, תַּמּוֹתִי, תָּם / תַּמָּה, יִתֹּם, לָתֹם.
+    Object.assign(P, {
+      'past.1s': '1a3*וoתiי',
+      'past.2ms': '1a3*וoתA',
+      'past.2fs': '1a3*וoת',
+      'past.3ms': '1a3',
+      'past.3fs': '1a3*Aה',
+      'past.1p': '1a3*וoנוU',
+      'past.2mp': '1a3*וoתeם',
+      'past.2fp': '1a3*וoתeן',
+      'past.3p': '1a3*וU',
+      'present.ms': '1A3',
+      'present.fs': '1a3*Aה',
+      'present.mp': '1a3*iים',
+      'present.fp': '1a3*וoת',
+      ...future({
+        base: (p) => `${p}${p === 'א' ? 'e' : 'i'}1*o3`,
+        vowelEnd: (p) => `${p}i1*%3`,
+        literary: (p) => `${p}i1*o3:נAה`,
+      }),
+      'infinitive.inf': 'לA1o3',
+    });
+    return P;
+  }
   // Stative (pastVowel E): שָׂנֵא; before a consonant ending patah, but ל"א keeps tsere.
   const stative = f.pastVowel === 'E';
   const tsere = stative && c3 === 'א' ? 'E' : 'a';
@@ -460,7 +490,7 @@ function paal(root, f) {
         literary: (p) => `${p}o12${fv}3:נAה`,
       }),
     );
-  } else if ((c1 === 'י' && !f.keepYod) || f.peYod) {
+  } else if ((c1 === 'י' && !f.keepYod && !f.assim) || f.peYod) {
     fv = f.futureVowel ?? (c3 === 'ח' || c3 === 'ע' ? 'a' : 'E');
     Object.assign(
       P,
@@ -480,6 +510,8 @@ function paal(root, f) {
         literary: (p) => `${p}i2*${c3 === 'א' ? 'e' : fv}3:נAה`,
       }),
     );
+    // A פ"י assimilating its yod: the infinitive too, לִצֹּק.
+    if (c1 === 'י') P['infinitive.inf'] = `לi2*${fv}3`;
   } else {
     Object.assign(
       P,
@@ -671,6 +703,25 @@ function nifal(root, f) {
       'infinitive.inf': 'ל%הi1*וo3',
     };
   }
+  if (f.geminate && c2 === c3)
+    // Geminate, as Wiktionary: נָמַס, נְמַסּוֹתִי, נָמֵס / נְמַסָּה, יִמַּס, לְהִמֵּס.
+    return {
+      'past.1s': 'נ%1a3*וoתiי',
+      'past.2ms': 'נ%1a3*וoתA',
+      'past.2fs': 'נ%1a3*וoת',
+      'past.3ms': 'נA1a3',
+      'past.3fs': 'נA1a3*Aה',
+      'past.1p': 'נ%1a3*וoנוU',
+      'past.2mp': 'נ%1a3*וoתeם',
+      'past.2fp': 'נ%1a3*וoתeן',
+      'past.3p': 'נA1a3*וU',
+      'present.ms': 'נA1E3',
+      'present.fs': 'נ%1a3*Aה',
+      'present.mp': 'נ%1a3*iים',
+      'present.fp': 'נ%1a3*וoת',
+      ...future({ base: (p) => `${p}i1*a3`, vowelEnd: (p) => `${p}i1*a3*`, literary: (p) => `${p}i1*a3:נAה` }),
+      'infinitive.inf': 'ל%הi1*E3',
+    };
   // ל"ה with ע takes patah: נַעֲשָׂה (but נֶהֱנָה).
   // פ"ו/פ"י (its י made ו) takes נוֹ in the past and present: נוֹרָה, נוֹרֶה.
   const L = c1 === 'ו' ? 'נוo2' : c1 === 'ע' ? 'נa1:2' : 'נi1:2';
@@ -786,9 +837,13 @@ export function conjugate({ binyan, root, flags = {} }) {
   const r = splitRoot(root).map((x) => [x[0], x[1]]);
   // Nifal פ"י is conjugated as פ"ו: נוֹלַד, יִוָּלֵד.
   if (binyan === 'nifal' && r[0][0] === 'י') r[0] = ['ו', undefined];
-  const quad = r.length === 4;
+  // A five-letter root opens with a cluster (פְלִרְטֵט): the patterns of the
+  // four letters after it, with C1 and a sheva before them.
+  const five = r.length === 5;
+  const quad = r.length >= 4;
   // A final ה with mappiq takes the patterns of a final guttural: גָּבַהּ as שָׁלַח.
-  const shape = r.at(-1)[0] === 'ה' && r.at(-1)[1] === DAGESH ? [...r.slice(0, -1), ['ח', undefined]] : r;
+  const full = r.at(-1)[0] === 'ה' && r.at(-1)[1] === DAGESH ? [...r.slice(0, -1), ['ח', undefined]] : r;
+  const shape = five ? full.slice(1) : full;
   // A quadriliteral takes the triliteral patterns of C1 C2 C4 with the
   // doubled C2 split in two: דִּבֵּר -> שִׁחְרֵר (2* -> 2:3, 3 -> 4). The
   // hifil puts C2 C3 in a row: הִשְׁפְּרִיץ.
@@ -797,6 +852,7 @@ export function conjugate({ binyan, root, flags = {} }) {
     for (const k of Object.keys(patterns)) {
       patterns[k] = patterns[k].replaceAll('3', '4').replaceAll('2*', '2:3');
       if (binyan === 'hifil') patterns[k] = patterns[k].replaceAll('1:2', '1:2%3');
+      if (five) patterns[k] = patterns[k].replace(/[1-4]/gu, (d) => String(Number(d) + 1)).replace('2', '1%2');
     }
   const opts = { ...flags, binyan, last: r.length, geminate: !quad && !flags.strong && r[1][0] === r[2][0] };
   for (const [k, v] of Object.entries(flags.override ?? {})) patterns[k] = v;

@@ -2,7 +2,7 @@
 // {{he-conj}} table: binyan, root and the lexical flags of
 // scripts/lib/conjugate.mjs. What has no flag (an explicit infinitive) comes
 // back as a note for a person to turn into an `override`; a five-letter
-// root throws.
+// root throws unless it opens with a cluster (פל־רט־ט: פְלִרְטֵט).
 //
 //   import { fromWiktionary } from './lib/wiktionary-flags.mjs';
 //   fromWiktionary({ 1: 'pa', 2: 'חשׁב', nochataf: '+' })
@@ -14,8 +14,9 @@ const BINYAN = { pa: 'paal', nif: 'nifal', pi: 'piel', pu: 'pual', hif: 'hifil',
 // Polel and hitpolel are piel and hitpael for the app, on the stem 1וֹ2ֵ3:
 // פּוֹצֵץ, הִסְתּוֹבֵב.
 const POLEL = { po: 'piel', hitpo: 'hitpael' };
-// fut_char: the paal future stem vowel; O is the holam of ע"ו (יָבוֹא).
-const FUTURE_VOWEL = { a: 'a', o: 'o', O: 'o', i: 'E', e: 'E' };
+// fut_char: the paal future stem vowel; O is the holam of ע"ו (יָבוֹא); u
+// is holam written with ו (יִצֹּק, ייצוק), a hollow verb's default shuruk.
+const FUTURE_VOWEL = { a: 'a', o: 'o', O: 'o', i: 'E', e: 'E', u: 'o' };
 // Points in a root parameter other than the sin dot and the rafe (פֿספֿס).
 const STRAY_POINTS = /[\u0591-\u05BE\u05C0\u05C1\u05C3-\u05C7]/gu;
 // A switch is on as "+" or "1"; off as "-" or absent.
@@ -34,7 +35,9 @@ export function fromWiktionary(params) {
   // A final ה with mappiq is a consonant (גבהּ): the point is kept.
   const mappiq = /ה\u05BC[\u0591-\u05C7]*$/u.test(letters);
   const root = letters.replace(STRAY_POINTS, '') + (mappiq ? '\u05BC' : '');
-  if (root.replace(/[\u05BF\u05C2\u05BC]/gu, '').length > 4) throw new Error(`five-letter root ${root}`);
+  // Five letters: only with a cluster first, its two letters in the first parameter.
+  const cluster = (params[2] ?? '').replace(/[\u0591-\u05C7]/gu, '').length === 2 && Boolean(params[3]);
+  if (root.replace(/[\u05BF\u05C2\u05BC]/gu, '').length > 4 && !cluster) throw new Error(`five-letter root ${root}`);
   const c1 = root[0];
   const flags = {};
   const notes = [];
@@ -48,7 +51,8 @@ export function fromWiktionary(params) {
   if (params.past_char === 'E' || params.past_char === 'i') flags.pastVowel = 'E';
   if (params.fut_char) {
     if (!FUTURE_VOWEL[params.fut_char]) throw new Error(`unknown fut_char ${params.fut_char}`);
-    flags.futureVowel = FUTURE_VOWEL[params.fut_char];
+    const hollow = 'וי'.includes(root.replace(/[\u05BF\u05C2\u05BC]/gu, '')[1]);
+    if (!(params.fut_char === 'u' && hollow)) flags.futureVowel = FUTURE_VOWEL[params.fut_char];
   }
   if (binyan === 'paal' && params.elide === '+') {
     // The first root letter drops: אֹכַל, הלך as פ"י (יֵלֵךְ, לָלֶכֶת), לָקַחַת.
@@ -67,6 +71,7 @@ export function fromWiktionary(params) {
   // Wiktionary's module gives this one verb a segol: הֶרְאָה.
   if (binyan === 'hifil' && root === 'ראה') flags.segolPrefix = true;
   if (params.geminate === '-') flags.strong = true;
+  if (on(params.geminate)) flags.geminate = true;
   // A tense the verb lacks: נהיה has no future and no infinitive of its own.
   const omit = [];
   if (params.fut === '-') omit.push('future', 'literary');

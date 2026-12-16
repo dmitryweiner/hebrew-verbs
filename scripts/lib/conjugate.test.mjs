@@ -183,6 +183,87 @@ describe('conjugator on the second thousand', () => {
     ]);
   });
 
+  it('conjugates a geminate paal: תַּם, תַּמּוֹתִי, תָּם, יִתֹּם, לָתֹם', () => {
+    expect(
+      forms({ binyan: 'paal', root: 'תמם', flags: { geminate: true } }, [
+        ...keys,
+        'past.3fs',
+        'past.3p',
+        'present.fs',
+        'present.mp',
+        'future.1s',
+        'future.3mp',
+        'literary.3fp',
+      ]),
+    ).toEqual([
+      'תַּם תם',
+      'תַּמּוֹתִי תמותי',
+      'תָּם תם',
+      'יִתֹּם ייתום',
+      'לָתֹם לתום',
+      'תַּמָּה תמה',
+      'תַּמּוּ תמו',
+      'תַּמָּה תמה',
+      'תַּמִּים תמים',
+      'אֶתֹּם אתום',
+      'יִתְּמוּ ייתמו',
+      'תִּתֹּמְנָה תיתומנה',
+    ]);
+  });
+
+  it('conjugates a geminate nifal as Wiktionary: נָמַס, נְמַסּוֹתִי, נָמֵס, נְמַסָּה, יִמַּס, לְהִמֵּס', () => {
+    expect(
+      forms({ binyan: 'nifal', root: 'מסס', flags: { geminate: true } }, [
+        ...keys,
+        'past.3fs',
+        'past.2mp',
+        'present.fs',
+        'present.mp',
+        'future.1s',
+        'future.2fs',
+        'literary.3fp',
+      ]),
+    ).toEqual([
+      'נָמַס נמס',
+      'נְמַסּוֹתִי נמסותי',
+      'נָמֵס נמס',
+      'יִמַּס יימס',
+      'לְהִמֵּס להימס',
+      'נָמַסָּה נמסה',
+      'נְמַסּוֹתֶם נמסותם',
+      'נְמַסָּה נמסה',
+      'נְמַסִּים נמסים',
+      'אִמַּס אימס',
+      'תִּמַּסִּי תימסי',
+      'תִּמַּסְנָה תימסנה',
+    ]);
+  });
+
+  it('assimilates the yod of a פ"י with assim: יָצַק, יוֹצֵק, יִצֹּק, לִצֹּק (ליצוק, as ליפול)', () => {
+    expect(forms({ binyan: 'paal', root: 'יצק', flags: { assim: true, futureVowel: 'o' } }, [...keys, 'future.3mp'])).toEqual([
+      'יָצַק יצק',
+      'יָצַקְתִּי יצקתי',
+      'יוֹצֵק יוצק',
+      'יִצֹּק ייצוק',
+      'לִצֹּק ליצוק',
+      'יִצְּקוּ ייצקו',
+    ]);
+  });
+
+  it('conjugates a five-letter root with an initial cluster as Wiktionary: פְלִרְטֵט, מְפְלַרְטֵט, יְפְלַרְטֵט', () => {
+    expect(forms({ binyan: 'piel', root: 'פֿלרטט' }, [...keys, 'past.3fs', 'present.fs', 'present.mp', 'future.3mp'])).toEqual([
+      'פְלִרְטֵט פלרטט',
+      'פְלִרְטַטְתִּי פלרטטתי',
+      'מְפְלַרְטֵט מפלרטט',
+      'יְפְלַרְטֵט יפלרטט',
+      'לְפְלַרְטֵט לפלרטט',
+      'פְלִרְטְטָה פלרטטה',
+      'מְפְלַרְטֶטֶת מפלרטטת',
+      'מְפְלַרְטְטִים מפלרטטים',
+      'יְפְלַרְטְטוּ יפלרטטו',
+    ]);
+  });
+
   it('gives a ה-initial paal ל"ה the future with segol with segolPrefix, the infinitive with patah: יֶהֱגֶה, לַהֲגוֹת', () => {
     expect(forms({ binyan: 'paal', root: 'הגה', flags: { segolPrefix: true } }, ['future.3ms', 'infinitive.inf'])).toEqual([
       'יֶהֱגֶה יהגה',
